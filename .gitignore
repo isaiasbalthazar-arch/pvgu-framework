@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
+.DS_Store
+data/raw/
+*.zip
+*.tar.gz
