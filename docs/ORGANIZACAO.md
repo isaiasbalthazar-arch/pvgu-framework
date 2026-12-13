@@ -1,54 +1,36 @@
-# PVGU — Plano de organização do repositório (dezembro de 2026)
+# PVGU — Organização do repositório
 
-Documento de planejamento criado na branch `organizacao-2026-12`. **Nada foi apagado, movido ou renomeado nesta etapa.** Os 64 arquivos que estavam na raiz da `main` continuam exatamente onde estavam; este arquivo apenas registra o destino proposto de cada um.
+Atualizado em 13 de dezembro de 2026, após os lotes 1 a 4 de organização. Este documento reflete o estado real da raiz e das pastas. Nenhum arquivo foi apagado nos lotes; os movimentos foram renomeações que preservaram nome e conteúdo.
 
-## Estrutura final proposta
+## Raiz (4 arquivos)
 
-Raiz enxuta, apenas com:
-
-- `README.md`
-- `LICENSE`
-- `CITATION.cff`
 - `.gitignore`
-- `docs/` — documentos, textos e PDFs
-- `notebooks/` — notebooks (`.ipynb`) e scripts (`.py`)
-- `data/` — dados (`.csv`/`.xlsx`), sempre com proveniência registrada
-- `results/` — resultados gerados a partir dos dados
-- `media/` — imagens (`.png`)
-- `archive/` — duplicatas exatas e cópias, preservadas sem exclusão
-- `preregistration/` — pré-registros fechados (ex.: CPC-05)
-
-## Regras da movimentação
-
-- A movimentação será feita em PRs seguintes, **um lote por vez**, cada um com índice antigo → novo para conferência.
-- Nenhum arquivo é apagado: duplicatas exatas e arquivos “Cópia de…” vão para `archive/`, não para a lixeira.
-- Dados em `data/` só entram com proveniência (origem, data, método de geração).
-- Dados brutos pesados e material privado ficam no **Drive MASTER**; neste repositório entram apenas o manifesto e o hash desses itens.
-- Textos antigos não são reescritos; equivalências de notação ficam em `docs/NOTATION.md`.
-
-## Índice de destino proposto dos 64 arquivos da raiz
-
-### Permanecem na raiz (2)
-
-- `README.md`
+- `CITATION.cff`
 - `LICENSE`
+- `README.md`
 
-### `notebooks/` — notebooks e scripts (9)
+Pastas na raiz: `archive/`, `data/`, `docs/`, `media/`, `notebooks/`, `preregistration/` e `results/`.
 
-- `CDG_2.ipynb`
-- `Constante_de_Estrutura_Fina_e_PNO.ipynb`
-- `FRBs.ipynb`
-- `GW190521.ipynb`
-- `Hipótese_experimental_PVGU–H5.ipynb`
-- `NOTEBOOK_PVGU_—_FRB_20121102A.ipynb`
-- `Princípio_da_Vibração_Geométrica_Universal_(PGVU).ipynb`
-- `hipótese_experimental_pvgu–h5.py`
-- `is_cosmic_acceleration_a_physical_energy_or_a_geometric_effect_a_data_driven_test_of_cdm_vs_pvgu_using_pantheonplus_and_desi.ipynb`
+## `archive/` (5 arquivos)
 
-### `data/` — dados com proveniência (34)
+Cópias e versões antigas preservadas:
 
+- `Cópia de Viagem interestelar_`
+- `Cópia_de_Sagittarius_A_vs_Boötes_Void_Teste_de_Complementaridade_Vibracional_Geométrica.ipynb`
+- `PVGU_TRME_v3.csv`
+- `PVGU_TRME_v4.csv`
+- `PVGU_TRME_v5.csv`
+
+## `data/` (34 arquivos)
+
+- `anova.csv`
+- `bootstrap_results.csv`
 - `BOSS_DR12_VOID_MAO2017.csv`
 - `BOSS_DR12_VOID_MAO2017.xlsx`
+- `correlation.csv`
+- `kruskal.csv`
+- `ks_test.csv`
+- `network_class_summary.csv`
 - `PVGU_DMIG_v1_results.csv`
 - `PVGU_DMIG_v2.csv`
 - `PVGU_DMIG_v3_results.csv`
@@ -57,8 +39,8 @@ Raiz enxuta, apenas com:
 - `PVGU_EGD_top20.csv`
 - `PVGU_FULL_REBUILD_augmented_voids.csv`
 - `PVGU_FULL_REBUILD_summary_correlations.csv`
-- `PVGU_OBS_2_TRME.csv`
 - `PVGU_OBS_2_catalog.csv`
+- `PVGU_OBS_2_TRME.csv`
 - `PVGU_OBS_3_catalog.csv`
 - `PVGU_OBS_3_robust.csv`
 - `PVGU_OBS_catalog.csv`
@@ -75,45 +57,56 @@ Raiz enxuta, apenas com:
 - `PVGU_TRME_v6.csv`
 - `PVGU_VOID_RM_core_metrics.csv`
 - `PVGU_VOID_RM_radial_raw.csv`
-- `anova.csv`
-- `bootstrap_results.csv`
-- `correlation.csv`
-- `kruskal.csv`
-- `ks_test.csv`
-- `network_class_summary.csv`
 
-### `docs/` — documentos, PDFs e textos sem extensão (12)
+## `docs/` (14 arquivos + `refoundation/`)
 
 - `Consolidação epistemológica - PVGU_`
 - `Constante de Estrutura Fina e PNO - Colab.pdf`
-- `EQUATIONS.md`
 - `EQUAÇÕES`
+- `EQUATIONS.md`
 - `Esferas cratera lunar Webb_`
 - `FUNDAMENTO TEÓRICOS - PVGU.pdf`
 - `Hipótese experimental PVGU–H5`
+- `NOTATION.md`
+- `ORGANIZACAO.md` (este arquivo)
 - `PNO-ONTI.pdf`
 - `POSTULADO`
 - `POSTULATES.md`
 - `Sagittarius A_ vs Boötes Void Teste de Complementaridade Vibracional Geométrica - Colab(1).pdf`
 - `Vazio de Boots - Colab.pdf`
+- `refoundation/MANIFESTO_SYNC_DRIVE_MASTER.md`
 
-### `media/` — imagens (2)
+## `media/` (2 arquivos)
 
 - `PVGU_network_boxplot.png`
 - `PVGU_network_scatter.png`
 
-### `archive/` — duplicatas exatas e cópias, sem exclusão (5)
+## `notebooks/` (9 arquivos)
 
-- `Cópia de Viagem interestelar_`
-- `Cópia_de_Sagittarius_A_vs_Boötes_Void_Teste_de_Complementaridade_Vibracional_Geométrica.ipynb`
-- `PVGU_TRME_v3.csv`
-- `PVGU_TRME_v4.csv`
-- `PVGU_TRME_v5.csv`
+- `CDG_2.ipynb`
+- `Constante_de_Estrutura_Fina_e_PNO.ipynb`
+- `FRBs.ipynb`
+- `GW190521.ipynb`
+- `Hipótese_experimental_PVGU–H5.ipynb`
+- `NOTEBOOK_PVGU_—_FRB_20121102A.ipynb`
+- `Princípio_da_Vibração_Geométrica_Universal_(PGVU).ipynb`
+- `hipótese_experimental_pvgu–h5.py`
+- `is_cosmic_acceleration_a_physical_energy_or_a_geometric_effect_a_data_driven_test_of_cdm_vs_pvgu_using_pantheon_and_the_void_method.ipynb`
 
-Total conferido: 2 + 9 + 34 + 12 + 2 + 5 = **64 arquivos**.
+## `preregistration/` (2 arquivos)
 
-## Próximos passos
+- `CPC05_preregistration.md`
+- `PVGU_CPC05_preregistration_v1.md`
 
-1. Revisão e merge deste PR pelo autor.
-2. PRs de movimentação, um lote por vez (notebooks, dados, documentos, mídia, arquivo), cada um com índice antigo → novo.
-3. Manifesto com hashes do material que permanece no Drive MASTER.
+## `results/` (1 arquivo)
+
+- `results.json`
+
+## Histórico dos lotes
+
+- Lote 1: notebooks e código para `notebooks/`.
+- Lote 2: 34 arquivos de dados para `data/`.
+- Lote 3: 12 documentos para `docs/` e 2 imagens para `media/`.
+- Lote 4: 5 arquivos para `archive/` e atualização deste índice.
+
+Total: 72 arquivos (4 na raiz e 68 nas pastas).
