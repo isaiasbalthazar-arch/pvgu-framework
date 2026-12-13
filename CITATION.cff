@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Se usar este trabalho, cite-o como abaixo. / If you use this work, please cite it as below."
+title: "PVGU — Princípio da Vibração Geométrica Universal"
+authors:
+  - family-names: "Balthazar da Silva"
+    given-names: "Isaías"
+url: "https://universoemparadoxo.blogspot.com"
+repository-code: "https://github.com/isaiasbalthazar-arch/pvgu-framework"
+license: MIT
+abstract: >-
+  Programa de investigação científica independente em cosmologia e temas lunares: meio geométrico responsivo, diagnóstico tensorial Q/S/M_L, setores de confronto CPC e método PNO/ONTI. Explorar sem a obrigação de descobrir.
