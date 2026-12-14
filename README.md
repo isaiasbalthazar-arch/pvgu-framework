@@ -103,27 +103,23 @@ Across multiple scales.
 
 ```text
 pvgu-framework/
-
 ├── README.md
 ├── LICENSE
-
-├── core_theory/
-│   ├── POSTULATES.md
-│   ├── EQUATIONS.md
-│   ├── GLOSSARY.md
-│   └── PREDICTIONS_CATALOG.md
-
-├── cosmological_tests/
-├── astrophysical_tests/
-├── gravitational_waves/
-├── exploratory/
-├── notebooks/
+├── CITATION.cff
+├── .gitignore
+├── archive/
 ├── data/
-├── results/
-└── docs/
+├── docs/
+├── media/
+├── notebooks/
+├── preregistration/
+└── results/
 ```
 
----
+Proposta futura: a estrutura temática está registrada em [docs/MAPA_TEMATICO.md
+](docs/MAPA_TEMATICO.md), ainda não aplicada; nenhum arquivo foi movido ou apagado.
+
+----
 
 # Canonical Tier-0 Documentation
 
