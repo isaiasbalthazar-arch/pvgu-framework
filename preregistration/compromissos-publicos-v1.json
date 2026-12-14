@@ -1,0 +1,31 @@
+{
+  "schema": "PVGU-46B-CPC05-seed-commitment-v1",
+  "algorithm": "SHA-256",
+  "domain": "PVGU|46B|CPC-05|seed-commitment-v1",
+  "encoding": "ASCII",
+  "canonicalization": "domain|id|seed_decimal|nonce_lowercase_hex; no newline",
+  "seed_range": [
+    1,
+    4294967295
+  ],
+  "nonce_bits": 256,
+  "roles": "not assigned; freeze protocol and roles before generation",
+  "commitments": [
+    {
+      "id": "S01",
+      "sha256": "e20d9b6c9b1ad45301ca4153a6852243ccfc81ce521109e4daa9ae6283147eb3"
+    },
+    {
+      "id": "S02",
+      "sha256": "dfc1a19abfce36e7ce99c6f591aa407ffab40ba0fa62a7820074438c2ffc1783"
+    },
+    {
+      "id": "S03",
+      "sha256": "6d52f043e1727d266dfae9a62c715c56cf16c327b0d57e53b9385d609cfb719b"
+    },
+    {
+      "id": "S04",
+      "sha256": "0cb43197a340ad87e0e27ac15a3a82fb9bc14df3b7e93a393e7745980254012e"
+    }
+  ]
+}
