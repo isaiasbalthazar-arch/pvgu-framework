@@ -106,7 +106,6 @@ A correspondência abaixo é de navegação. Um mesmo arquivo pode pertencer cie
 |---|---|
 | Notebooks de FRB e constante de estrutura fina/PNO em `notebooks/` | Fenômenos astrofísicos e física fundamental aplicada |
 | Documentos sobre Sagittarius A*, Vazio de Boötes, estrutura fina e PNO em `docs/` | Complementaridade buraco negro–vazio e testes astrofísicos |
-| Documento sobre esferas da cratera lunar Webb em `docs/` | Tecnoassinaturas, PNO/ONTI e investigação lunar |
 | Dados de rede e tabelas estatísticas em `data/` | Apoio quantitativo transversal |
 | Imagens de rede em `media/` | Figuras de apoio, sem mudar de pasta por tema |
 
