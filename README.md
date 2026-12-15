@@ -93,7 +93,6 @@ Across multiple scales.
 
 ## Technosignature Research
 
-- Lunar Webb crater investigations
 - Operational Naturalness Paradox (PNO)
 - Operational Naturalness Tension Index (ONTI)
 
@@ -187,14 +186,6 @@ https://doi.org/10.5281/zenodo.18511558
 **The Universal Geometric Vibration Principle (PVGU): A Nonlinear Effective Field Framework for Modulated Propagation in Spacetime**
 
 https://doi.org/10.5281/zenodo.19462336
-
----
-
-## Lunar Technosignature Investigation
-
-**Spherical Structures in Webb Crater: A Multisensory Analysis under PNO and ONTI**
-
-https://doi.org/10.5281/zenodo.18489082
 
 ---
 
