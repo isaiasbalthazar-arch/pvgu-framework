@@ -1,0 +1,75 @@
+{
+  "schema": "PVGU-CPC05A1-R5-seed-commitment-v2",
+  "algorithm": "SHA-256",
+  "domain": "PVGU|46B|CPC-05A.1-R5|seed-commitment-v2",
+  "canonicalization": "domain|id|seed_decimal|nonce_lowercase_hex; no newline",
+  "encoding": "ASCII",
+  "seed_range": [
+    1,
+    4294967295
+  ],
+  "nonce_bits": 256,
+  "roles": {
+    "S01": "validacao",
+    "S02": "confirmatoria",
+    "S03": "confirmatoria",
+    "S04": "confirmatoria"
+  },
+  "commitments": [
+    {
+      "id": "S01",
+      "role": "validacao",
+      "sha256": "26adf83d5d1bcfce20532e9557552a93019ac3c721a3d88d4465969c4441a8d2"
+    },
+    {
+      "id": "S02",
+      "role": "confirmatoria",
+      "sha256": "b2447705f2b2da82cdc6c5aea1f62a6262baed325ed433af8b8e4edf8494ed8f"
+    },
+    {
+      "id": "S03",
+      "role": "confirmatoria",
+      "sha256": "81fecd1b7d7e5f95cec2c531c359121348378c4d920fa0c6084f7d36899c0595"
+    },
+    {
+      "id": "S04",
+      "role": "confirmatoria",
+      "sha256": "b76987bbf38fbbafd39537773f6c1b2cf40fc5d2bafdd09201fde51dcec5af4a"
+    }
+  ],
+  "conditions": [
+    "S01 validacao fora da alegacao; S02-S04 confirmatorias",
+    "codigo/criterios R5 congelados antes de acessar S02-S04",
+    "todos resultados confirmatorios preservados",
+    "custodia privada fora de GitHub/Drive/dev ate revelacao",
+    "caixas como unidades independentes"
+  ],
+  "sig_adapter": {
+    "schema": "PVGU-R6-SIG-v0.10.1RC-adapter-v1",
+    "sig_version": "v0.10.1 RC",
+    "sig_seed_material": "master_hex_256_bits_in_custody_only",
+    "numeric_seed_derivation": "sha256(PVGU|46B|CPC-05A.1-R5|derive-numeric-seed-v1|id|master_hex)[0:4] big-endian mod 4294967295 + 1",
+    "commitments": {
+      "S01": {
+        "role": "validation",
+        "commitment": "8906558233384f04482cd63a9a21393338a04173823d59178061a68940341245",
+        "uniqueness_tag": "2ccce0283a25cb037d576bfb1e2ea0b4baf34d8bea1eb3b57f0c2f20efcfe5f9"
+      },
+      "S02": {
+        "role": "confirmatory",
+        "commitment": "af250e690a735b9efc5ad1371c36e485b1919dc37f4b43ed4702f9a05ef54091",
+        "uniqueness_tag": "73b36a2dbe0a2cdbaa5b1924896e78325385f3047373f786334eea71c71c556a"
+      },
+      "S03": {
+        "role": "confirmatory",
+        "commitment": "4de850fa5fa2d058b34d2ecb9f12fa8305da3a4b730ac5508636fd2aabf2b6ae",
+        "uniqueness_tag": "9abe1cffde3782f09215690e3dd78a60b23b85e80cc063895462bec1397acc64"
+      },
+      "S04": {
+        "role": "confirmatory",
+        "commitment": "fcf46a51af890fb0f0099e0f55f0c5a6dd8d61d99507a994bd2fbd9abf59c1b6",
+        "uniqueness_tag": "7c0f646ecac57894ddc35c9d4283786e776417120bae1ac6fd36f206584aba3b"
+      }
+    }
+  }
+}

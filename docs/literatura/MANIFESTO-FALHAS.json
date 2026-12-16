@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "engine": "literature-intelligence-alpha-0.2-integrada",
+  "generated_utc": "2026-12-16T02:54:19.239064+00:00",
+  "serial_single_connection": true,
+  "min_interval_s": 3,
+  "rate_limit_policy": "backoff recorded; on HTTP 429 stop without insisting",
+  "requests": [
+    {
+      "topic": "torque_mare",
+      "query": "all:\"tidal torque\" OR all:\"tidal alignment\"",
+      "start": 0,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22tidal+torque%22+OR+all%3A%22tidal+alignment%22&start=0&max_results=5&sortBy=submittedDate&sortOrder=descending",
+      "started_utc": "2026-12-16T02:53:56.156961+00:00",
+      "monotonic_start": 2783.213552335,
+      "interval_since_previous_start_s": null,
+      "status": 200,
+      "outcome": "success",
+      "bytes": 13698,
+      "sha256": "37ce088bb19728e2f32069a4f31a197d70a5caef69713818d0ab5bec2175f71e",
+      "raw_file": "raw/torque_mare_p0000.xml",
+      "entries": 5,
+      "total_results": 482,
+      "finished_utc": "2026-12-16T02:53:57.936041+00:00",
+      "duration_s": 1.779
+    },
+    {
+      "topic": "torque_mare",
+      "query": "all:\"tidal torque\" OR all:\"tidal alignment\"",
+      "start": 5,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22tidal+torque%22+OR+all%3A%22tidal+alignment%22&start=5&max_results=5&sortBy=submittedDate&sortOrder=descending",
+      "started_utc": "2026-12-16T02:53:59.219584+00:00",
+      "monotonic_start": 2786.27618098,
+      "interval_since_previous_start_s": 3.063,
+      "status": 200,
+      "outcome": "success",
+      "bytes": 13386,
+      "sha256": "7ea346fce0b59f541f487e85e88b99f527ff0875ae7c57a2b3b004cc703a3025",
+      "raw_file": "raw/torque_mare_p0005.xml",
+      "entries": 5,
+      "total_results": 482,
+      "finished_utc": "2026-12-16T02:54:00.741418+00:00",
+      "duration_s": 1.522
+    },
+    {
+      "topic": "teia_cosmica",
+      "query": "all:\"cosmic web\" AND all:alignment",
+      "start": 0,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22cosmic+web%22+AND+all%3Aalignment&start=0&max_results=5&sortBy=submittedDate&sortOrder=descending",
+      "started_utc": "2026-12-16T02:54:02.317770+00:00",
+      "monotonic_start": 2789.374378124,
+      "interval_since_previous_start_s": 3.098,
+      "status": 200,
+      "outcome": "success",
+      "bytes": 16604,
+      "sha256": "c9ced3dc03a58c11830231e5e88d430e5ca5eae42d91b336c334e594f95342ff",
+      "raw_file": "raw/teia_cosmica_p0000.xml",
+      "entries": 5,
+      "total_results": 169,
+      "finished_utc": "2026-12-16T02:54:03.726105+00:00",
+      "duration_s": 1.408
+    },
+    {
+      "topic": "teia_cosmica",
+      "query": "all:\"cosmic web\" AND all:alignment",
+      "start": 5,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22cosmic+web%22+AND+all%3Aalignment&start=5&max_results=5&sortBy=submittedDate&sortOrder=descending",
+      "started_utc": "2026-12-16T02:54:05.416585+00:00",
+      "monotonic_start": 2792.473186396,
+      "interval_since_previous_start_s": 3.099,
+      "status": 200,
+      "outcome": "success",
+      "bytes": 14203,
+      "sha256": "76a4ca2c3c7b821fd957d8ae72b84d88741d67bfaa833a8a6dca5fd4678d61f9",
+      "raw_file": "raw/teia_cosmica_p0005.xml",
+      "entries": 5,
+      "total_results": 169,
+      "finished_utc": "2026-12-16T02:54:08.228259+00:00",
+      "duration_s": 2.812
+    },
+    {
+      "topic": "tensao_hubble",
+      "query": "all:\"Hubble tension\"",
+      "start": 0,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Hubble+tension%22&start=0&max_results=5&sortBy=submittedDate&sortOrder=descending",
+      "started_utc": "2026-12-16T02:54:08.466870+00:00",
+      "monotonic_start": 2795.523467523,
+      "interval_since_previous_start_s": 3.05,
+      "status": 200,
+      "outcome": "success",
+      "bytes": 12601,
+      "sha256": "c95309a63c6f479b8e9c5008e20c91324e0e9948c531e0799720a8c5e115aec8",
+      "raw_file": "raw/tensao_hubble_p0000.xml",
+      "entries": 5,
+      "total_results": 1106,
+      "finished_utc": "2026-12-16T02:54:09.922594+00:00",
+      "duration_s": 1.456
+    },
+    {
+      "topic": "tensao_hubble",
+      "query": "all:\"Hubble tension\"",
+      "start": 5,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Hubble+tension%22&start=5&max_results=5&sortBy=submittedDate&sortOrder=descending",
+      "started_utc": "2026-12-16T02:54:11.517072+00:00",
+      "monotonic_start": 2798.573667868,
+      "interval_since_previous_start_s": 3.05,
+      "status": 200,
+      "outcome": "success",
+      "bytes": 14296,
+      "sha256": "15939e2f16ce0f678c1de4c16f6022bef474eda00d8bdb3a19980328194e1c3a",
+      "raw_file": "raw/tensao_hubble_p0005.xml",
+      "entries": 5,
+      "total_results": 1106,
+      "finished_utc": "2026-12-16T02:54:13.071553+00:00",
+      "duration_s": 1.554
+    },
+    {
+      "topic": "tecnoassinaturas",
+      "query": "all:technosignature OR all:\"lunar anomaly\"",
+      "start": 0,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3Atechnosignature+OR+all%3A%22lunar+anomaly%22&start=0&max_results=5&sortBy=submittedDate&sortOrder=descending",
+      "started_utc": "2026-12-16T02:54:14.568119+00:00",
+      "monotonic_start": 2801.62471837,
+      "interval_since_previous_start_s": 3.051,
+      "status": 200,
+      "outcome": "success",
+      "bytes": 14970,
+      "sha256": "9e0c1c64205b425a6cec5fd848e3915d2120a87073e73c51d1a42c8eb63a950b",
+      "raw_file": "raw/tecnoassinaturas_p0000.xml",
+      "entries": 5,
+      "total_results": 234,
+      "finished_utc": "2026-12-16T02:54:16.100609+00:00",
+      "duration_s": 1.532
+    },
+    {
+      "topic": "tecnoassinaturas",
+      "query": "all:technosignature OR all:\"lunar anomaly\"",
+      "start": 5,
+      "url": "https://export.arxiv.org/api/query?search_query=all%3Atechnosignature+OR+all%3A%22lunar+anomaly%22&start=5&max_results=5&sortBy=submittedDate&sortOrder=descending",
+      "started_utc": "2026-12-16T02:54:17.618370+00:00",
+      "monotonic_start": 2804.674969932,
+      "interval_since_previous_start_s": 3.05,
+      "status": 200,
+      "outcome": "success",
+      "bytes": 14057,
+      "sha256": "9c600d8229b289b5e2b69328653e0991e0e0e6d54ef0128d1b043b1076ec39e0",
+      "raw_file": "raw/tecnoassinaturas_p0005.xml",
+      "entries": 5,
+      "total_results": 234,
+      "finished_utc": "2026-12-16T02:54:19.228015+00:00",
+      "duration_s": 1.61
+    }
+  ],
+  "files": {
+    "raw/tecnoassinaturas_p0000.xml": {
+      "bytes": 14970,
+      "sha256": "9e0c1c64205b425a6cec5fd848e3915d2120a87073e73c51d1a42c8eb63a950b"
+    },
+    "raw/tecnoassinaturas_p0005.xml": {
+      "bytes": 14057,
+      "sha256": "9c600d8229b289b5e2b69328653e0991e0e0e6d54ef0128d1b043b1076ec39e0"
+    },
+    "raw/teia_cosmica_p0000.xml": {
+      "bytes": 16604,
+      "sha256": "c9ced3dc03a58c11830231e5e88d430e5ca5eae42d91b336c334e594f95342ff"
+    },
+    "raw/teia_cosmica_p0005.xml": {
+      "bytes": 14203,
+      "sha256": "76a4ca2c3c7b821fd957d8ae72b84d88741d67bfaa833a8a6dca5fd4678d61f9"
+    },
+    "raw/tensao_hubble_p0000.xml": {
+      "bytes": 12601,
+      "sha256": "c95309a63c6f479b8e9c5008e20c91324e0e9948c531e0799720a8c5e115aec8"
+    },
+    "raw/tensao_hubble_p0005.xml": {
+      "bytes": 14296,
+      "sha256": "15939e2f16ce0f678c1de4c16f6022bef474eda00d8bdb3a19980328194e1c3a"
+    },
+    "raw/torque_mare_p0000.xml": {
+      "bytes": 13698,
+      "sha256": "37ce088bb19728e2f32069a4f31a197d70a5caef69713818d0ab5bec2175f71e"
+    },
+    "raw/torque_mare_p0005.xml": {
+      "bytes": 13386,
+      "sha256": "7ea346fce0b59f541f487e85e88b99f527ff0875ae7c57a2b3b004cc703a3025"
+    },
+    "resultados.json": {
+      "bytes": 26577,
+      "sha256": "61e07ebf234044b70c12206f9fb775a5468ac60c803a677bcaa6c799c59b0751"
+    }
+  },
+  "failures": []
+}

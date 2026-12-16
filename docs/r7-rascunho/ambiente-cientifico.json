@@ -1,0 +1,26 @@
+{
+  "code_hashes": {
+    "entrypoint_r7_s01.py": "7c329f62395d68b293e420305258e958e519717b0a47713017ed7ae318098ecb",
+    "pvgu_r5/__init__.py": "a9f8e143a23d7343d69f956cfa7c22ebc91430f43e5be944dd7661aa0a0238f0",
+    "pvgu_r5/cosmology.py": "1028b694dce3541ed675c1f5157c1472147eea6fb0eaee3b1fbf76081e0ec2ad",
+    "pvgu_r5/generator.py": "c63e1e2d442b509200f3914c027d32be556b3d89e272422d94e0958da4f50edc",
+    "pvgu_r5/observable.py": "cc11e1f1532a781df748241710cc30785ea96c69e94972d4735a83fe8a1eff3a",
+    "pvgu_r5/sig_guard.py": "121741cbec874228e2d6fe92f17298bbf773eef953bbacd3154995ad10c21d3e",
+    "pvgu_r5/validation.py": "d120bb96df331625f2a3f1dc05c43114aebcddfcb159b90a45a6b4aa9b9a014f"
+  },
+  "entrypoint_sha256": "7c329f62395d68b293e420305258e958e519717b0a47713017ed7ae318098ecb",
+  "executable": "/home/hatch/workspace/goals/corre-o-de-links-e-seo-do-universo-em-paradoxo/files/pvgu-r7-2026-12-16/../pvgu-sre-p01p05/.venv-pinned/bin/python",
+  "executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+  "numpy_file_sha256": "93924ac4b793328947dfd9eb9355e54eccdfd26a92c8dd52188aed2e52c7eb38",
+  "numpy_version": "2.3.5",
+  "platform": "Linux-7.0.0-57-generic-x86_64-with-glibc2.39",
+  "profile": "scientific-numpy (PROPOSTO - exige extensao SIG homologada)",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "result_limit_bytes_proposed": 16777216,
+  "sig_sha256": "8a4f03c8fafd01fba80fb30339c3cbab5ee5adb60beff46a74a642252ad5288b",
+  "timeout_seconds_proposed": 21600,
+  "worker_flags_proposed": [
+    "-I",
+    "-B"
+  ]
+}

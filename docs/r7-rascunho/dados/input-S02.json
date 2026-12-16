@@ -1,0 +1,31 @@
+{
+  "definition": {
+    "R_mpc_h": [
+      8.0,
+      16.0
+    ],
+    "bands_source": "R4_2026-12-15",
+    "box_mpc_h": 600.0,
+    "frame": "lagrangian",
+    "n_grid": 256,
+    "n_sampled_ids": 262144,
+    "nyquist": "zeroed_in_tidal_operator_and_spectral_derivative",
+    "observable": "M_L",
+    "pairing": "same_particle_ids",
+    "pk_estimator": "cic_corrected_no_shot_subtraction_nyquist_excluded",
+    "sample_stride": 4,
+    "sampling": "CIC_at_particle_position_each_epoch",
+    "smoothing": "gaussian_sigma_R_mpc_h",
+    "t_cmb_K": 2.725,
+    "weights": "uniform",
+    "z_hist": [
+      0.5,
+      1.0
+    ],
+    "z_target": 0.0
+  },
+  "outdir": "NAO-AUTORIZADO-S02-aguarda-aprovacao-validacao",
+  "r7_authorization_scope": "none",
+  "role": "confirmatory",
+  "unit": "S02"
+}

@@ -1,0 +1,22 @@
+{
+  "address_space_limit_bytes": 17179869184,
+  "executable_path": "/home/hatch/workspace/goals/corre-o-de-links-e-seo-do-universo-em-paradoxo/files/pvgu-sre-p01p05/.venv-pinned/bin/python",
+  "executable_sha256": "e50d468e8b0adfb05733f5b87b3cff34829c4a8c1aea50c865aa8bdfe4bb150f",
+  "extension_sha256": "345026acf6e40877d1861f7b69df584741e80eb2252365b665dec6c8f87c8fd0",
+  "flags": [
+    "-I",
+    "-B"
+  ],
+  "frozen_sig_sha256": "8a4f03c8fafd01fba80fb30339c3cbab5ee5adb60beff46a74a642252ad5288b",
+  "min_available_memory_bytes": 5368709120,
+  "numpy_file_sha256": "93924ac4b793328947dfd9eb9355e54eccdfd26a92c8dd52188aed2e52c7eb38",
+  "numpy_version": "2.3.5",
+  "output_dir": "/home/hatch/workspace/goals/corre-o-de-links-e-seo-do-universo-em-paradoxo/files/pvgu-caixas/S01-validacao",
+  "output_limit_bytes": 2147483648,
+  "profile": "scientific-numpy-pinned",
+  "result_limit_bytes": 16777216,
+  "rss_limit_bytes": 6442450944,
+  "threads": 4,
+  "timeout_seconds": 21600,
+  "worker_sha256": "758bffa88a58968c98430898a1d9c762f24459b1e5bbec1c7243bb3556b0b78a"
+}

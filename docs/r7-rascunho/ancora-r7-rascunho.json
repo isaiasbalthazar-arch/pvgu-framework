@@ -1,0 +1,184 @@
+{
+  "alert_rules": {
+    "corroboration_required_from": 3,
+    "max_level": 4
+  },
+  "allowed_phases": [
+    "preregistration",
+    "validation",
+    "confirmatory",
+    "review"
+  ],
+  "anchor_version": "RASCUNHO-0.1-aguarda-decisao-Isaias",
+  "authority": "Isaias Balthazar da Silva (decisao R7 pendente)",
+  "authority_public_key": "PENDENTE-chave-autoridade-distinta",
+  "authorization_scope": "S01 exclusiva; S02-S04 bloqueadas",
+  "code_hashes": {
+    "entrypoint_r7_s01.py": "7c329f62395d68b293e420305258e958e519717b0a47713017ed7ae318098ecb",
+    "pvgu_r5/__init__.py": "a9f8e143a23d7343d69f956cfa7c22ebc91430f43e5be944dd7661aa0a0238f0",
+    "pvgu_r5/cosmology.py": "1028b694dce3541ed675c1f5157c1472147eea6fb0eaee3b1fbf76081e0ec2ad",
+    "pvgu_r5/generator.py": "c63e1e2d442b509200f3914c027d32be556b3d89e272422d94e0958da4f50edc",
+    "pvgu_r5/observable.py": "cc11e1f1532a781df748241710cc30785ea96c69e94972d4735a83fe8a1eff3a",
+    "pvgu_r5/sig_guard.py": "121741cbec874228e2d6fe92f17298bbf773eef953bbacd3154995ad10c21d3e",
+    "pvgu_r5/validation.py": "d120bb96df331625f2a3f1dc05c43114aebcddfcb159b90a45a6b4aa9b9a014f"
+  },
+  "commitments": {
+    "S01": {
+      "commitment": "8906558233384f04482cd63a9a21393338a04173823d59178061a68940341245",
+      "role": "validation",
+      "uniqueness_tag": "2ccce0283a25cb037d576bfb1e2ea0b4baf34d8bea1eb3b57f0c2f20efcfe5f9"
+    },
+    "S02": {
+      "commitment": "af250e690a735b9efc5ad1371c36e485b1919dc37f4b43ed4702f9a05ef54091",
+      "role": "confirmatory",
+      "uniqueness_tag": "73b36a2dbe0a2cdbaa5b1924896e78325385f3047373f786334eea71c71c556a"
+    },
+    "S03": {
+      "commitment": "4de850fa5fa2d058b34d2ecb9f12fa8305da3a4b730ac5508636fd2aabf2b6ae",
+      "role": "confirmatory",
+      "uniqueness_tag": "9abe1cffde3782f09215690e3dd78a60b23b85e80cc063895462bec1397acc64"
+    },
+    "S04": {
+      "commitment": "fcf46a51af890fb0f0099e0f55f0c5a6dd8d61d99507a994bd2fbd9abf59c1b6",
+      "role": "confirmatory",
+      "uniqueness_tag": "7c0f646ecac57894ddc35c9d4283786e776417120bae1ac6fd36f206584aba3b"
+    }
+  },
+  "commitments_hash": "6455434e2cf06589ea753c859ed5b1a032eb32543526daa012b620fdc6d9b976",
+  "counts": {
+    "confirmatory": 3,
+    "validation": 1
+  },
+  "created_at": "2026-12-16",
+  "criteria_hash": "14ecf42208ccf9e8dc6670cad95ccc2210d35a2a627a6a0e2c0ce7aa6c4077ba",
+  "data_by_seed": {
+    "S01": {
+      "input.json": "2eb3a52ad66b77f9380ed1d6a5d0a5c2959dffc08a24d724976c5e59fafd43d0"
+    },
+    "S02": {
+      "input.json": "ed215cd264c9e7a241ef9528222b5b7b02cf38b4b7d755a5311d0dff34e478b1"
+    },
+    "S03": {
+      "input.json": "a3868302fca5247970ceeea55706979137387318d13846ce1e6b95d36cabd763"
+    },
+    "S04": {
+      "input.json": "723a80b0b25601d474598e70c6755005dbbf4bc6ee92782764dfee0845fa7a39"
+    }
+  },
+  "dependency_classification": {
+    "S01": {
+      "byte_status": "BYTE_DISTINCT",
+      "classification": "INDEPENDENCE_UNVERIFIED",
+      "equivalent_semantic_hashes": [],
+      "equivalent_with": [],
+      "semantic_status": "NO_EQUIVALENCE_DETECTED",
+      "shared_content_hashes": [],
+      "shared_with": []
+    },
+    "S02": {
+      "byte_status": "BYTE_DISTINCT",
+      "classification": "INDEPENDENCE_UNVERIFIED",
+      "equivalent_semantic_hashes": [],
+      "equivalent_with": [],
+      "semantic_status": "NO_EQUIVALENCE_DETECTED",
+      "shared_content_hashes": [],
+      "shared_with": []
+    },
+    "S03": {
+      "byte_status": "BYTE_DISTINCT",
+      "classification": "INDEPENDENCE_UNVERIFIED",
+      "equivalent_semantic_hashes": [],
+      "equivalent_with": [],
+      "semantic_status": "NO_EQUIVALENCE_DETECTED",
+      "shared_content_hashes": [],
+      "shared_with": []
+    },
+    "S04": {
+      "byte_status": "BYTE_DISTINCT",
+      "classification": "INDEPENDENCE_UNVERIFIED",
+      "equivalent_semantic_hashes": [],
+      "equivalent_with": [],
+      "semantic_status": "NO_EQUIVALENCE_DETECTED",
+      "shared_content_hashes": [],
+      "shared_with": []
+    }
+  },
+  "entrypoint": {
+    "artifact": "entrypoint_r7_s01.py",
+    "function": "run"
+  },
+  "environment_hash": "45caf3a1f4a543d4fd609be41f5b755d53cfd1bbd3d735996bae8c2f01898d93",
+  "epoch_initial": 1,
+  "executor_ids": [
+    "executor-cientifico-1"
+  ],
+  "independence_attestation": null,
+  "issuer_public_key": "PENDENTE-chave-emissor-distinta",
+  "ledger_id": "PENDENTE-definir-na-homologacao-do-perfil-cientifico",
+  "mode": "PENDENTE-SYNTHETIC_ONLY-congelado-nao-executa-caixa-real",
+  "observable": {
+    "epochs": [
+      1.0,
+      0.5,
+      0.0
+    ],
+    "frame": "lagrangian",
+    "nyquist": "zeroed_in_tidal_operator_and_spectral_derivative",
+    "pairing": "particle_ids",
+    "scales": [
+      8,
+      16
+    ],
+    "smoothing": "gaussian_sigma_R_mpc_h",
+    "symbol": "M_L"
+  },
+  "permit_policy": {
+    "max_validity_seconds": 86400,
+    "revoke_on_incident": true,
+    "single_use": true
+  },
+  "protocol_doc_hash": "d5dd68b3b94d9cadcfcf02a9fff1bae1a3a084d9745f83f4d04b2588723ecf0f",
+  "protocol_id": "CPC-05A.1-R7-S01-VALIDATION",
+  "protocol_version": "R5-recongelado+R6v2-adaptador-aprovado",
+  "r6_commitments": [
+    {
+      "id": "S01",
+      "role": "validacao",
+      "sha256": "26adf83d5d1bcfce20532e9557552a93019ac3c721a3d88d4465969c4441a8d2"
+    },
+    {
+      "id": "S02",
+      "role": "confirmatoria",
+      "sha256": "b2447705f2b2da82cdc6c5aea1f62a6262baed325ed433af8b8e4edf8494ed8f"
+    },
+    {
+      "id": "S03",
+      "role": "confirmatoria",
+      "sha256": "81fecd1b7d7e5f95cec2c531c359121348378c4d920fa0c6084f7d36899c0595"
+    },
+    {
+      "id": "S04",
+      "role": "confirmatoria",
+      "sha256": "b76987bbf38fbbafd39537773f6c1b2cf40fc5d2bafdd09201fde51dcec5af4a"
+    }
+  ],
+  "r6_public_file_sha256": "f051aa468065322296ff8d2db0e20e9b52aeeb4981a30689c86027bec7d2852a",
+  "required_identities": {
+    "MC-15": 1e-12,
+    "MC-16": 1e-12
+  },
+  "semantic_hashes_by_seed": {
+    "S01": {
+      "input.json": "e6fb3f70e3ab556e34835e2e45bf2344308e58b9800a7bdd9d75dde14d981195"
+    },
+    "S02": {
+      "input.json": "09b327bc59ea2a87194495afe260f33fceea0e7f9ce1ea28b930cf7550a7c78a"
+    },
+    "S03": {
+      "input.json": "69a47809c377e89e7609d831fa97ab35dd20d1b9bdeb6ef0993b5017dbfec2a2"
+    },
+    "S04": {
+      "input.json": "ca3fe9132cb6952ba18735f30c637542be8f57b195d3495532cac39a20c946d0"
+    }
+  }
+}
