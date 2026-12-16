@@ -1,0 +1,69 @@
+{
+  "version": "291571bfa3d0",
+  "sha256": "d1a658b6d76e571b6f33eb3aab47ccc8344b7b3c43f8c794110aaf34693a5484",
+  "n": 38057,
+  "columns": 22,
+  "edm_zero": 228,
+  "fv_nonpositive": 49,
+  "hi_zero": 49,
+  "distance_max_abs_error": 0.050075455777630395,
+  "sg_velocity_error_quantiles": [
+    0.6969833388568752,
+    1.2159222433808046,
+    1.4714758857215058,
+    2.6588418495311807
+  ],
+  "equatorial_sg_angle_arcsec_quantiles": [
+    0.1325626592724101,
+    0.2089072475006639,
+    0.2359481077691612,
+    12.798885559963082
+  ],
+  "angle_gt_1arcsec": 3,
+  "H0_reference": 74.6,
+  "ds_abs_residual_quantiles": [
+    0.2874706218077563,
+    0.7611893203347789,
+    0.8919507693889683,
+    225.20043803075396
+  ],
+  "far_n": 35911,
+  "far_slope": 0.18839181551712808,
+  "far_inverse_slope": 5.308086220492326,
+  "far_pearson": 0.9999997215630757,
+  "far_natural_abs_residual_quantiles": [
+    1429.2058801319115,
+    6727.442124933213,
+    9909.557054334095,
+    16582.343881531746
+  ],
+  "far_scaled_abs_residual_quantiles": [
+    0.3509247479853457,
+    0.8971418686255106,
+    1.0633279305286043,
+    45.34308748276115
+  ],
+  "far_ln10_squared_abs_residual_quantiles": [
+    0.8115110391757412,
+    1.6895284322586122,
+    2.2188733286993294,
+    45.24661447301823
+  ],
+  "far_pub_std": 719.1327978309491,
+  "far_wf_std": 3817.0308209657082,
+  "far_vpec_equals_vpwf": 35789,
+  "all_vpec_std": 700.9348945319406
+}
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+
+exit=0

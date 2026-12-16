@@ -1,0 +1,32 @@
+{
+  "woodbury_max_abs": 1.2505552149377763e-12,
+  "reproduction_max_abs": 9.992007221626409e-16,
+  "n": 6764,
+  "checks": 14,
+  "all_verified": true,
+  "metadata_columns": [
+    "PGC",
+    "DMzp",
+    "eDM",
+    "D",
+    "Vhel",
+    "Vls",
+    "Vcmb",
+    "fV",
+    "Vpds",
+    "Vpwf",
+    "Vpec",
+    "Hi",
+    "logH",
+    "RA",
+    "DE",
+    "glon",
+    "glat",
+    "sgl",
+    "sgb",
+    "SGX",
+    "SGY",
+    "SGZ"
+  ],
+  "configurations": 24
+}

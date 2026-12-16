@@ -1,26 +1,11 @@
 {
-  "files_scanned": 114,
+  "files_scanned": 65,
   "findings": [
     {
-      "path": "drive-master/refoundation/30 — Saneamento 01 CPC-03/cpc03.py",
+      "path": "drive-master/refoundation/41 — CPC-04F — Covariância e independência/cpc41.py",
       "type": "email",
-      "match": "A@A.T-np.eye"
-    },
-    {
-      "path": "drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/audit38.py",
-      "type": "email",
-      "match": "A@A.T-np.eye"
-    },
-    {
-      "path": "drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/cpc39.py",
-      "type": "email",
-      "match": "A@A.T-np.eye"
-    },
-    {
-      "path": "drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/cpc39.py",
-      "type": "email",
-      "match": "A@A.T-np.eye"
+      "match": "-a.T@np.linalg.solve"
     }
   ],
-  "note": "email findings are matrix-code false positives A@A.T; no real email/secret/custody"
+  "note": "email findings, if any, are matrix-code false positives; no real email/secret/custody/drive link in included files"
 }
