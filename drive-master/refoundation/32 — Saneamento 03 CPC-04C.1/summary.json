@@ -1,0 +1,21 @@
+{
+  "version": "291571bfa3d0",
+  "sha256": "d1a658b6d76e571b6f33eb3aab47ccc8344b7b3c43f8c794110aaf34693a5484",
+  "n": 38057,
+  "far": 35911,
+  "nonpositive": 49,
+  "nonpositive_wf_zero": 49,
+  "nonpositive_vpec_ds": 49,
+  "table4_n": 10,
+  "table4_DS_equal": 10,
+  "table4_WF_equal": 0,
+  "table4_WF_log10_median_abs": 0.33111562243185944,
+  "table4_WF_log10_max_abs": 0.42362844456260973,
+  "table4_WF_ln_median_abs": 418.86993092406567,
+  "cmb_ramp_le1": 38057,
+  "far_std_wf_pub": 719.097560412817,
+  "far_std_wf_ln": 3817.0308209657082,
+  "far_sigma_wf_median": 3553.8367971725456,
+  "slope": 0.18839181551712808,
+  "ln10": 2.302585092994046
+}

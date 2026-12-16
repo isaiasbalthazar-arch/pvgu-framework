@@ -1,0 +1,15 @@
+file,verified
+block_dispersion.csv,True
+checks.csv,True
+cpc40.py,True
+exitcode,True
+folds.csv,True
+input_audit.csv,True
+observables.csv,True
+protocolo.md,True
+relatorio.md,True
+run.log,True
+skips.csv,True
+status_cpc.csv,True
+summary.csv,True
+CF4 original CSV,True

@@ -1,0 +1,20 @@
+IDs: 108 cell records: 5195 text output variants 63 related pairs 14
+groups multiple output variants 4
+exact byte duplicates: 34
+highest overlap:
+{'a': 'G06', 'b': 'G11', 'common_distinct_cells': 263, 'jaccard': 0.9887218045112782, 'coverage_smaller': 1.0}
+{'a': 'G06', 'b': 'G17', 'common_distinct_cells': 86, 'jaccard': 0.3269961977186312, 'coverage_smaller': 1.0}
+{'a': 'G11', 'b': 'G17', 'common_distinct_cells': 86, 'jaccard': 0.3233082706766917, 'coverage_smaller': 1.0}
+{'a': 'G29', 'b': 'G30', 'common_distinct_cells': 43, 'jaccard': 0.9772727272727273, 'coverage_smaller': 1.0}
+{'a': 'G33', 'b': 'G53', 'common_distinct_cells': 6, 'jaccard': 0.06382978723404255, 'coverage_smaller': 1.0}
+{'a': 'G07', 'b': 'G16', 'common_distinct_cells': 2, 'jaccard': 0.2, 'coverage_smaller': 1.0}
+{'a': 'G46', 'b': 'G50', 'common_distinct_cells': 2, 'jaccard': 0.09090909090909091, 'coverage_smaller': 1.0}
+{'a': 'G28', 'b': 'G52', 'common_distinct_cells': 73, 'jaccard': 0.7156862745098039, 'coverage_smaller': 0.9240506329113924}
+{'a': 'G03', 'b': 'G31', 'common_distinct_cells': 38, 'jaccard': 0.5846153846153846, 'coverage_smaller': 0.8444444444444444}
+{'a': 'G18', 'b': 'G28', 'common_distinct_cells': 7, 'jaccard': 0.08641975308641975, 'coverage_smaller': 0.7777777777777778}
+{'a': 'G18', 'b': 'G52', 'common_distinct_cells': 7, 'jaccard': 0.07142857142857142, 'coverage_smaller': 0.7777777777777778}
+{'a': 'G15', 'b': 'G57', 'common_distinct_cells': 2, 'jaccard': 0.25, 'coverage_smaller': 0.6666666666666666}
+{'a': 'G41', 'b': 'G45', 'common_distinct_cells': 3, 'jaccard': 0.08333333333333333, 'coverage_smaller': 0.6}
+{'a': 'G39', 'b': 'G58', 'common_distinct_cells': 3, 'jaccard': 0.3, 'coverage_smaller': 0.5}
+notebooks=108, bytes=532811424, groups=59, nonempty=58, errors=104, representative_errors=68
+All JSON parsed; no notebook execution. Review matrix 59 rows verified.
