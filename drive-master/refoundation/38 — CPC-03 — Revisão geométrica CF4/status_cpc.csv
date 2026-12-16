@@ -1,0 +1,14 @@
+codigo,status,limite
+CPC-01,resolvida operacionalmente,dominio Marco 36
+CPC-02,resolvida operacionalmente,dominio Marco 37
+CPC-03A,diagnostico delimitado concluido,ordem XYZ e offset 64 sustentados por marcos relacionados
+CPC-03B,parcial,6 aglomerados CF4 recalculados BORG arquivado
+CPC-03C,nao resolvida,matrizes BORG indisponiveis nesta sessao
+CPC-03,parcialmente resolvida,comparacao global e validacao independente pendentes
+CPC-04,parcial,inalterada
+CPC-05,nao resolvida,inalterada
+CPC-06,parcial,inalterada
+CPC-07,nao resolvida,inalterada
+CPC-08,em reserva,inalterada
+CPC-09,em reserva,inalterada
+CPC-10,inconclusiva,inalterada

@@ -1,0 +1,11 @@
+codigo,questao,status,resultado_preservado,requisito_remanescente
+CPC-01,Convergência espacial,Parcial,Refinamento conjunto 96³–128³; uma semente,"Sementes, modos novos, diagnóstico e refinamento temporal"
+CPC-02,Convergência de volume,Não resolvida,Caixa 200 Mpc/h,Volumes múltiplos e resolução comparável
+CPC-03,Alinhamento BORG–CF4,Inconclusiva,Eixos e marcos; baixa associação,"Origem FITS, coordenadas e validação externa"
+CPC-04,Validação observacional,Parcial,Catálogo e benchmark condicional,"Seleção, covariância, independência e geometria"
+CPC-05,Ganho preditivo tensorial,Não resolvida,Benchmark M2; sem operador específico,Derivação física e teste reservado contra baseline
+CPC-06,Evolução temporal da geometria,Parcial,Memória lagrangiana em PM/ZA,"Convergência, ganho diagnóstico, observável"
+CPC-07,Periodicidades físicas,Não resolvida,Cinco épocas,Amostragem temporal e nulos espectrais
+CPC-08,Condições primordiais,Em reserva,z inicial 49; não discriminante,Previsão específica e observável
+CPC-09,TRME,Em reserva,Logística histórica insuficiente,"Definição física, ação, estabilidade e teste"
+CPC-10,Mecanismo adicional,Inconclusiva,Restrições específicas; sem evidência discriminante,"Objeto, ação, conservação e previsão exclusiva"

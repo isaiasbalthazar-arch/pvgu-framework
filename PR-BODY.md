@@ -1,7 +1,5 @@
-# Implementável agora: R6, SIG científico, R7 rascunho, editorial, blog, literatura e FLOW
+# CPC-05A congelado + módulos fiéis Drive MASTER (27, 30, 34–39, 43, 45)
 
 Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
 
-Inclui compromissos públicos R6 (só hashes), aprovação formal do adaptador, relatórios R6 v2/integração 28/28, SIG científico homologado delimitado com código/testes, pacote R7 rascunho (0 caixas), padrão editorial, estudo do blog + cronologia 494 posts, validação de literatura e registros FLOW (001 invalidado preservado, 002 formalizado).
-
-Varredura de segredos/custódia/dados privados feita: nenhum valor de semente/master/nonce, token, e-mail ou ID privado. Hashes em SHA256SUMS.txt. Gate BLOCKED.
+Inclui protocolo CPC-05A congelado e adendo CPC-05A.1 congelado (cópias fiéis), conteúdo fiel dos módulos Mathematical Core 1.0 e marcos CPC/auditoria 30, 34–39, 43 e 45 do Drive MASTER a partir do staging local, sem transcrição manual. Manifesto com SHA-256 por arquivo; ZIPs duplicados e 3 arquivos com links/IDs privados do Drive excluídos e registrados em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/dados privados sem achados reais (falsos positivos de código matricial documentados). Módulos grandes 31–33, 40, 41, 44, 46A e restante do MASTER em PRs seguintes por módulo. Gate BLOCKED, 0 caixas.

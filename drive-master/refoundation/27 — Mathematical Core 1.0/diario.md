@@ -1,0 +1,1 @@
+2026-12-09 — Mathematical Core 1.0. Consolidação MC-01–17, sem extensão da RG. Oito controles algébricos sintéticos passaram. Identidade M_E=correlação da densidade: evitar redundância. M_L e informação condicional permanecem em aberto. TRME em reserva. Próximo: Gênese 02 com trajetórias e controles. Nenhum teste observacional novo.
