@@ -1,0 +1,11 @@
+CPC,questao,status,evidencia,limite,proxima_porta
+01,Convergência espacial,Resolvida operacionalmente,Marcos35-36 R8/R16 L200,Não assintótica,Reabrir ao mudar escala modelo ou precisão
+02,Convergência volumétrica,Resolvida operacionalmente,Marco37 18/18 critérios três sementes L400/600,Não volume infinito nem convergência conjunta,Reabrir se domínio mudar
+03,Correspondência geométrica,Resolvida operacionalmente,Marco39 12/12 melhora Pearson 0.714213 em R16 r200,Origem WCS e funções de transferência externas abertas,Confirmar documentação e incertezas
+04,Validação observacional,Parcial,Marcos40-42A baseline convencional robustez condicional,Seleção covariância física e independência não demonstradas,Adquirir kcf4allgroup e reservar amostra independente
+05,Ganho preditivo tensorial,Não resolvida,Referências M2 M3 M4 estabelecidas,Operador PVGU específico não testado,Derivação e comparação controlada com GR
+06,Memória e evolução,Parcial,MC14 simulações convencionais e spins MaNGA ELUCID,Não memória constitutiva nem medida temporal direta,Comparar baselines e trajetórias
+07,Periodicidades físicas,Não resolvida,Épocas e modelos insuficientes,Sem frequência física demonstrada,Mais épocas e nulo global
+08,Condições primordiais,Em reserva,Sem teste discriminante,Não origem pré Big Bang,Somente com previsão distintiva
+09,TRME,Em reserva,Logística histórica não localizada,Sem mecanismo observado,Derivação dinâmica e teste
+10,Mecanismo adicional,Inconclusiva,Restrições e degenerescências,Sem ação unificada e evidência discriminante,Conservação estabilidade limite GR observável exclusivo

@@ -1,15 +1,15 @@
-# Pacote implementável — 16/12/2026 (para revisão, sem merge)
+# PR CPC-05A + módulos fiéis Drive MASTER (prioridade)
 
-Índice do que já pode entrar no repositório público pvgu-framework:
+Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
 
-- `docs/r6/` — compromissos públicos R6 (só hashes), adaptador SIG aprovado formalmente, relatórios R6 v2 e integração operacional 28/28, gerador/verificador e testes. Custódia privada NÃO incluída.
-- `sig-cientifico/` — extensão SIG de perfil científico homologada delimitada, código, worker, perfil, âncora rascunho e testes 10/10.
-- `docs/r7-rascunho/` — pacote R7 de aprovação (rascunho, nenhuma caixa executada), entrypoint S01, ambiente e inputs.
-- `docs/editorial/` — padrão editorial permanente do Universo em Paradoxo.
-- `docs/blog/` — estudo do blog desde a origem e cronologia dos 494 posts.
-- `docs/literatura/` — validação ao vivo da Literature Intelligence (relatório, resultados, manifesto de falhas).
-- `results/flow/` — Discovery Record 001 (invalidado, preservado), Record 002, relatório e código FLOW-02 (sem excesso frente a mocks ΛCDM).
+## Conteúdo
+- `docs/preregistration/`: protocolo CPC-05A congelado (13/12/2026) e adendo CPC-05A.1 congelado, cópias fiéis sem alteração.
+- `drive-master/refoundation/`: conteúdo fiel dos módulos 27 (Mathematical Core 1.0), 30, 34, 35, 36, 37, 38, 39, 43 e 45, a partir do staging local baixado do Drive MASTER (prioridade 1), sem transcrição manual.
+- `MANIFESTO-PACOTE.csv`: caminho, tamanho e SHA-256 de cada arquivo do pacote.
+- `EXCLUIDOS-MANIFESTO.csv`: ZIPs duplicados do conteúdo e 3 arquivos com links/IDs privados do Drive, representados só por manifesto/hash.
+- `VARREDURA-SEGREDOS.json`: resultado da varredura.
 
-Gate confirmatório BLOCKED, 0 caixas. PVGU não é teoria validada nem descoberta confirmada. Score PNO/ONTI nunca é detecção.
-Varredura de segredos/custódia/dados privados realizada antes do PR: nenhum valor de semente/master/nonce, token, e-mail ou ID privado de Drive.
-Hashes SHA-256 de todos os arquivos em `SHA256SUMS.txt`.
+## Lacunas para PRs seguintes
+Módulos 31, 32, 33, 40, 41, 44 e 46A (arquivos grandes/notebooks/ZIPs, ~17 MB no staging) e demais módulos do MASTER (FOUNDATION, CORE II, GENESIS, THERMO, REALITY, histórico 01–08, dados observacionais pesados) seguem em PRs por módulo, com dados brutos/mídia só por manifesto, proveniência e hash.
+
+Gate confirmatório BLOCKED, 0 caixas. Nenhuma custódia, semente, master ou nonce incluídos.

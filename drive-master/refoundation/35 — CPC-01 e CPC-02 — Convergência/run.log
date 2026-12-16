@@ -1,0 +1,15 @@
+ensemble normalization 1642476.2344488818
+manifest 02 11 OK
+manifest 03 26 OK
+diagnostic 64 3.6
+diagnostic 96 7.1
+diagnostic 128 13.9
+volume 100.0 20271220 15.1
+volume 100.0 20271221 15.8
+volume 200.0 20281220 21.7
+volume 200.0 20281221 27.3
+volume 300.0 20291220 47.3
+volume 300.0 20291221 67.0
+joint 64 72.4
+joint 96 91.0
+joint 128 138.2

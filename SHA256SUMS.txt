@@ -1,42 +1,114 @@
-4ed7d9e6013d3927b10bef8847429e543ba309d80546affc8d6c2f65ca6f0f14  README-INDICE.md
-ba1aa3e277400e2bed5cb5a046dbbee1dcefde1d276f625a691145b4e710a21d  docs/blog/CRONOLOGIA-494-POSTS.csv
-3154c2be193458b8e54292515a9afae78774becf8eb401bdb71a58b833d1371d  docs/blog/RELATORIO-ESTUDO-BLOG-DESDE-ORIGEM.md
-dbc1fc510c78697829e69e40cb3b8220d46bb3195f3fea1e671de1d0ee659a58  docs/editorial/PADRAO-EDITORIAL-UNIVERSO-EM-PARADOXO.md
-1ce14320b1d2adfbc4609f68e8756fbc62fa512eb6e48e9610cb51ebbadf15da  docs/literatura/MANIFESTO-FALHAS.json
-e271b58805acd3a5a1f51c9e6216d4e1b579835ddb2648420ec6d392452777c9  docs/literatura/RELATORIO-VALIDACAO-AO-VIVO.md
-61e07ebf234044b70c12206f9fb775a5468ac60c803a677bcaa6c799c59b0751  docs/literatura/resultados.json
-ebce2194062274f8080ec92957ea08c2a42bba1a943ee81f175eb6470ce736f9  docs/r6/ADAPTADOR-SIG-R6.md
-aec009741c924f8c3627fd660530ac2920f8932b6b125ad23fcc97eec83d3b06  docs/r6/APROVACAO-FORMAL-ADAPTADOR-R6-2026-12-16.md
-79de69ea1bec42aa939883aa5143b336c97157ca9d48c883d8f3fc293da2855d  docs/r6/INSTRUCOES-R6-V2-ISAIAS.md
-9d2555889a1afc4b68abd4dcb4745347d0f4721be56e6917b2d5bb509f5832ab  docs/r6/RELATORIO-R6-V2.md
-f051aa468065322296ff8d2db0e20e9b52aeeb4981a30689c86027bec7d2852a  docs/r6/compromissos-publicos-r6.json
-2ae8f69832d431060630ce97f6334deaaa4a1a98f407dd34551a62c8d2d110da  docs/r6/gerar_compromissos_r6_v2.py
-efd1270c960f402d6d186427aa8e2455ff0ed65d4d724582410a6eead55f13f4  docs/r6/integracao-operacional/RELATORIO-INTEGRACAO-OPERACIONAL-R6.md
-2c4513085ce718cb4fa88eeef7562ec3e8d53157f2d5f93a88aed1ebed4a02f0  docs/r6/integracao-operacional/entrypoint_adapter_descartavel.py
-c3a681cdd3fd40693dbbca598f1dc1fde41a4ecddf0b03d448a32c01e753e7f7  docs/r6/integracao-operacional/test_integracao_operacional.py
-f05bc62c4932280171062df1a2922fc5ca35d4a9723fdef3f2211486bbf539f3  docs/r6/tests/test_r6_v2.py
-a6242524ea6beee5ed1d0aad85b1efbb559b37a55f797b28703c13215a79b97a  docs/r6/verificar_compromissos_r6_v2.py
-355b13cf725031bcf4b8b59d400de598c08fa9b63dc5b83305670e75989daef1  docs/r7-rascunho/PACOTE-R7-APROVACAO.md
-93f4c15963aa153dd75c27f5bd8dc75980507299a8e6d1c8dbccc4e8d56e1e0a  docs/r7-rascunho/ambiente-cientifico.json
-0985aad753e87024012339ea08d393a1c9dcd64b9a3832f54d4a3743bd868e6b  docs/r7-rascunho/ancora-r7-rascunho.json
-2eb3a52ad66b77f9380ed1d6a5d0a5c2959dffc08a24d724976c5e59fafd43d0  docs/r7-rascunho/dados/input-S01.json
-ed215cd264c9e7a241ef9528222b5b7b02cf38b4b7d755a5311d0dff34e478b1  docs/r7-rascunho/dados/input-S02.json
-a3868302fca5247970ceeea55706979137387318d13846ce1e6b95d36cabd763  docs/r7-rascunho/dados/input-S03.json
-723a80b0b25601d474598e70c6755005dbbf4bc6ee92782764dfee0845fa7a39  docs/r7-rascunho/dados/input-S04.json
-7c329f62395d68b293e420305258e958e519717b0a47713017ed7ae318098ecb  docs/r7-rascunho/entrypoint_r7_s01.py
-db183300896da31a82f96c2cc06369dce6602afe75df49856cb1aed7c694e2a0  docs/r7-rascunho/montar_ancora_r7.py
-ccec6416b6d935064140a41d5a38257c6ef6c20be9b3225bc2249f4834835805  docs/r7-rascunho/tests/test_entrypoint_r7.py
-d10fc61fb7183d4e6e005281f37d959d2b5ac977259b38d38d8487543410264a  results/flow/DISCOVERY-RECORD-001.md
-9fd5107b11d179994187aef88624730c122a08d26c1eebe438b10acf91f45f7f  results/flow/DISCOVERY-RECORD-002.md
-d8e829a7511534bca60d4df1c70d122e849e07d710229f5fd39f2992f4c30f33  results/flow/RELATORIO-FLOW02.md
-a276a7cc9b8aacc79397adbd193c062967fb02fa2e7d6b7a1e142ecbab0f68d9  results/flow/flow02.py
-19c1b8251538e2f51cd31cfb0db21db18b2070a4ae0c3b96c659c0216cc80dc2  results/flow/flow02_results.json
-c7a15ee528899639859ace0787c655fce60f4a8e7c4b2aed48216f012d35b106  results/flow/flow02_shells.csv
-29feecb7ea40816f92d56754742b78a615abed228fa0bec79806985737bec422  sig-cientifico/HOMOLOGACAO-DELIMITADA-2026-12-16.md
-70bbe30b8db961a20de4768e2f2d679f70c5715554a1b750ba7fd6938ba6da88  sig-cientifico/PACOTE-HOMOLOGACAO-SIG-CIENTIFICO.md
-e6e257766681c8dd41bcf8f05fce2dfdf5486123be87d1f29eac12f55e035321  sig-cientifico/ancora-cientifica-r7-rascunho.json
-b2324781a18824e40a21a2b00f2f8404a25eb8150443e8335e3af9b8b85ece65  sig-cientifico/montar_ancora_cientifica.py
-e5ba41a288204b46e976cf14474b05cf1d11491ff43b218a8e9fc8acbe26c8ee  sig-cientifico/perfil-cientifico.json
-345026acf6e40877d1861f7b69df584741e80eb2252365b665dec6c8f87c8fd0  sig-cientifico/sig_sci.py
-d9e0a5e06559c8a79789d5f9f022b2376c4ce8266f821a69d168422b3c08caa4  sig-cientifico/tests/test_sig_sci.py
-758bffa88a58968c98430898a1d9c762f24459b1e5bbec1c7243bb3556b0b78a  sig-cientifico/worker_sci.py
+fd0cea41281c154754a79884ffd8f028b9a65c148249b2c0c8e764ccb7901efc  EXCLUIDOS-MANIFESTO.csv
+b0f644bed021db2f910d6de1cf865abd58274bdff592403bbf94c7e0014a3477  MANIFESTO-PACOTE.csv
+ff561236fc61e3fcc59890f5d4dfa601c2a0eb85a2183df81c5cd7a268151dc7  PR-BODY.md
+566476788a212342af646492a6c3a7fea70c7ed90d4e3dc00c827c842e189020  README-INDICE.md
+5fb77ee95a73cdb11cf78e01cfb224044b334f4e3b10bf1e54a1ae6c4b1cb06a  VARREDURA-SEGREDOS.json
+0671de0e3cb54f309db90deb7a275ca4c436c03cab988991fb1ce589ccb85f65  docs/preregistration/CPC-05A-protocolo-congelado-2026-12-13.md
+892b381d0c7039755565d375fa238c8307829ca8547c92b4a99ad71a9c03c63b  docs/preregistration/CPC-05A.1-adendo-congelado-2026-12-13.md
+7a2352e99835184aca00325520ef35373c8ded318814e1640c04d78d458b78c0  drive-master/refoundation/27 — Mathematical Core 1.0/Mathematical_Core_1.0.md
+61a0492e56cc99606677771679bf16e96f8975afb060eb2df30f674d323125fa  drive-master/refoundation/27 — Mathematical Core 1.0/checks.csv
+27a9b814098a10d18c9642012f2e8c07ecec5375928de28df7c04c68f63cee09  drive-master/refoundation/27 — Mathematical Core 1.0/diario.md
+1f32d0992b8147512208526c35d0cae35bc602daf12b7ef80d27662ed771cee5  drive-master/refoundation/27 — Mathematical Core 1.0/manifest.csv
+ff24d2af5d567ad660184ca112b0a6804aeed44902fd408e0eb999e1dbcb3c79  drive-master/refoundation/27 — Mathematical Core 1.0/verify_core.py
+96727fa58519e73d0a6d7cd248a073680f44a927bea7875b75a44e5172dc7fa0  drive-master/refoundation/30 — Saneamento 01 CPC-03/cpc03.py
+b2717cc784cc0a68419a0a67e2773909c99141a3ae97452c964df2785cda1a5c  drive-master/refoundation/30 — Saneamento 01 CPC-03/input_audit.csv
+a2411a34bc270e7eb7125f128b75954a319e52f0095248d9117b5b0c0f5e95d7  drive-master/refoundation/30 — Saneamento 01 CPC-03/landmarks.csv
+1aa9e6e97506e368c393c42cde6e59af7107232704d4f2e2b2a29e59fe27a1f4  drive-master/refoundation/30 — Saneamento 01 CPC-03/landmarks_input.csv
+2a7ef1658623cade5486ad630bffe56730b22223ff8cab3eb1c7be00d3eed67b  drive-master/refoundation/30 — Saneamento 01 CPC-03/manifest.csv
+a62a489b7008dc023eab3f982c3772d0dc9638e7eb25a5001dda0bde6fdc97b8  drive-master/refoundation/30 — Saneamento 01 CPC-03/paired.csv
+db9812f135b69474362bdf51dbae432a5956064d7b3e318e7dacb6161734631a  drive-master/refoundation/30 — Saneamento 01 CPC-03/protocol.md
+cf62984704ab42814dbb555f36254ea9eaf24117c83d8322acd0eae72c612529  drive-master/refoundation/30 — Saneamento 01 CPC-03/relatorio.md
+fccb7bba18daf11830216917608a5c0cbc25f54a094796498f0fd86966a048fc  drive-master/refoundation/30 — Saneamento 01 CPC-03/rotation.csv
+d329cddc19523bc468dcc9eac2c4a100b47998bb56496f881ab7c38e69e7f9ce  drive-master/refoundation/34 — Auditoria consolidada CPC/manifest.csv
+d55696c30323a519472b9f92f838736bc4bcfe41833b73c2ba674e4ea97b917c  drive-master/refoundation/34 — Auditoria consolidada CPC/matriz_cpc.csv
+e863c32a070f9b9b8b4a91cd056f3a9d26453c4d13cd4bdefa05ba49c963932b  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/cpc0102.py
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/exitcode
+6d7904777bed575c4fc4481d13598a036ebc3d873ea6eafc152a63be615ef684  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/final_epochs.csv
+45eb6956d0f72d4c68a56c09bb63522e1906d336c34ca6b455d1e08aa4a2f12b  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/genese01.py
+4d3d9a0bf91014f6e6dfd655f339c5d0f1718e80f0e834436ecbef268d7ba79a  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/genese02.py
+32e249505e2875804fddf45c8e0a1b96124e252f31f507f1dd2aefaa8ea35afa  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/linear_volume.csv
+d01054bf23fe834d06c261499571d92cbb2a7cf329a2f8bbb31e23262276507f  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/linear_volume.py
+96f82da87ac02e47922d21473e5b476a846c36ee25d2ac4ac6793f8f011915a5  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/manifest.csv
+594763a5e7cc56238ce2bba7aa84ef2fb857b9e77f9554d6ba3317bce341b0b0  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/particle_test.py
+24ca6c990e49091f8095e2a34fdb0ecf0df6f958afe3fbc046d083a70d211513  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/protocolo.md
+e53a456263fd142c9e2175495400db9375e1aedfffcb63c2b90dac9592bb1bb5  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/relatorio.md
+f89593ff1d2b094eb317d4750be29775b351d513869acfe66db90b3c18c20c27  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/results.csv
+84c3de7e3d8bf1852880e3ce2e7497dcd91a2cdd2c1d47c2671ab27edb89c28e  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/run.log
+d51075b71a256221d3ae0c011da4fd5f71b46c9fad8a0e2343046e37d445d24c  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/summarize.py
+4d610e97b15d60109831c9fa004860fd57736caa1cd5509d17c240fbba1c8813  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/triagem.csv
+9e296ce5a5b9d23012b585a68cb349a5fc94aa325169a3ac5afd8e07c2dd6c27  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/volume_summary.csv
+d95b9e9bd8b2bd3c8f6cbde601c0d1906c89de25effd9cc564278b391cc94e40  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/extensao600.md
+50101c24e60cffffe9c91552a23dee23c63b754fbe6500b4d85fd0f944579399  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/finalize36.py
+e76723f237286a2673d923dc49e98a4e198c1ade2eb8484b31b284d0cd95d691  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/linear36.py
+46a3557baa957fdbe36d557609f83ca799bf5f1cce778d840b537a577c5fb2d5  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/linear_volume.csv
+1925c43656d9852a7b1dd88440fe5cbabee24b27d6b9b1a223adf6c8dbdd1f76  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/manifest.csv
+1ceb7fb0bb610c8909120d108ffaa363605abffbd225f00d33ab6145ca7876f1  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/marco36.py
+bbb48e4c80f48267df2f66b0741760400321c1e13c783b41b2002caae3ff5199  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/pair36.py
+fab352ef2752e886d33226bb7acc0502d6659f02a71b7a1c41b14616db0873db  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/pair_linear.csv
+b9aa0cf33f2a78d3402fa7a8ec37c79314d222691ec49b63268f2f152c0e421a  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/protocolo.md
+1efcf5d3ba2681f022bd573cd5fa2c460d6103268bc215de21d71a27574e9b7c  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/relatorio.md
+a620aa9eb168e43a048a84ea00b1cb17b80c967ce3b21b7bc985ad0f587725fa  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/results.csv
+76e814bd40bfebe4127c232da15ed12f97856369321f5863a83b03b5481c87ce  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/run.log
+40529387eef829abbfa091765856ff82eff31ec3f0f5010c41e5accba96e1305  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/status_cpc.csv
+2c9908c13eabca410443a1e074243cd45d678458bce0bb77e8e11a34f022fb14  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/summarize36.py
+df4ccad8d3b56f6b427860b418878759ecceb68643a37ccaf0949ba1f580291e  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/triagem.csv
+2e284313206a5f13c1e4c175c9da1666d25eee5be5ed1fab53ec860c104cf486  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/volume600.log
+77c9ee7e1897380e0bb7a3222803cd9906c5ac3b4aa2227eb13e2b33b436661e  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/volume600.py
+5dacde989d6e796912bd1f3a8612cee4494d00c001d7a3478a532293b7a0e7ed  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/REPRODUCAO.md
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/audit.json
+f3de396cb69d6fe41635e9774b44635d884c63f5de41cfa03830b6f66e0af177  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/comparacao_volumes.csv
+05ea07f75ce80b977da504e2edab97bfac38f1dd5a29d8eebe3037e3839b1d5e  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/dispersao_entre_sementes.csv
+1263df2ce5b65f02d365b4068d9d0aa85d7e6424839dd2190d9d28529cbd93f7  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/input_audit.csv
+7b42318e8ee1e68e4f81edde47fad311059dcd2a0fb3daf540107b6ea1cad5fc  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/manifest.csv
+15391da759364d9bfcef865da94e5c898a140c36ff8c93c981521bcf2da82507  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/protocolo.md
+ba709d0eb670eda911c790f2ddb9b2a9a02497055f3478bccf8a3ca9e6ab414d  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/relatorio.md
+8640369653088821b7e3341adf805aed57f69dfcbb76267fdc59a5dfa9c34afd  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/results.csv
+053a34ee738b9fd41d65ccd1ff3651d49762c9f847451540cc6201633e8e7c75  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/run31.log
+add38f763acb4394f2222e30783f07e4cdcd338f015a7162dcf4e83b838dc6c1  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/run32.log
+1fc2c02229f16ee2bcb554dd7a10952220140c5b211f1729fa42f8a32c2e14f0  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/run37.py
+4a9ba0feceff16c25438bc1956f9f5089e7577b163c9c4e78207418caaf77e6a  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/status_cpc.csv
+8cbb0874d1c29ee207dffb32002c9ce5408b8b598b291d6ac0592cf65c21fbb0  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/summarize37.py
+7168b888a878ce62f6f5f3d2980038000b85ba6af80ba78435d3012cb3f707e2  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/triagem.csv
+5b30280a0c80db41642f3d55cccc7c6396b4b7cf9db440ae1e2081246b6c242b  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/anchor_geometry.csv
+c770aeec97da8a0472d15b235aa3a3a7ab304931f14206b20aa3a57b85f9fb49  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/anchor_tests.csv
+d351425f9f8666658230a877117e47a878e6ef68f14704fbd235d0b9b187d11e  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/anchors.csv
+84ab39140a9ef8b71a78d3731a410ec71fb9b76e79848bbe03bdfbe8c5df477b  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/audit38.py
+8933f5aa8e651f79ff3b6ce0df4cf326217f9d29dfc0ec63c43c5ad0d177ba83  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/catalog38.py
+aed189dff0e5c5c0851308e74553fffde37d745792c5d0658407f9769920b7bb  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/catalog_control.csv
+46ba3269502890bdef0451fecef1d2b368a7333c2407274fe67bb3ca8bea5af6  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/divergence.csv
+9ab7be84c7fe6ae7bde568871b002ecddf30d735f5c3afabdf1b12477e97ca66  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/input_audit.csv
+312875aa31fc43a214225e44a7dccfd9632cda6ef780e97e831cefca5dd5a7c4  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/landmarks38.py
+f7484e1cc3d2a0b729e11ad82a78a65460f077c674aace24229718f5292688ad  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/landmarks_recheck.csv
+73db992964488444a832e83416442325b8a96709f68debaabddf2b009793cb39  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/manifest.csv
+25a767a8a65eda0dd59d724a07423ad5953cdd61479494a8c9ec1d6cace636a7  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/protocolo.md
+9508d59c0ac877152e6cdb80197d87d3c3275086353d15139647ab0483bae0bf  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/relatorio.md
+b49b9d1387fb55ac6e2ba80d36927951e0d1eccef6ae1e4b62f7a5e9e61c2472  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/run.log
+dd34a59141ab8fbe17c46310688a7ed4d52b2aa7da2686e2ef46a0afc6d9b1a6  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/status_cpc.csv
+da3ebbd1152df65c4d717e7b3c90b5d121836dc279fc885078c842becf558c9d  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/summary.csv
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/audit.json
+ed3f0a4041924dbd6661cc9f7b225024d8b1d3fef5bfaf2469bcfa4ef58555dc  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/blocks.csv
+74442870ce54a80af755df2305a9ea1bbd6e82de704a04c21f75cd9704d4c243  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/cpc39.py
+04cd4a5fa6a0ee992ce934341956f849c54a234885b13229be3102c1975afdaf  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/input_audit.csv
+957ebe48eb04797481d564cc33b0772899f998e355455e53fab24fe903c21547  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/landmarks.csv
+85121b9943999658633ce16e3b0a13f520faecb3353c36093a811955ea310c3f  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/manifest.csv
+c0bd07128d8a7db20c9b387b4729d2b7caae85735040f6cee19a1a9dc3632dad  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/paired.csv
+caade1693fc4c54274894d8b3bd776869cf500a6e2ed26e3831f5eb3fe9c9ae8  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/protocolo.md
+d215cb27f083cc5f2256dbc2eb785acf771e52cf92b4bc2d83a98aa0211aff19  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/relatorio.md
+7830cf6ad07815e1b03c5259a6ed3717f26c5581f17fe49411406113914174d7  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/reproduction.csv
+2aec5002243c613ffa5ef638a5b17d0930c034e52016b77d17864ab4abb49b53  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/run.log
+880bd339ce9fb501bff1bd293fd0a4c3d0d84fec4847057a324e405dd640dbc6  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/status_cpc.csv
+a29e9c1d7b8aa78ee63d75cdaf7f6da5d2e79df275442f4ea5aa08f4a96c6f36  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/tensor.csv
+68258c336509e10a8fba250306093a4723610c7709748982628614cd1df5b427  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/tensor_checks.csv
+6c72de93649dc059b7fb578db53a5dc15ceca83db47197bac687fd2eb690bf16  drive-master/refoundation/43 — Revisão integral da trajetória/audit43.py
+03fee646faa8a5967f598b57596b4341c475170138077c4314eca659e6aaa778  drive-master/refoundation/43 — Revisão integral da trajetória/auditoria_pacotes.csv
+e93130441ca33b4a9eb1ca479ec201a476c71af38e77c434c8b3b486062c558c  drive-master/refoundation/43 — Revisão integral da trajetória/manifest.csv
+4e018586938cab300f27b9f464b35691df8673fe7a4712861294448f28168cb8  drive-master/refoundation/43 — Revisão integral da trajetória/matriz_cpc.csv
+15c13219509bc7548e4551d04328e2ab7eed847d7c3c77799a73a6e01a4fbde8  drive-master/refoundation/43 — Revisão integral da trajetória/relatorio.md
+cdced04384849966e1ca6593809e7723b35e92277b4179e14dd26961bbfbb69a  drive-master/refoundation/43 — Revisão integral da trajetória/run.log
+6d4b0ea62839963c6eb367c00d390872f5c409bef5271510afa1bd5fc5dc9db1  drive-master/refoundation/45 — Confronto histórico e diretriz científica/audit45.py
+8b7b0f1a2648ed85bac43f2e098c0552cd6b4237c37faa20aeaebf924d017fab  drive-master/refoundation/45 — Confronto histórico e diretriz científica/confronto.csv
+eee3021117346cf8a0d5bb8cd0b10f8e4bfa21404a4cc431a7670219a36231d0  drive-master/refoundation/45 — Confronto histórico e diretriz científica/input_audit.csv
+4a81d7da1be88d219eebf5933ec5de1deaec0f45e20ecd24605194c648050321  drive-master/refoundation/45 — Confronto histórico e diretriz científica/manifest.csv
+803d285aeb172c447d10b519f50ecced55c9c4d73a8505726f61cbf7f99dd245  drive-master/refoundation/45 — Confronto histórico e diretriz científica/protocolo.md
+97afe46deaa425a3d1ddf71dd748802220ff909bd860a42b107a8e0e43490776  drive-master/refoundation/45 — Confronto histórico e diretriz científica/relatorio.md
+9dbb1cef5ecc4fa1e1779bb2bf1d74bd98bae5991fa07fbb38adc9cca141aadc  drive-master/refoundation/45 — Confronto histórico e diretriz científica/run.log

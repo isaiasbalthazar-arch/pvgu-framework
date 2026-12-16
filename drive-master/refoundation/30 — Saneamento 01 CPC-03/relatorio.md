@@ -1,0 +1,14 @@
+# PVGU — REFOUNDATION — CPC-03 / Saneamento 01 — 09/12/2026
+Objetivo: verificar geometria nominal BORG–CF4 usando marcos astronômicos, sem ajuste de rotação/translação. Dados observacionalmente condicionados, não medições diretas da densidade. Hashes em input_audit.csv. Protocolo em protocol.md; script cpc03.py; entrada de marcos e matriz em CSV. Originais preservados, não incluídos no pacote.
+## Fontes
+BORG: https://www.florent-leclercq.eu/data.php ; coordenadas equatoriais https://arxiv.org/html/1409.6308#A2
+CF4: https://zenodo.org/records/20653238 (MD5 coincidentes, SGZ,SGY,SGX, 1000 Mpc/h); https://doi.org/10.1051/0004-6361/202245331
+Cinco marcos: tabela em https://www.researchgate.net/publication/395092932_Signatures_and_bias_assessment_of_rotation_in_galaxy_cluster_members ; A1795: https://academic.oup.com/mnras/article/372/4/1496/1185466
+Próximo dado proposto: https://cdsarc.cds.unistra.fr/viz-bin/cat/J/ApJ/944/94 ; https://vizier.cfa.harvard.edu/viz-bin/VizieR-3?-source=J%2FApJ%2F944%2F94%2Fgroups ; Tully et al. https://doi.org/10.3847/1538-4357/ac94d8
+## Resultados
+R16: seis centros BORG positivos e acima da mediana das cascas 20–40 Mpc/h; CF4 apenas A1367 e A1656 positivos. A2065/A2142 negativos mas acima da mediana da casca; A2199/A1795 negativos e abaixo. R24 preserva sinais de contrastes centro-casca nos dois mapas. BORG KL central 2.05–3.90 bits, não completude. CF4 centro geométrico não documentado no FITS. Máximos em esfera de 20 Mpc/h frequentemente no limite; não são medidas confiáveis de deslocamento de aglomerado. Pares de voxels com KL>=0.5, raio 200, R8/16/24: Pearson .101576/.127121/.146670; raio 300: .084745/.071530/−.026355; sinais ~50.8–55.4%. Não há significância por voxel. Subamostragem fixa [::2] difere do suporte R0.15; não interpretar diferenças como melhora. 
+## Balanço
+Positivo: integridade e convenção dos eixos confirmadas, marcos identificados e contraste local calculado sem ajustar coordenadas. Dois marcos concordantes, baixa associação global reproduzida.
+Negativo: quatro centros não recuperam sobredensidade no CF4 a R16; não valida alinhamento integral. Não usar comparação como evidência de discrepância física.
+Inconclusivo: origem do FITS, diferenças de cobertura, priors, resolução, filtragem, distância/redshift e reconstrução linear versus não linear. Marcos não são observáveis independentes de todo dado de entrada dos mapas. Nenhum novo teste de frequência, nenhuma nova simulação.
+CPC-03 permanece aberta; CPC-04/05 requerem catálogos e validação fora da amostra. CPC-01/02 são controles computacionais e não são fechados com observação isolada. Próxima etapa: conferir metadados da origem CF4 com equipe/arquivo de referência e catálogo de grupos CF4 para trabalhar com posições, distâncias e velocidades radiais publicadas, sem assumir independência do CF4. Se possível confrontar com dados não utilizados na reconstrução. 

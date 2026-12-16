@@ -1,0 +1,2 @@
+# Extensão de volume L600
+Antes da execução L600: usar primeira semente 20261230, 192³ partículas/forças, dx=3.125, 48 passos, diagnóstico 192³ e 262144 IDs. Modos comuns a L200/400 acoplados via mesmos coeficientes padronizados; demais coeficientes independentes (seed 20261230+400000). Comparação L400→600 é piloto de uma única realização; aplicar mesmos limites 1% M_L, 5% sigma e 0.02 quartis. Não confundir com a média de duas sementes L200/400. Se recursos insuficientes, registrar interrupção; não certificar CPC-02. Não alterar protocolo inicial.

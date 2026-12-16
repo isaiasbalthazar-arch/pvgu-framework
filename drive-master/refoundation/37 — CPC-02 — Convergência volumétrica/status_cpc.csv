@@ -1,0 +1,13 @@
+codigo,status,escopo
+CPC-01,encerramento operacional delimitado,Marco36 PM R8/R16 L200
+CPC-02B,triagem aprovada,Marco37 L400/600 tres sementes
+CPC-02C,triagem operacional aprovada,dispersao descritiva tres pares nao certifica covariancia geral
+CPC-02,encerramento operacional delimitado,PM R8/R16 L400/600 dx3.125 tolerancias 1% 5% 0.02
+CPC-03,inconclusiva,alinhamento BORG CF4
+CPC-04,parcial,validacao fisica independente e selecao pendentes
+CPC-05,nao resolvida,ganho preditivo especifico nao testado
+CPC-06,parcial,evolucao temporal
+CPC-07,nao resolvida,periodicidades
+CPC-08,em reserva,condicoes primordiais
+CPC-09,em reserva,TRME
+CPC-10,inconclusiva,mecanismo adicional nao demonstrado

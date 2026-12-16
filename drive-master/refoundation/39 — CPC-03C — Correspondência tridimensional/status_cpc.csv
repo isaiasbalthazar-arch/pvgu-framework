@@ -1,0 +1,14 @@
+codigo,status,limite
+CPC-01,resolvida operacionalmente,Marco 36
+CPC-02,resolvida operacionalmente,Marco 37
+CPC-03A,diagnostico operacional concluido,Marco 38
+CPC-03B,comparacao local operacional concluida,18/18 centros e contrastes nos dois mapas
+CPC-03C,comparacao global operacional concluida,12/12 melhoria Pearson e sinais
+CPC-03,alinhamento operacional sustentado,validacao externa e correspondencia fisica integral abertas
+CPC-04,parcial,selecao covariancia e independencia abertas
+CPC-05,nao resolvida,operador especifico nao testado
+CPC-06,parcial,inalterada
+CPC-07,nao resolvida,inalterada
+CPC-08,em reserva,inalterada
+CPC-09,em reserva,inalterada
+CPC-10,inconclusiva,inalterada
