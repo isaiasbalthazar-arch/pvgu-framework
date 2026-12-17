@@ -1,7 +1,22 @@
 {
- "arquivos_incluidos": 15,
- "excluidos_manifesto": 2,
+ "arquivos_incluidos": 107,
+ "excluidos_manifesto": 9,
  "achados_reais": 0,
- "excluidos_por_varredura": [],
+ "excluidos_por_varredura": [
+  [
+   "03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R04_2026-12-06.zip",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
+  ],
+  [
+   "03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R06_2026-12-06.zip",
+   "03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R05_2026-12-06.zip",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
+  ]
+  
+ ],
  "nota": "sem custódia, segredos, e-mails ou IDs/links privados do Drive nos incluídos"
 }
