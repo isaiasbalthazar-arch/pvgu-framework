@@ -3,6 +3,11 @@
 # Universal Geometric Framework
 ## The Universal Geometric Vibration Principle (PVGU)
 
+> [!IMPORTANT]
+> **Status:** Exploratory, independent and not validated. This repository is an auditable archive of preregistrations, code, data and negative/null results; no validated theory or discovery is claimed, and hypotheses and analyses remain under ongoing scrutiny.
+
+**Key records:** [CPC-05A](docs/preregistration/CPC-05A-protocolo-congelado-2026-12-13.md) is the frozen preregistered experimental protocol; [R6](docs/r6/) holds the public seed-commitment records; [SIG](sig-cientifico/PACOTE-HOMOLOGACAO-SIG-CIENTIFICO.md) is the Sistema Integrado de Governança Científica (scientific-governance system); and [R7](docs/r7-rascunho/PACOTE-R7-APROVACAO.md) is the draft approval package for the confirmatory execution stage, which has not been executed.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 ![Maturity](https://img.shields.io/badge/Maturity-Advanced%20Experimental-blue)
@@ -110,11 +115,15 @@ pvgu-framework/
 ├── archive/
 ├── data/
 ├── docs/
+├── drive-master/
 ├── media/
 ├── notebooks/
 ├── preregistration/
-└── results/
+├── results/
+└── sig-cientifico/
 ```
+
+`drive-master/` is the thematic Drive MASTER archive, with its metadata and provenance records; `sig-cientifico/` contains the SIG scientific-governance package and records.
 
 Proposta futura: a estrutura temática está registrada em [docs/MAPA_TEMATICO.md
 ](docs/MAPA_TEMATICO.md), ainda não aplicada; nenhum arquivo foi movido ou apagado.
@@ -258,7 +267,7 @@ Independent Researcher
 
 PVGU is an evolving, open and auditable scientific research program.
 
-The results presented here represent hypotheses, models and statistical evidence under continuous validation.
+The results presented here represent hypotheses and analyses under ongoing scrutiny.
 
 No claim is presented as an established physical theory.
 
