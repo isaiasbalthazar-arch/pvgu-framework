@@ -1,3 +1,9 @@
+# Histórico fiel Drive MASTER 05–08
+
+Pacote fiel do Drive MASTER para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
+
+- Arquivos incluídos: 36
+- Itens só por manifesto/hash: 6 (ver EXCLUIDOS-MANIFESTO.csv)
 # Histórico fiel Drive MASTER 04 parte C — Bullet Cluster e harmônicos
 
 Pacote fiel do Drive MASTER para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
