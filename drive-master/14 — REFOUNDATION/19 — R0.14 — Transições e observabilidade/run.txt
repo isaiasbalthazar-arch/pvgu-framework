@@ -1,0 +1,46 @@
+BORG exit=0
+BORG 8 113058
+BORG 16 107075
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+
+CF4/HFF exit=0
+CF4 8 {'R': 8, 'n': 236984, 'pearson': np.float64(-0.9999999999999868), 'sign_agreement': np.float64(1.0), 'n_density_boundary': 38703, 'n_velocity_boundary': 38703, 'intersection': 38703, 'jaccard': np.float64(1.0)}
+CF4 16 {'R': 16, 'n': 236984, 'pearson': np.float64(-0.9999999999999878), 'sign_agreement': np.float64(1.0), 'n_density_boundary': 32813, 'n_velocity_boundary': 32813, 'intersection': 32813, 'jaccard': np.float64(1.0)}
+HFF 0.3
+HFF 0.6
+HFF 1.2
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+
+E14 exit=0
+[{'R': 16, 'selection': 'all_selected', 'n': 107075, 'delta_median': np.float64(-0.02996251732110977), 'Rkk_median': np.float64(4.866285906136104e-53), 'sqrtW_median': np.float64(9.062937403953794e-54), 'sqrtW_p90': np.float64(1.3766766468036511e-53), 'Rscalar_median': np.float64(4.850270601965982e-52), 'QED_Weyl_scale_median': np.float64(3.1391882551143055e-81), 'QED_Weyl_scale_p90': np.float64(4.768483956262135e-81), 'QED_Weyl_scale_max': np.float64(9.566161149012498e-81)}, {'R': 16, 'selection': 'underdense', 'n': 59321, 'delta_median': np.float64(-0.15325802564620972), 'Rkk_median': np.float64(4.247762183944088e-53), 'sqrtW_median': np.float64(8.385958426592695e-54), 'sqrtW_p90': np.float64(1.2422948310534237e-53), 'Rscalar_median': np.float64(4.7884182297467804e-52), 'QED_Weyl_scale_median': np.float64(2.9046986674708855e-81), 'QED_Weyl_scale_p90': np.float64(4.303016968130877e-81), 'QED_Weyl_scale_max': np.float64(8.800580793473801e-81)}, {'R': 16, 'selection': 'overdense', 'n': 47754, 'delta_median': np.float64(0.1455574482679367), 'Rkk_median': np.float64(5.746798618317777e-53), 'sqrtW_median': np.float64(1.0054181111403046e-53), 'sqrtW_p90': np.float64(1.4936034409656819e-53), 'Rscalar_median': np.float64(4.938321873184149e-52), 'QED_Weyl_scale_median': np.float64(3.4825317502401953e-81), 'QED_Weyl_scale_p90': np.float64(5.173490856984502e-81), 'QED_Weyl_scale_max': np.float64(9.566161149012498e-81)}, {'R': 16, 'selection': 'delta_0.4_0.6', 'n': 3439, 'delta_median': np.float64(0.4655590057373047), 'Rkk_median': np.float64(7.352117069264967e-53), 'sqrtW_median': np.float64(1.120302421171148e-53), 'sqrtW_p90': np.float64(1.556143345145669e-53), 'Rscalar_median': np.float64(5.098853718278868e-52), 'QED_Weyl_scale_median': np.float64(3.880463966552756e-81), 'QED_Weyl_scale_p90': np.float64(5.390114368686283e-81), 'QED_Weyl_scale_max': np.float64(7.678204875359784e-81)}]
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.

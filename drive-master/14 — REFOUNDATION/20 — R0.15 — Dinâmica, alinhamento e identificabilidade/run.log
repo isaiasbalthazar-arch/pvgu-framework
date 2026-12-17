@@ -1,0 +1,7 @@
+ranges [-700.   50. -375.  375.  -50.  700.]
+rotation [[ 0.37501548  0.34135896  0.86188018]
+ [-0.89832046 -0.09572714  0.42878511]
+ [ 0.22887497 -0.93504565  0.27075058]] orthogonality 4.440892098500626e-16
+BORG04 {'R': 8, 'n': 113058, 'pearson': -0.9941436124912544, 'slope_no_intercept': -0.4729840980824489, 'relative_rms_residual': 0.11610718071460724, 'sign_agreement': 0.9817350386527269, 'jaccard': 0.8492184453975118, 'density_boundary': 26202, 'velocity_boundary': 25970, 'q_qv_corr': 0.9784465276793044, 'curl_rms': 0.00033147260546684265, 'div_rms': 0.2233983427286148}
+pairs 8 0 {'R': 8, 'shift_cells': 0, 'KL': 0.5, 'n': 25765, 'density_pearson': 0.09001591723285922, 'Q_pearson': -0.07341599237016161, 'Q_spearman': -0.03953619568703844, 'density_sign_agreement': 0.5284300407529594, 'boundary_jaccard': 0.21049742710120067, 'borg_density_std': 0.4119889438152313, 'cf_density_std': 0.6369418501853943, 'borg_Q_median': 0.09861857444047928, 'cf_Q_median': 0.27995431423187256}
+pairs 8 0.5 {'R': 8, 'shift_cells': 0.5, 'KL': 0.5, 'n': 25572, 'density_pearson': 0.07712646346663789, 'Q_pearson': -0.06733580079406097, 'Q_spearman': -0.03717930139460362, 'density_sign_agreement': 0.5238933208196465, 'boundary_jaccard': 0.20930394270217648, 'borg_density_std': 0.41259846091270447, 'cf_density_std': 0.6373506188392639, 'borg_Q_median': 0.09848269820213318, 'cf_Q_median': 0.2809464931488037}
