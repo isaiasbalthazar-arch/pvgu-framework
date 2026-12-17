@@ -1,21 +1,93 @@
 {
- "arquivos_incluidos": 465,
- "excluidos_manifesto": 92,
+ "escopo": "PRs #11-#23 (pacotes Drive MASTER mesclados em 16/12/2026)",
+ "arquivos_conteudo_unicos": 638,
+ "excluidos_manifesto_unicos": 128,
  "achados_reais": 0,
- "excluidos_por_varredura": [
-  [
-   "14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/PVGU_Marco42B_Spins.zip",
-   [
-    "drive\\.google\\.com/(?:file/d|d"
-   ]
-  ],
-  [
-   "14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/relatorio.md",
-   [
-    "drive\\.google\\.com/(?:file/d|d"
-   ]
-  ]
-  
+ "falsos_positivos": [
+  {
+   "pr_origem": "11",
+   "path": "drive-master/refoundation/30 — Saneamento 01 CPC-03/cpc03.py",
+   "tipo": "email",
+   "nota": "falso positivo de código matricial"
+  },
+  {
+   "pr_origem": "11",
+   "path": "drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/audit38.py",
+   "tipo": "email",
+   "nota": "falso positivo de código matricial"
+  },
+  {
+   "pr_origem": "11",
+   "path": "drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/cpc39.py",
+   "tipo": "email",
+   "nota": "falso positivo de código matricial"
+  },
+  {
+   "pr_origem": "11",
+   "path": "drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/cpc39.py",
+   "tipo": "email",
+   "nota": "falso positivo de código matricial"
+  },
+  {
+   "pr_origem": "12",
+   "path": "drive-master/refoundation/41 — CPC-04F — Covariância e independência/cpc41.py",
+   "tipo": "email",
+   "nota": "falso positivo de código matricial"
+  }
  ],
- "nota": "sem custódia, segredos, e-mails ou IDs/links privados do Drive nos incluídos"
+ "excluidos_por_varredura": [
+  {
+   "pr_origem": "14",
+   "path_master": "09 — FOUNDATION/PVGU_AXIOMA_01.zip"
+  },
+  {
+   "pr_origem": "16",
+   "path_master": "03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R03_2026-12-06.zip"
+  },
+  {
+   "pr_origem": "16",
+   "path_master": "03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R05_2026-12-06.zip"
+  },
+  {
+   "pr_origem": "17",
+   "path_master": "03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R04_2026-12-06.zip"
+  },
+  {
+   "pr_origem": "17",
+   "path_master": "03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R06_2026-12-06.zip"
+  },
+  {
+   "pr_origem": "21",
+   "path_master": "06 — Benchmarks, auditorias e consolidação/PVGU_AUDITORIA_2026-12-02.zip"
+  },
+  {
+   "pr_origem": "21",
+   "path_master": "06 — Benchmarks, auditorias e consolidação/PVGU_AUDITORIA_GERAL_2026-11-29.zip"
+  },
+  {
+   "pr_origem": "21",
+   "path_master": "06 — Benchmarks, auditorias e consolidação/PVGU_Blogger_Edition_v0.2.zip"
+  },
+  {
+   "pr_origem": "21",
+   "path_master": "06 — Benchmarks, auditorias e consolidação/PVGU_Blogger_Edition_v0.3.zip"
+  },
+  {
+   "pr_origem": "21",
+   "path_master": "06 — Benchmarks, auditorias e consolidação/PVGU_Open_Research_Portal_v0.1.zip"
+  },
+  {
+   "pr_origem": "21",
+   "path_master": "06 — Benchmarks, auditorias e consolidação/PVGU_Relatorio_Mestre_2026-12-03_v1.0.pdf"
+  },
+  {
+   "pr_origem": "22",
+   "path_master": "14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/PVGU_Marco42B_Spins.zip"
+  },
+  {
+   "pr_origem": "22",
+   "path_master": "14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/relatorio.md"
+  }
+ ],
+ "nota": "Sem custódia, segredos, e-mails reais ou IDs/links privados do Drive nos arquivos incluídos, conforme varreduras dos pacotes originais reunidas aqui."
 }

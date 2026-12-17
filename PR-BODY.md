@@ -1,55 +1,9 @@
-# Dados observacionais MASTER — manifesto, proveniência e hashes
+Metadados unificados Drive MASTER (PRs #11–#23) — regeneração pós-merge
 
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
+Regenera os 6 arquivos de metadados da raiz (MANIFESTO-PACOTE.csv, EXCLUIDOS-MANIFESTO.csv, VARREDURA-SEGREDOS.json, README-INDICE.md, PR-BODY.md, SHA256SUMS.txt), substituindo as versões unidas manualmente nos merges dos PRs #14–#23, que podiam conter entradas duplicadas e hashes de metadados desatualizados.
 
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 35 arquivos incluídos; 26 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# REFOUNDATION restante Drive MASTER (00–26, 28, 29, 42A/B)
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 253 arquivos incluídos; 48 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# Histórico fiel Drive MASTER 05–08
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 36 arquivos incluídos; 6 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# Histórico fiel Drive MASTER 04 parte C — Bullet Cluster e harmônicos
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 14 arquivos incluídos; 2 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# Histórico fiel Drive MASTER 04 parte B — Bullet Cluster e harmônicos
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 20 arquivos incluídos; 1 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# Histórico fiel Drive MASTER 04 parte A — Bullet Cluster e harmônicos
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 15 arquivos incluídos; 2 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# Histórico fiel Drive MASTER 01–03 parte B
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 18 arquivos incluídos; 2 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# Histórico fiel Drive MASTER 01–03 parte A
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 20 arquivos incluídos; 4 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# Setores fiéis Drive MASTER 11–13 (GENESIS, THERMO, REALITY)
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 10 arquivos incluídos; 0 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# Setores fiéis Drive MASTER 09–10 parte B (FOUNDATION, CORE II)
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 21 arquivos incluídos; 1 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
-# Setores fiéis Drive MASTER 09–10 parte A (FOUNDATION, CORE II)
-
-Para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
-
-Conteúdo fiel do Drive MASTER, sem transcrição manual: 23 arquivos incluídos; 0 itens pesados/diário/varredura registrados só por manifesto com tamanho e MD5 do Drive em EXCLUIDOS-MANIFESTO.csv. Varredura de segredos/custódia/e-mails/IDs privados sem achados reais nos incluídos. Hashes SHA-256 em MANIFESTO-PACOTE.csv e SHA256SUMS.txt. Gate BLOCKED, 0 caixas.
+- 638 arquivos de conteúdo únicos catalogados com SHA-256 conferido contra os pacotes originais; nenhum arquivo de conteúdo alterado.
+- 128 itens só por manifesto/hash, esquema unificado com tipo do hash nomeado.
+- Correções: entrada duplicada removida do manifesto: drive-master/03 — Buracos negros, vazios e ondas gravitacionais/Vazio de Boots - Colab__dup2.pdf (PR #17, mesmo hash); tamanho corrigido: drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/audit.json 142 -> 0 (PR #22; hash SHA-256 confere); linha duplicada removida dos excluídos: 03 — Buracos negros, vazios e ondas gravitacionais/Sagittarius A_ vs Boötes Void Teste de Complementaridade Vibracional Geométrica - Colab.pdf (PR #16).
+- Varredura reunida: 0 achados reais, 5 falsos positivos matriciais, 13 excluídos por varredura registrados.
+- Gate confirmatório BLOCKED, 0 caixas. Não mesclar sem aval explícito de Isaías.
