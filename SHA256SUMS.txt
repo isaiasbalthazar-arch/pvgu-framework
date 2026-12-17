@@ -1,70 +1,15 @@
-99ca462065d43ed09e6a33c0c5618a247b0dbfe7a0d7890c55c01a80e278e460  EXCLUIDOS-MANIFESTO.csv
-4c49c92d88e5b9f8984366cbd80c34966ef6cee1190116f89db13e7cf54abe2b  MANIFESTO-PACOTE.csv
-cd4b69d4979a57629ac5d9992b5236602c8a8e645b135a79c7efb7fdf0d52587  PR-BODY.md
-65f916090b982a6a8b0f7a1c948318ecf559ef482f7e298480f8a6f7b477495c  README-INDICE.md
-3257a44a7891be742cffe598cfd2da6ef8bb9fe80b2ed4142f8f2d5127d2182c  VARREDURA-SEGREDOS.json
-4acadfc94dfa1e2d82161298ef9d6995a816521b40c00ca35a956bcdb73f37fc  drive-master/refoundation/31 — Saneamento 02 CPC-04/PVGU_CPC04A_EDD_v2.ipynb
-aa58866d2a04e05d4219870b928dad5a40cff97e924bba2fc90673fa7b8feb39  drive-master/refoundation/31 — Saneamento 02 CPC-04/audit.json
-ea816d2a4082cf6b52ec29560090c5b0ae7bfcf84c6b3bf35b36dd19ef472f87  drive-master/refoundation/31 — Saneamento 02 CPC-04/audit_cf4.py
-5b8118b900d6c199770f39f37acb066502b0f83421fe8672911fb18b3880b6b2  drive-master/refoundation/31 — Saneamento 02 CPC-04/manifest.csv
-32a548b9543ee2ca39950d6f6eb0fa205eadab799a3ec60a6cc56e20d194a024  drive-master/refoundation/31 — Saneamento 02 CPC-04/relatorio.md
-18a87020953ff0cc9e3f281b61d3bcf6e946f697630153544230e07f496e7913  drive-master/refoundation/31 — Saneamento 02 CPC-04/run.log
-0ca00fd9beab121f39c5700cf6e9f0d2af466e1fbe9beab1c22ae8283ecf5961  drive-master/refoundation/31 — Saneamento 02 CPC-04/shells.csv
-0771e40e5d36170b4104143075853c9c97e25cdf28e9e5925ff402b9ad93905c  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/audit_cinematic.py
-d5494cbde678ca2f0d9430c03b67c0f402727d943fa08d23f0698c1bad2c5c17  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/comparisons.csv
-f04e8a8243b78636dc5bcdd6e7af9994a0eecd69cdd9db5c0ddcdfde23c0eb98  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/ds_outliers.csv
-86ab369b67cdcf957abb1a8c67d621b24f5d33b8e9483604d561c927c565c5b2  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/manifest.csv
-48727fbc9bb556c1d25be7d1454f5238540f23d3fa7a0b3f80886e4c802f6d2b  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/relatorio.md
-c22d038f0694b2f2d1e2c2f473b77052cff1f57eff23a5a288d59271f439cb37  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/run.log
-170dc7d11cbb97859220bd63f340f202295525ac0ae050a409f3e96d4fb321e0  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/summary.json
-fab22efae0ee9883189f02ec69397dcda53b72be3c75d780f77d007f56ac4f2b  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/table4_compare.csv
-a6f426ab24aac5aa537b5a6bac74c37a81c86f2b8c08936d41ea67ea61390f17  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/wf_outliers.csv
-c3171b70bf8bdcbf1a8454e7ac95b8c9960ce8ebe12a9279ef741d8ae7b327d5  drive-master/refoundation/33 — Saneamento 04 CPC-04D/audit.json
-ddbec26538525f6264349cfe5348494a2668081ddb65e15f5b2e97efcd6d3b31  drive-master/refoundation/33 — Saneamento 04 CPC-04D/cpc04d.py
-99dc8ce5bca69bdbb8fdf24207f4e5ba64c75a4c094460e33a43c222904ec42e  drive-master/refoundation/33 — Saneamento 04 CPC-04D/fits.csv
-3631f1b0088f59b2229fbc39bf4d7acf3c921d7518a7bc58b3b929e9779d1f6d  drive-master/refoundation/33 — Saneamento 04 CPC-04D/folds.csv
-35a4b2ae210fc6c08407b97e7f74dda0e48e8e75a844de7db9e8a8b83c3a2d7a  drive-master/refoundation/33 — Saneamento 04 CPC-04D/manifest.csv
-bbc5e93c416186c6444240a55635113c68e300e79c259abde4467bd28ac1b973  drive-master/refoundation/33 — Saneamento 04 CPC-04D/observables.csv
-c76eef884034355e1b652e6423b01a5c7d5ed9643c848c68601cf3b97c28fc33  drive-master/refoundation/33 — Saneamento 04 CPC-04D/protocolo.md
-559a1b8506d1e92098f20421e877cd50506bf6b7e1f059730921dd2f233ff5f0  drive-master/refoundation/33 — Saneamento 04 CPC-04D/relatorio.md
-9079ff23617c9d6a8c8b31823fd6f9df25ac6f160f5bc4e884e157d66bae5099  drive-master/refoundation/33 — Saneamento 04 CPC-04D/run.log
-ba6898feb494ecd4e04dc345c3de0293972c28815d9838123d164d70e8ea1c83  drive-master/refoundation/33 — Saneamento 04 CPC-04D/summary.csv
-2ee38669a230c35fbadd642180fab73959b1bbd4e7fbd88dcfd96c14984161f2  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/block_dispersion.csv
-cb903b9084d68e37e916211b296d0f7c8b6de0b8fe394a171e84d2e87214527b  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/checks.csv
-cbb9d302f13d6271cf50916a1aaeac8988131c0e2ae1cfb427e7f331d2d9ae6c  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/cpc40.py
-9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/exitcode
-60dfca27b54913364e57f87c3bd9562b5ad2f54bbbcf75ff9b58cf59616246d1  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/folds.csv
-ce8a0cf0b96226c7c6e498d8ebf8c8af6f68be8bf83097f375594a613c9f3092  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/input_audit.csv
-f376a91334720f903d5822b27413d021eb1a7736a4403eb059a00474d7315a04  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/manifest.csv
-7da72bf5c99b55a89707ca92036aa10c2eb0533a57be2c1c2ef69d2765fdd66a  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/observables.csv
-5a0e88326e72b3a402cc1564754ececec75547b327fb0c74a46ffb8b216daee0  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/protocolo.md
-0001ffc3d0ef58ac0373cfba2f9ed977498cdfa4d248ac08367b57a7fd7a6c97  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/relatorio.md
-bcaa188e78a0dd3a28ef516efd302bc6f5a6dd8f24479595c97fbca54a28760e  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/run.log
-5fc9fb9d170d9a7dec0b2047aa15d50bc19a85e51602db9fe02c8b56ce74f09d  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/skips.csv
-20fc8d940e585fb37bd288864507b7a8dbab310b8b7d898466d7ccbabc3f1d93  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/status_cpc.csv
-9ee12687e1aa3bf89231eb4ffa5c299ccfab8cfdc94e2efd50977b681a7064b8  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/summary.csv
-fbbdb289362e263d0eeb0cb27b7102d6c6512f023204719e943eea364980c632  drive-master/refoundation/41 — CPC-04F — Covariância e independência/PVGU_CPC04F_EDD_methods.ipynb
-96f543bdc672c41ad9cba771d97ee5153b817b978d449025ae04b1b0e561bbfd  drive-master/refoundation/41 — CPC-04F — Covariância e independência/audit.json
-a6bb882394f9a6831e35a10b9535319f0e364ea9263e1b58fbb62bae00c8b9da  drive-master/refoundation/41 — CPC-04F — Covariância e independência/cpc41.py
-dbbc6f6b13bb75c5e924344bd75b89489e475f15d396d05fa26d08430f327837  drive-master/refoundation/41 — CPC-04F — Covariância e independência/error_strata.csv
-ef3a8687ce3749724e74a06269dd196f2d5f79c5e0695a5ae7d8c3bbf28785da  drive-master/refoundation/41 — CPC-04F — Covariância e independência/folds.csv
-7c0c4527fb7737f7b0cb748158ff02209d0ad7d58ae448e1a8e9295c2cf1eb3c  drive-master/refoundation/41 — CPC-04F — Covariância e independência/input_audit.csv
-eab6423ef701811659389583b3d19b17b4c4919a7d84fa53f1d35bcad7ccc0e7  drive-master/refoundation/41 — CPC-04F — Covariância e independência/manifest.csv
-eafc915310a7ae2d96e8368b14d7127a6162b544108e20a681ada62dfbc8a36d  drive-master/refoundation/41 — CPC-04F — Covariância e independência/oof_diagonal.csv
-660a19aabde389fbe30c9448a5ed62c8cf20913f81dc47cad63988c1340cc523  drive-master/refoundation/41 — CPC-04F — Covariância e independência/protocolo.md
-4c98bab6bc5c007e8d21b87c00261874c6b46f5fbe595e6e8c16271ebce095e9  drive-master/refoundation/41 — CPC-04F — Covariância e independência/relatorio.md
-3544a6c5c4053b44918a3b1c4b1ab8d5a9af0dff194aa0cfcec9e4d7c56dfa62  drive-master/refoundation/41 — CPC-04F — Covariância e independência/run.log
-69268b6146aab190d19ad9f01ae6159af50e3b16b0db83a06ce6a1e5dcae2137  drive-master/refoundation/41 — CPC-04F — Covariância e independência/status_cpc.csv
-84a9c59da43935a8bb2e3023ece193d7fb5e16aa09223582381361f032e7e3a4  drive-master/refoundation/41 — CPC-04F — Covariância e independência/summary.csv
-2deee0a24888f070b1fb3ae40688d35ce1521dd31459fda9a8d687d11c52f164  drive-master/refoundation/44 — Auditoria dos notebooks históricos/audit44.py
-b703cfe32672cd15b053a635bd88bcf1a9b0a24f80ab351159f763d082731307  drive-master/refoundation/44 — Auditoria dos notebooks históricos/indice_celulas.csv
-733a47c5b44aa04ee97be4350b21e0c16288dc2071134a374ae03975a8c2bf45  drive-master/refoundation/44 — Auditoria dos notebooks históricos/manifest.csv
-9a1882d3103db5b985bd184c05f76117d0961e4e9d6434882e199cb449eb19f3  drive-master/refoundation/44 — Auditoria dos notebooks históricos/parentesco_codigo.csv
-291c49207435be5a0b8cf459f515f5defeb2dc8213f92a12cf480367d3650bbf  drive-master/refoundation/44 — Auditoria dos notebooks históricos/protocolo.md
-857ae4a7fb2b2ace0402d3bb1e467168bcc96c319b3df95353b587190de4e951  drive-master/refoundation/44 — Auditoria dos notebooks históricos/run.log
-9c4a5ce345a53f5e99ed39609f04b92886c09f640ca74759978fa5e67bacea5f  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/core.js
-ed8abf9cbaee91d3c125ea235c11e0d7a99eb3febee57817d48e5ddc30257150  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/manifest.csv
-fa76b8d228c191112ae8a540180c51ae5578abadc9134167f311ed69c84b9884  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/test_browser.py
-a16a32a2c0cb86f846371082f9184faf07b5ce1348acd484d0ccaabe9d870c43  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/test_core.js
-15efa3b0183d879202ff31807622c9ec384857eeb8e8606629fa7c4b1f8f9c70  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/tests.log
-5a976a958dfd87f655b5d6c0f268e3b60fe6e27eaf00692b422196633cd2ca2a  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/ui.js
+493ca3b3b85119083825a51acb15d822ca2936e87fe69005c03f6e4a48da203a  drive-master/11 — GENESIS/PVGU_GENESIS_01.zip
+4c1e5d64a7a0329dd2f1aaf3bc5c9d8e21b4e72a36088f9883005ea783b37826  MANIFESTO-PACOTE.csv
+5503aeba950bbfaf56587f007bb8331dc3473f048e14a590346113cef873d8f2  VARREDURA-SEGREDOS.json
+558b2f28312698406b8cc4bc89c07918cf454b4205e924eb827825305a540c8f  EXCLUIDOS-MANIFESTO.csv
+65df90f7b3bd71955c94a6b418a60176f1e9b5358555d878fafea624892c96f4  drive-master/13 — REALITY/PVGU_REALITY_01.zip
+73d5e05f16864669925d14286f7db382f1889421215d3c6113b49b1c73d64c3a  drive-master/13 — REALITY/PVGU_REALITY_02.zip
+79ea745c5175b40c447ce789f98bf98577a79568efbfed50eb14b21975942625  drive-master/11 — GENESIS/PVGU_GENESIS_04.zip
+82b51e123aed07f9d5cc3ffae3bdb1ca2cea2a5c093768a47d137a7f338db9a3  drive-master/12 — THERMO/PVGU_THERMO_01.zip
+8612619df4f8a7c723d3f024462da50948f4e72eb897ed63030d03fcf990857d  drive-master/13 — REALITY/PVGU_REALITY_04_2026-12-05.zip
+988a5ec87d74d15d61ac69452687d85627f4999e5703907ba02416e972b40853  PR-BODY.md
+9b488da4477a4e892d7f244c8e42357f3ff3673a10170ba6929d47cd38a119dd  drive-master/12 — THERMO/PVGU_THERMO_02.zip
+a1d8ec3be440c145a877fb14d7b8364df25236154ef6d52d8223f2e775583e5d  README-INDICE.md
+a799e0bc22f468417e959743d0176ea600e02c5d6a69f547e725235ebb76ee2a  drive-master/11 — GENESIS/PVGU_GENESIS_03.zip
+b30c07aacc596df8811b98a9e69ddac6ea8cc01d856d01c1b51ee8e010ab1ca6  drive-master/13 — REALITY/PVGU_REALITY_03.zip
+c32eed883bfcd68807f13687c846491276d6f970969a9011c351151c065a2adb  drive-master/11 — GENESIS/PVGU_GENESIS_02.zip
