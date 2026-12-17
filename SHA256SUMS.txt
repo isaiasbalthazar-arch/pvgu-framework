@@ -1,519 +1,643 @@
-09278e0fe9fc9d842909882571bf072501b38f2b7991ab7a03ddce0bf854e75f  EXCLUIDOS-MANIFESTO.csv
-1b44138d50ceb5e231ac5e0bb9ba2916d10e9dc311158cd2a4d6c15c2e6d0475  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/run.txt
-1bc3ab22ee8062dcd1ed87ea6ebd24ba349d0e81b465743fcf0cacdb8fe58e9d  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/density_diagnostics.csv
-1d5d910a611338d47f31beddb792729240ab490afaf8e022b2f5677c87f37ad5  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/Texto colado(6).txt
-211313c79a6bab2b0c65267e3d9040b50b582caed36aa18512bdd100debab785  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/HFF01_relatorio.md
-256fe78e1fcdc7a5d8672c97ae4c10a15203eb89376e79f5ac523498649fa814  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/void_run.txt
-303ec3fe71533a4dd84bea003a3ec15de6d186c13222d0a2916292d378e2e9c3  VARREDURA-SEGREDOS.json
-326ec3bd677e6d47dd45e742d5638b89ea69bf885ca6bb228ded326e7a4a77f2  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/block_summary.csv
-330bfc8285362be1e010eb3c2c1ffcfa4e8c5327191d34ea1571b3681581dd4f  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_conditional.csv
-43ec02c4a877a1f0c8f51a861941588788715e132fcb8fb0f2349d89ae795e4b  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_diagnostics.csv
-489074b55f9bba816a069944a591882cc4fdf11fd1f6478b206734c23b4610f0  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_checks.csv
-4b037f3d1481178fea4583097679670cdbb0d68e1b91f8d7558e45657e32734a  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/velocity_order_diagnostic.csv
-51f99d44982eea55009c839dec9ae896b6c6ff848ea333483a6e33a53665b861  MANIFESTO-PACOTE.csv
-53a1755410a818264ca9488d26c81a691abcab8a9b95e323df5e722a2ec90f3b  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/checks.csv
-58facabd1f28837c3fabaa4c11675ddb814a25dd2c00ff8d8acf6ed08a10c9aa  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_run.txt
-5c2e3e2fa9f1441719ba61d672759708bc92d551b240d4edfc83613c19842196  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/octants.csv
-5ef745c3324f8d83a24ad3d45a61a62dc1592ede839b857abf9b615b71d59328  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/01 — T-web Intake/tweb_summary.csv
-66207f2f09c5573d39fbff6ffbd63ec96c46360d96de8a40989843d032cadf9c  README-INDICE.md
-6b3a6101f3076823445031a9a1d57c559c35ffe3f52d0b7e99546952d9b26378  drive-master/15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/manifesto_borg_sha256.csv
-6faefa2cf24a1b14350e89bd2346c46483b6fab5ee6307f4c54d0b6ed1db8fc2  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/01 — T-web Intake/run.txt
-772ea8c4adc61a5aa9fe708e670582cb9237cad37f14e27e2abb4c419bb90540  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/environments.csv
-8130fef7a9d5c6aa50b1a0efece832689cbeb28d3f5e39e9fd9a9b32de719565  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/run.txt
-894237751a372e365f263e363158a779543fe1ccfd79d2f739eeeffe30447453  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/CF4_01.md
-8c02b69b921c1d5058d424f11e0b6937707832db98f578185eb3ffc44074b40d  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/Texto colado(5).txt
-925a38c9bfeff310eeac6ea707255b8eb05ace0cdf59a403cba25406b3426e02  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/catalog_hashes.csv
-930d053f389c15f155366c3038494da6d05b9e94396aedeb25f4e4a599b1d279  PR-BODY.md
-95eff1eabc9e9d4e3473d9d8633a8165b45a5bebebd760502a27f9d08c9d03bc  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_environments.csv
-9f4a7a40dd9b1a9f55e61d5367baed983629c6283a099973da9dd176cd28d9d5  drive-master/15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/manifesto_borg02.csv
-a069b6db113fb2c6e7adf9499814a05f01adf77ebcd94cfb3e8ba66255c69fd9  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/README_BORG.md
-a7f3d1ee3216f5fb776c146bd0e37f8ca0ff36cfc7807b45dab00dd322232e18  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/checks.csv
-adf7b4689a5aabf7b843c01e4ab5d86390716feef439005d521aeeaf77847452  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/conditional.csv
-aeea348ad31c5776091564c209834136f9a242a184e6c6baef8dab44b120498b  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/manifest.csv
-be5bb9c41a272ecb1555b3b487f332ecbe4b8ad8e2ddb18ffbd9eaccf66cdc52  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/coherence.csv
-d0ef265a2168620990d2dc1ccfff6562039ae68fb241c959cdddc973628c1176  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/optical_native.csv
-d3ba8fcd992d937d83cd0938c590e358029e6ad3ccd77bfac4c8f0454b1d2da9  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/BORG02_relatorio.md
-e6432e3a715de223276e0d60c9408085690cc945892391d3b7b0e65b6ff2a1e1  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/conditional.csv
-f1759546b41735d76e78359a90a0161119d821d7d67d320c8529bbd3ae561ecc  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/manifest.csv
-f33cb737ba7b5f55fb3fdb7a08a9e943626ebb60a865b4fddb7dedb26ece9445  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/void_catalogs.csv
-f8e323d92e7b257ca97dbffb6ab0ba7ddb38f4ea5ad2b9b385c81c92b21ea126  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/borg_sdss_tweb.ipynb.txt
-fb6746598911b5150e37a47d0f737f6012cc8613a392e8ae1e47fa12759e6299  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/conditional.csv
-00bf3c2b6e04686e9c651baa3148a0d606a6e36f27f6e694f3d28a9670747bdd  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/borg04_interfaces.csv
-033c582c93766c01dd2ddeaa8d92130107f9c5102fc5ef8270cf84c5dcbac6c3  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/manifest.csv
-03d7ee2f7e474ddcd48fa7b8adae81c721b26bc862e4283e63891c2617e92c60  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/residual_pairs.csv
-042f547cefdd7b09fbd9b448ab4237b9fa03915a9083569773d9638e536eab95  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/controls.csv
-046e5b4237552ddc57646189d891d4aeaabb50be6c1457de59c68d0079fd0c10  drive-master/14 — REFOUNDATION/03 — GENESIS-02/genesis02_benchmark.py
-0517605db17d8a7e40dba919d0d94b0023caa935dc465c6c3959c3515d931a23  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/original.csv
-05b6ac29e8518074bdcfedbfe4e5b762a60895beee7fcce89f97455ce839d2a9  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao_run.txt
-07c13544dd554335701818b2fa8fd323a40304d4841b5be2cfac34fa712ff809  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/R017_relatorio.md
-08006557e432d28d8a868bc7e9cb9f6ec2e3bb9c4102b9840df4c9315eb5ce32  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/protocolo.md
-0851b04c8a90881a33c6fc9ad929ce91d89be61517aadd525a84ee0f8b11bd2c  drive-master/14 — REFOUNDATION/28 — Gênese 02/conditional.csv
-08a0eab61e25a4c80524fa75ac1baca6c798e4460d6a76622ecdd6c0c57d50d7  drive-master/14 — REFOUNDATION/29 — Gênese 03/manifest.csv
-090f1c5ddc96dadcab1dbabce73b4d850ede63a521ea7dd561c265dea7c4397c  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/protocol.md
-0e33982b9f5657fc78129d750fe7c19b692666b0a439143085db1d99cf4eb53b  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/conditional.csv
-0f1b26553e7daeec5991ffd907eea843bc7d04251a748cfd344b4877118cbc97  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/transitions.py
-0f1b26553e7daeec5991ffd907eea843bc7d04251a748cfd344b4877118cbc97  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/transitions_r014_dependency.py
-0f9b2e1d287a999c007097717d1328f0d4a29b9c0535d6939e7927d457c5a11e  drive-master/14 — REFOUNDATION/29 — Gênese 03/PVGU_GENESE03.zip
-0fa6d69f127a908eacf68d9aaa0bb51d727992586890195409706408a1cd6102  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/run.log
-10d845b4d8183435b5869f569b8ad768a242cf45f7db069016ff085593d3e12d  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/manifest.csv
-124364ce8c55bfee48495df8e45b8ee0c1ce4ccd89564b937f8aea86a76f5cd5  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/metrics.csv
-1354ee3d9fb3bc51a13524a76750a7c34d308d52629542499e4d681032cc314a  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/distance_bins.csv
-1495dc46cef61abedfaff29a9c79835b535317f3167fae1831f1aaa542e5f3e9  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/summary_R16.csv
-1517fc0c5bc31ae4f29e9a1c627f31d58fe408724fb4becbba14c7f977cccc4c  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/m0416_transcription.txt
-1524bd17cb5acf8be0448b9ffbd3b0ede6edba668ab44f7213abc0d24adb639e  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/protocol.md
-181a405863c1812c6ac1d29418e9f5614fc1390350f04724fe386fc579408e93  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/centers_R16.csv
-192361c9008d2342e13c455ee5d6a51a32ba0007a484192973579d72204476b0  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/e04.md
-1aea0274e97ca63bd2e63425402bdc204f1c062472848d90100d9fc558311e22  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/run.log
-1afd291ed52cfbba08802d1264e774a00c21d735bae322fafe3713193295f81e  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_velocity_validation.csv
-1afd291ed52cfbba08802d1264e774a00c21d735bae322fafe3713193295f81e  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/velocity_validation.csv
-1dcfb3e40b526592f79b69aacf14022020c7b520439512c6d06c365a572fd7ec  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/e10.md
-1ec3b4de3c1df7c69f9ea366924342b76b2a38360a383c0d7a8214eda4d65baf  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/pvgu_e03_ringdown.csv
-2119b72c7f24100baf083bf9fce58de94cf631b71e29c905d8d6b96c0fd33334  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/summary.csv
-237e7b5ba0234818ff15971b55ed39bfd40af3ac04fc7603025f60296c255933  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/fast_stats.py
-23acd387562509934b1e128b5f0b65640ca8ed853ebb073a9a3c9953b477b3ce  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/protocol.md
-23e081011afb06dd3918b6009dbb7beb697031a07edee723bf1dfb984d117c82  drive-master/14 — REFOUNDATION/18 — Auditoria R0.12 e síntese integrada/auditoria_e_sintese_R0.13.md
-244fd9167013b2b7fb034d23c7d21323e6e5fb41bb92a2f9655e3fcfbe05b87b  drive-master/14 — REFOUNDATION/18 — Auditoria R0.12 e síntese integrada/comparison.csv
-256de16942f9734b866a2b7ef48ab1e8bc4f90b7886fd288800a0ac0fb0ecc0b  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/profiles.png
-259a63241181b5207cc41656f661add61e284e47bc160a9b2695e20d6b7a5be2  drive-master/14 — REFOUNDATION/01 — Auditoria histórica/inventario_sha256.csv
-25d61b032c1bea2907c02e545e0bd03003e70e62f6a27b0428095bd25e5e6418  drive-master/14 — REFOUNDATION/29 — Gênese 03/mesh_test.py
-271899983924e2c184e3fad5409c435830b81083912d3120a9571c4faa2640f9  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/profiles.csv
-2ac7f927cb89c6b1e1e2d2abfe2fd5a681b1ac8ed4356e2bb0d155135e5bdd05  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/e08.py
-2ad5b8739a970c912b5085452edc13a1fd6f3d9e09041fa408becb1f5256f7bb  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/borg03_blocks.csv
-2b1d34e009ce82ec300e3c447a7fbdf98dc5547fd0cc33dc73ee3d883ae7eb24  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/time_refinement.csv
-2bc6f47c554ecbde8ab17c1cd90ffbdaba5701b1d8a3a0debe30a535876fe443  drive-master/14 — REFOUNDATION/28 — Gênese 02/memory.csv
-2e99580e23c6b914d0f60914923a217865d54e8e7139e66d85c8ccd78288baad  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/projection_controls.py
-2ee688f02c9320971d212d0c1d2ee4473393265edc99365b95cd379125b9a1f6  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/folds.csv
-2eec3b41ff70208f34adb461ea4a033ae76029a74d18025932b9ffc97806dda9  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/audit42b.py
-2f65c708ee64724f14738aff2dbda4971b1703f30070aeb5932fb19f6f209a6f  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/input_audit.csv
-31d8da3662c128a0d4c019a1fdc81327401f69b59732e9f41b78622cfcb4ad97  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/scattering.csv
-3243bbcec81aea6ebe5b0c8716862a463f144c7e5c8cc3328cd485bc703357ed  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/protocolo.md
-327f7aa2a0c1fbc76ac4066f899ec71211bae30198ad896cd7bf6fb5a5fc083f  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/diario.md
-32a97cec11824caecdef8400bc4721618aeb044aa9eaeb518a8f0eb513bb5eb6  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/weyl_anchors.csv
-330da29b77d7ed273d21c5c2827007f4049d67725a5c83aadf895574587f045f  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/restored_inputs.csv
-3515410525d746d8ba0971e690094c9c188744d5408ce41f6f511d6d683d2ead  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/scattering_scales.csv
-35348325e5767d061f5f5b6c3759ea3c75aa28e85edcceff959096f8ecd24cb9  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/external_tides.csv
-35b92d34141e814bed70cdc668135dab4c0a2769a3867ccb3d586068d8d5e25a  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/manifest.csv
-3625574976bd3fbb363a5649fa15c8223d81c19f2fe48c6589f0ebefe06a352e  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/sample.csv
-362cdbdee2e36319264b7c65f4fb765343bfa761acfe8dd5184bd55ace6d3209  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/run.txt
-365182a1f8aedef889384e12d3d5ab9d73a8beb79204939c435d994cb4aa04fb  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/e10.py
-36621b026117dd5b91e279575079aae2ba09be5ec6d752ee149cef1c971e6dc7  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/pairs.csv
-36a549703e0a97df1812c9188ef04b2ccc6914da5b750071105652363a2a84b4  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/e07.py
-39665f003232fdd15870645b5f5cd28b32c4de52f306a5f2066b03a84d3020d6  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/cpc42a.py
-3a2a355903d3cbe2d99f918aa00bc0408ad6a9f215214ed1720b570171a060be  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/manifest.csv
-3a36ca8ad2a692defadbefa90c3822b20cbf3a09a03d23fbfc777b7b97239ac9  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/observational_table2.csv
-3c9a342a716ee233656a35198a9c9da19f52e1577c819f2fa6dee1298fefc939  VARREDURA-SEGREDOS.json
-3cd811006def4073b022535b8505912ab2982873d4343141b507a054f45acb07  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/e18_pilot.py
-3cd811006def4073b022535b8505912ab2982873d4343141b507a054f45acb07  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/e18_pilot_dependency.py
-3cd811006def4073b022535b8505912ab2982873d4343141b507a054f45acb07  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/e18_pilot.py
-3eee65bdeca0b8f16842b7c5857ba0d3a73423a97ec5ca10fce001b22b65917d  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/GENESE01_relatorio.md
-3f3fe8337f96534a972713da036237a5dd529c366fb063a85ff227c2e5af58cc  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/run.txt
-40a010f57c75836ebd91e4d824b8b927bec1260af2934c82cc4380b66c11c2e5  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/cf4_03_pairs.csv
-41897bb0bf1c652750a61cf810d981a8475f35f8795c09ceb24aa341ba31a34a  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/run.txt
-435a3bf8c17ad0a8f9ea91c763fa00392b06a27208bf27d55a4ac550f099651b  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/reproduce.py
-43b87a701a730ad0b63b3a45c7d452dfbbe9c0f7d6aa6dcfbf6d08b26793fde5  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/catalog_tangent_plane.csv
-455bd01e4c8e2fa38e4195c6c31a35012d30cd6b93e59d80c1d43e55d0060f62  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/void_e16.py
-45eb6956d0f72d4c68a56c09bb63522e1906d336c34ca6b455d1e08aa4a2f12b  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/genese01.py
-47128ecbbc6b0049fd86391ca473165eae54f636b0d6ec044ceda335c855d349  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/e06.py
-48c41307f10cc04afa67144029863db55cec61752034d2c94672a52d9cad2b20  drive-master/14 — REFOUNDATION/03 — GENESIS-02/genesis02.md
-499cfb2c5fde7fa9ffe1bf0b937d0dcc239c39da6ce45068cba6037da25355fd  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/axes_qf_ge_2_qp_le_2.csv
-49b0d15a66bf0b9e955757c420f5ead150921d2028a2fcc0e1183ab8c7ba70f6  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/cf4_03_blocks.csv
-49bbdcf944d2a3004f09603346f64e70c7e917d9978646619c1c40a6f4de4076  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/interfaces.csv
-4ac6f90481df0fc97015f5217ba1967591f19ebeaead672f71f2579810bd1504  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/a2744_table3.csv
-4ac6f90481df0fc97015f5217ba1967591f19ebeaead672f71f2579810bd1504  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/a2744_table3.csv
-4ac6f90481df0fc97015f5217ba1967591f19ebeaead672f71f2579810bd1504  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/a2744_table3.csv
-4af1d69841b6b69cb389ebc5b13e6012ac17d21726d2f3a21358469b8f9d86e1  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/checks.csv
-4b54a9fb4fe7e0fa2bb6dd5b1d55a89c34b0a3108a5a3155cb8f1a2efa86042e  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/input_audit.csv
-4cf590abab14628d6d8fa61a748c9df73528d2ac1cda260d8c78eff8f2fa4898  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/profiles.csv
-4d18991b11fa41a9ae37701f6a5218346409ae21baf019921ce09a6959f6c580  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/hff02_blocks.csv
-4d3d9a0bf91014f6e6dfd655f339c5d0f1718e80f0e834436ecbef268d7ba79a  drive-master/14 — REFOUNDATION/28 — Gênese 02/genese02.py
-4f4d777e24c815dcfdb5bff98e928224b82586898101c83f4d3357c42f8d48bf  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/comparison.png
-4f8d5de5d72c824118afa17fc04f35364b9db8ad690217ae952ae7977d1cb2ec  drive-master/14 — REFOUNDATION/01 — Auditoria histórica/auditoria_historica.md
-50fae3575cdeac97a90463f1eeab1ff9b21888076f57d194df7c02b2a544872f  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/hff02_transitions.csv
-515ee4da97d394e23d5eea65c63d10aab8217ad7a352864be1a7db0e20e68e2e  drive-master/14 — REFOUNDATION/28 — Gênese 02/reproduction.csv
-52647f92c0b9dd994baeba723abed2da00e50ded40377096e92511ee745516fd  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/e06.md
-52e1b7f3fdcea57a4b62116301bbee9ca3008433682b4584f65b30e04456b60a  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/void_e16.log
-537a8e702d62da264ee94de89f6a62d97150922ba7b840d87ca4e8921502ca7d  drive-master/14 — REFOUNDATION/02 — GENESIS-01/genesis01.md
-53e54c38c22bd4c3978c360029e32372c202f67a904caf368cbfaeaf1bd3f1e2  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/e12.py
-53f145913ac62b8f89407c322b1000ae9de3f869895ede1eea9bdbb125e2d006  drive-master/14 — REFOUNDATION/04 — REFOUNDATION-E01/e01.md
-53f9e93bd9f5d5b636bf32d81d656d5b78882990de9163e0a581728f8b78aa3e  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/bins.csv
-5403bfb686d717b4b37314d3a4b88e693ce8002e250c06926c36da9e6d2b648a  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/conditional.png
-5470bd6118b0de1efbf08d200f3448df3bcf11742ace775b94ef3e577627b48f  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/e18_pilot_profiles.csv
-566e24c81a03af81a60be17b16858553d13dd060bbfb90b0501bf126622011c4  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao.py
-56c118448152beef831a658878c125f3f4e63683f4507713309ba0e21f72cf27  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/run_r015.py
-56c7bbde040a3c026f4f0929cfd6f10c3792b2a1b1e972f93ffa6f78146293d8  PR-BODY.md
-584767982ec7b8559d8a18c337325ac507e269964e9672a82313d88f6ffc9af6  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/e07.md
-594763a5e7cc56238ce2bba7aa84ef2fb857b9e77f9554d6ba3317bce341b0b0  drive-master/14 — REFOUNDATION/29 — Gênese 03/particle_test.py
-59d925a967889644576b50c7657c5bd2a0f411b00a27ba328739dd93d754693a  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/cf4_02_signs.csv
-59f1bc677de3140daa0518f167b922c235e470b82256c2896651c47dec1abc47  MANIFESTO-PACOTE.csv
-5ad24fb5b7416a996cba8d3c1a9f4e2035ccaf1761e185f488b44d19c82c229c  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/input_audit.csv
-5af26eb4ada149e2523fed16405262941feaea7db27d2a114c8416d8214f5792  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/checks.csv
-5b1f3f3a0296b29b7d5fe33c36ed8c862f909cda6269e51936368a80d466f711  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/controls.py
-5b79a3c8d38772303822e5744c25682f4f4bf348acf4ff73b9345294801ce203  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/checks_R16.csv
-5bce2d1665eefb75bc21c020a9ec0a2083cd12ed3dcccdcb7ec41c4b4558d9fc  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/a2744_axes.png
-5dc7fbe8af2108a27b4ea688230e109d93640123e4f16043cb740bbd801c743f  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/axes_all.csv
-5f30f91be192c4709154ec5f95943dfd7b05dbb0549f8fdd2bde14792c9d6cf5  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/nulls.csv
-61c93e533600f6e2f9a4f7b5d4ad9b7b9b4e17d784ea1c99160f8bcfaa4ef9ca  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/run.log
-62b4247106fcd4bd652116b854105da2407c40b3d40f9f2b67c2ba1610c5e2ad  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/prepare.py
-64a79b7f80a161c5c81db61a99cef8033059183add490d7f11de34b1c44e1d47  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/scattering.csv
-64cd3c9f4702c65e4ac6d2ce418bf1fe7e9aba662377a45a99e63762152bcd88  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/e05.py
-652f7369d92014f7116f8da5a3fbe0e4cef025b81b287a0643b71d18856a6400  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/e09.py
-661e77a392019a614d672d691094a4ca02e8e7212d1256470aa879d63cd882a4  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/run.log
-6844b0e1100461b4e4032908981de2c1d0bac81199ad9d1a05dcf4c2bc8a8e23  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/leave_one_out.csv
-69244e4fa83c5d4b9acc32af54ce34804f7e40b82ec3830bb660380692bca0e0  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/PVGU_R015.zip
-69c1b9adebcdbca3e752fde4def5b70aef2d39694960131f2ffeeb14e49a2b34  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/e09.md
-6a03e8fb4b50cbd6425bdcd7f3b224607a0b7d79b164ea2ecfa47662acc5e2a3  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/run_r015_v2.py
-6a33dde108eadb0179f999033dcb5c74d33131afa4aabd2b03fab59d0d41e26e  EXCLUIDOS-MANIFESTO.csv
-6b5889f98167e4c961dfb6ddb767f2dc901516bd645054db57263cfe5c8cc7f8  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/des_y1_fig8_parameters.csv
-6c1c945c7253aa2492b946964f8a9297625f391c9d207b2fd007158a713a48b7  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/projection_checks.csv
-6c8f53d30aa6e99e73a0c0f5167e2f4306f4f67ba2dee19550c946db1ab5bcd0  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/M0416_axes.csv
-6cd40ce4db18580bb577ec12604f2f9b67e7c7d1525f01f03e5160d939fedc61  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_cf4_03_interfaces.csv
-6db922006c5ad6b4a8232b5ad80b8610221da7fdd67a7b3cf83c1560ad3b851f  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/manifest.csv
-6f5298aa7efdf1e9d605b7f521e77928b6e0cfcbb233fe5e879c9c14cf4a5b8d  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/comparison.csv
-700378c8f965333a3e0cc7ade5c5d963ac0e334dbf694b84f7fde7109bf5f31c  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/slice.png
-72acefd6ff658f37f47df6429f179e9d7d87bbf9627391eb3a5740f5488983c0  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/correlation.png
-755cc9440dc13e04c2f56bcc21fedef57a7be36bbf698b87628d5be0ba4afc71  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/run.txt
-76131762b81e5477ce936994a584465ad533077bd0b8dc53b2fdc217cf653158  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/spatial.csv
-7652eb43239628ce4b5f83ecb7bc4a48393dfd215c21baecbe6e5e84e9dc1a1c  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/e16_eg_benchmark.csv
-784baeeb8e1e151682952f43b576a6a326bc90a0b2d55c4577bfa97e1f213855  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/summary.csv
-79591b28bfaf5768608c351d214846b72ef885c2c54779ad0d3bca2842157b3e  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/run.txt
-79bc0b76c8ccd5e10e8607b57da2c6eeed5c11e57b59eba750df59e464603e45  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/input_audit.csv
-7a63ab7980cf3adaa538feff8f8afed625e8d70e46088a38207305a5f6c2d288  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/axes_qp_le_2.csv
-7b43d811499e00e710c440d72423c7f3159913ed6ac6b3e1a337b7cf9a7c06d3  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/PVGU_MEMORIA01.zip
-7b85bf59247c80b10fc8d4ef720a59c368435fe7638543880a67c4a225f0751a  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao_data.csv
-7b85bf59247c80b10fc8d4ef720a59c368435fe7638543880a67c4a225f0751a  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/desi_dr2_table4.csv
-7b91a963ddb23cf10687eca5c8e2956e8b9a83be2b7d53c3edb06be939968026  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/relatorio.md
-7be5ddee251acd1957d7f2068667e518ebdf76023520082007c28066970eaa47  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/e13.md
-7d88b3688a82568fc1a1a37d97d422b1d342ed991fce825bb8c8903ec39e2779  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_borg04_blocks.csv
-823d40cfcef39ca1e2a40a191da29a1f34323f666148433f162c25931d02321d  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/null_likelihood.csv
-83bfbb48b1f728add6f209f590f9bb031956cbbe7cb675d1875013e731e24b2c  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/e14_curvature_scale.csv
-83cc10d44fdc7a1a88d6a92e36129e7dd425506a8c3fe8c3afddd47596421ccf  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/PVGU_R018.zip
-87c0e4633471ff8abf87b583086cb4ded7d1f01d6df33f8e0c1be54bfe2c2045  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao_covariance.csv
-89e0ab274c2ddecabfc42915018414afd252de5fd2f6d79c695fd9240202a01b  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/checks_R8.csv
-8a0a30e7d9b69014f7aab34e8d3cf7a80ee9a56b4de65e1b0fc588a3337d8e38  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/R014_relatorio.md
-8a1dffdcaf9af97d3772da17a00772e6d4ac9003cc69ae59294cbe045b51d20d  drive-master/14 — REFOUNDATION/05 — REFOUNDATION-E02/e02.md
-8a91d74bd022a97f1fd821f2b64ab08198bb786fa191ca4de4663fe0982c3d7b  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/lensing_published_summary.csv
-8aff93cf3374b3888eff5c6d469a48f0968c5ee532699ed4318fceb3a1f92d23  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_borg04_dynamics.csv
-8bfc8bdf611d17de7e82678cd57f464b1b9d708179c8c7823f63303885c58734  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/m0416_table_a1.csv
-8d5b08635a9944de2400f3a1093c6677a71b65a0fb0e468d59cb8655a303c3e4  drive-master/14 — REFOUNDATION/29 — Gênese 03/input_audit.csv
-8d96017171c431912ea09e0bbd18f8672df4762f5f01a18f0a84e710640063ac  drive-master/14 — REFOUNDATION/28 — Gênese 02/environment.txt
-8f61d00ad8e23bce07b861e062ff3c572fd61930cf4ea11dfb75ca7315e6385e  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/summary.csv
-8f99870bb89e6d51612ad415daacec9d5964898cc450997a4df858d37fd003f1  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/distance_bins.csv
-8fea4219640f962656cdf4013f61f36e7446cb0dc4e8a577afde73675d967b6b  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/environments.csv
-91066ec3b7f9102423f7e0d5c72b3f6ee8289ddb5de4be6e18f5f641a744158c  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/manifest.csv
-91066ec3b7f9102423f7e0d5c72b3f6ee8289ddb5de4be6e18f5f641a744158c  drive-master/14 — REFOUNDATION/28 — Gênese 02/manifest_genese01.csv
-9332810ddb7b91fa9e4cc5c098509d1499e636773787b0583bb839de4b437473  drive-master/14 — REFOUNDATION/29 — Gênese 03/run.log
-936ff2f081a3c7ab3d3009a04019b4e7b64b9c711281a5d1d6309d0df3d6e8c8  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/run.txt
-9410a90d59e5f929d24c6c6422ddc48b4c9b9c0883a90e901df9fe058632053f  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/refinement.py
-94360a344c3f8948a422246e729dc1a5dd7dbd48997bb163fe190b06cfc928d0  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/matches.csv
-955215b27b89fd7e607e018aeae2ee9e0d5a0eae658099447e6e6588e151037a  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/e17_void_angles.csv
-95e39c59a68a252997a8980e3cc67cd1c43c51583f7a116089934ebb716117aa  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/summary.csv
-991cad7d33234fc08f8559d723d5d16e14dd75295aa498d6fb738a77dd03321a  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/pairwise.csv
-9af6e806c31cf422e732e124f8ea835a68e82db3a3b79779355a6599d142abbf  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/run.txt
-9af8aed56712bbf7a0ec954be735e104add7d28ca738ac1c625cde91d50359a0  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/borg04_dynamics.csv
-9c6c7efe3a005864384a883845ed84447f5c421fd740c7befe64558aeb481b7c  drive-master/14 — REFOUNDATION/29 — Gênese 03/relatorio.md
-9ee0885abe1b4efde03758150e8ceec6e6a796f6b735deef63dc3ae077c63b09  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/pvgu_e03_scattering.csv
-a408001cc4b4481d3f4b072a0060aa8d5cf0d4cb36bf52f62ed3215918b7a9bb  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/e14.py
-a4390e0e1e50025e077bd14a0c34349ce94754c5d803528db4af75d33d7aae90  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/synthetic_checks.csv
-a6c0a48d612d47f155232d9635d4a07082542952233ef4333a89717ee1ca6826  drive-master/14 — REFOUNDATION/29 — Gênese 03/conditional.csv
-a914f2924eed238004f0f79a8e3fb42cd3f94518cdfff48971b5e1de90750e14  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/evolution.png
-a949182fd2267d0b917bf34babd03e7d5f3234d107ca0878de02cd79b9757d31  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/e12.md
-aa1f7c6b4d869967b349c940e34a94c5a8daa17de618b045bce4fed541b41eed  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/PVGU_Marco42A_CPC04F4.zip
-aa471267b21e6f1e202ebb9cc8248652af45c86198db19a292813e2dbf013781  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/pvgu_e03_checks.csv
-ab7a800acbdb065fdf212fd13cc00ce2654884cf9d23959912b286c6ff3d966d  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/e03.md
-abbd011d31d25ce4612a2a49ff57521cd4d4ac3ad4710d27e79ec137e88556cd  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/centers_R8.csv
-abc32d5da7eec87569570df652c896c4e5ca2e83c5180b91e5477cd511b631b1  drive-master/14 — REFOUNDATION/28 — Gênese 02/manifest.csv
-afb265321d9ad0020a1838fb39337ab4df3adf847d90f035f5be5961d88ed80f  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/tidal_invariants.csv
-afbfa2fa5590c5fc0236a80284d213bf3ba15c7b31acd10d689ceb2ebdb4367f  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/plummer_control.csv
-b2a955d92bd8ef33cfbf1d508303271882025ee61e5ad4f167805c88074eb91f  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/borg04_blocks.csv
-b2e9bba7b51ef5df50a7d7574595e0581b6f7e818bb34082066ad9432bd84271  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/run.log
-b6c92fead593324afe835d4ca6d8d7d18844631329104afe7f508f804412f65a  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/contrasts.csv
-b751cc4bb7692f9cd2ee8f54f5404d94134bf98b8897296dde6a3779c7f8731c  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/hawking_scales.csv
-b7f45abfe3916288047c60003a2fd47cf395b8735baa37b4cc36e9db5335eb16  drive-master/14 — REFOUNDATION/29 — Gênese 03/memory.csv
-b8736e0a3eba09bfe8d17ea7e17335d45407ddd6cdbbb035c9112cfbf6a2f024  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/e11.md
-b8741d1e389d34dae8feed8a53081675b766f4ed24f1285b6a0af8533fc9131b  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/bao_stiff_profile.csv
-b88077a0a9b373b0775f6f92cd9c25247247912c41c3ff025c06fe6977c7c8e9  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/e16_rank.csv
-b8c55e58d866de01c078e963802afe9231906e4cc68553daf211c11f9eed3431  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/status_cpc.csv
-b958e73829be52536c59ee3f38f52f5f35dba54978c3f7cfa08ec2a57ec00fbf  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/e08.md
-be0b0c01cb47c005a977dba9e91b26e3044a62ee4665d0e267f160c9b3b9e157  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/cf4_03_interfaces.csv
-bed834997fcb8b8cdcc29abc26f0072c35982d8b78fade959bf14abda0e0db91  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/centroids_axes.csv
-bed834997fcb8b8cdcc29abc26f0072c35982d8b78fade959bf14abda0e0db91  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/A2744_axes.csv
-c394151a354333b5d9bc761176233dce7701216e737cc2bb3af1a41b2739abc7  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/borg03_transitions.csv
-c479a87291f8cb027233d62d2b1d66a7f85c2e8386b6ac117fdb06cd4aa96536  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/e18_deep.py
-c57375f9246842232b09f28788a8323dd7161113ee2883c0de98a25fcc6fe294  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/input_audit.csv
-c9fa0064691593af1ddcb3bb18e210b5ff7916aac4220d3e61130096f763cb53  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/e18b.py
-ca5ed2cd3467cd6ab5a0c5dccd1e7a6e38be0b21bf366b1fc10035b42491e741  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/directional_moments.csv
-cb99179a7681727a072fc1baa71b4daa6c253eaca798ab4f316ad57997d00321  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/checks.csv
-cc1b35f629e9154da74353df6c147f4f8934cac485dceba5277728f7a22e2263  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/e17_void_angles.py
-cce1b91dcf39019b5628911849bccaf5d1973f683d4e71dab9cb2815fe13c16b  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/void_coordinate_audit.csv
-cd949721ed5399ea9eae905acaa094f3353d1ef51a5ab000aa4a120b1e3eacfa  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/sdss_summary.csv
-d13e66b55e947d2722a7f8b8b1b669f7f5e89c2db8138ce2c980a160d655c98c  drive-master/14 — REFOUNDATION/29 — Gênese 03/particle_run.log
-d17072123d119df7f20b6f471362c0fc0f7bbf049dd822674591fbff20dd3810  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/cf4_02_blocks.csv
-d2d5fad7e227a71d44d7277d06e278616531ba6374c40968d191277cfa884ef6  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao_results.csv
-d4dfec50558e176fd44c71ce36c0451de2574727783c87543c4015272854f0cc  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/folds.csv
-d72e8a1269b7b724c1397233e36f7a8210cf0df8ca9e245b4ef101630636e1bb  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/e05.md
-d75bd6fc6449b166f1045c06f0ac22f456df0c811190853c3d91b56b774a1c18  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/run_v2.log
-d7c41d0d28223d8091305a389daf27d7df0fb65b5c2f8e2fceee8faea4ad697d  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/manifest.csv
-d9a79f491d6529c221aad1bec6c32844fb6509008fdd961d6349ed889b8e7bd6  drive-master/14 — REFOUNDATION/28 — Gênese 02/relatorio.md
-da7498face43177c022f8a801e67df6d063a770114f46bb1ce7922e68509da1f  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/profiles.csv
-da75c958ca63a1e1b2be6a58fe2be0289470f55b3a5af522cc4929421ef95a49  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_borg04_interfaces.csv
-db5310f78323cec3dada3adb6be03a92ae1b65f7eccdf6f47c2d200c30c4c5cb  README-INDICE.md
-dd964ac377dc734c1d458d62dfa8f855df6ec2799c3a857f97134fef9531a34d  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/checks.csv
-ddb3d439fdc6eaa6d0770aa59b115c39787191e54770a9f20dbe0b2dbee55a5e  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/pvgu_refoundation_e03.py
-df94ad4574a8f58f095e68d2df3db3fc0ee5becb2ded59c2b86735adb5a7bfa0  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/derived_manifest.csv
-dffa5f8950acf54ec5918b316af0274501f488e7143677999fe8d02ed84d7681  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/R016_parcial_relatorio.md
-e04124e4d5c05e9c08a0cd9264b8050568e17d82f965ce4faecf2e3c4797d3bc  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/e11.py
-e254d201a098c27c5ef97484319ed0b186c896a63588872e1e85e92ac8b158e2  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/run.txt
-e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/audit.json
-e3be93115989b39583f87bd04a77af86f008d527eaeb09279aa42ed8fb02e75c  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/summary_R8.csv
-e56b733272e40d70694a6479df2a40191ac80f87606510a3e7de21e58d9bbd1b  drive-master/14 — REFOUNDATION/29 — Gênese 03/summary.csv
-e6f89f4b5bdd7643ead73e28128bfbc1ac90db68603c8a458311fed7e8191d9b  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/derived_manifest.csv
-e7f1ea6ba792add558818ed7f99686b81f979aa2eea53eb38c8035c2499bed2c  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/e13.py
-e8142e1f98383c62bf4c424f417bc262004e5e63f8e0ca74033eb70c7ffa3238  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/run.txt
-eac208ac1ea7f6468e0bd7d5ffa21b6d3d803f80babd60fb68234d037857d757  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/run.log
-ed5298963effae24798f06f0ba9906113761a32a927b30eeb9cfacaaf23b1cdd  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/checks.csv
-ee06b382166c8123f1dbebbe0b0654a6687d4af6adc162bdeb611f56b23101c3  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/orientation_controls.csv
-ee83c8bd64cd58ecfc70056b6d0f5438cc84eb79450ae002e607321e109410d1  drive-master/14 — REFOUNDATION/00 — Manifesto e protocolo científico/manifesto.md
-ef106c37fcb4d64a789b5eb461a9f461c5c7f6e9f61831f59d70967052468a01  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/axes_qf_ge_2.csv
-efa1032a06d69a82742b60dc95f903d8c3635b90ed62e986b28c55f1817d5feb  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/bins.csv
-eff5f74b92f1af3ed09b02d16929b281139881ea03bcd62195781d565530a7a7  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/void_catalog_hashes.csv
-f063b7cb921090213b4a8448320526d3a5a368848eae223a8e6e736e49d80775  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/checks.csv
-f13e8daab4b5b226d1627810a224e3d46302929d481e625e8d19550b2df2af4a  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/transition_exploratory.csv
-f2019d344c00ce1f45a211d973ae8faa21a331c47691902ed1cda4b1cf96d781  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/R015_relatorio.md
-f2d6c411963a436d774bed0cb22e1b77954d5c97d468c49355be04f2450abd48  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/relatorio.md
-f330fab142e1744055eba58e0c56b96ae38538852a602506521b339ba1763543  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/input_audit.csv
-f3df997c5c1458944881bd1b1a4de42be38b3c8adf07619afc7082bf26069979  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_cf4_03_blocks.csv
-f58b48c8f1d2c5c69c08abf8f83b08969813fafb1f7d9ddd1fe301bea4dd94b5  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/duplicates.csv
-f5a31c3c26fe727aeec3739d5226922b43e19b17fe2286388d901505c2f0ed45  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/original.npz
-f656a38c029e1511342c58643682fc3d7d1f24dfce206f3353dfc7463279f283  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/PVGU_R017.zip
-f69a0455bf00982a84c1cc5fd20827444da79d94ca30fc472d32c0e527b291d8  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/run.txt
-f6f27f7dc56087e34b020d429a2e8c95157edb5a74fa8a93a7af8abf2f6b9e95  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/relatorio.md
-f8e0e82df91618d3f21f152085480c29d12b655e535894ea65dd19adbbba91bc  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/R018_relatorio.md
-fa6a9aaf8a6b9b6d0c1b22eaf89db9aa193ad8560a0bf52971db15beb4dff56d  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_cf4_03_pairs.csv
-fab89a0d060cbc5802990fd35ebdb96011dbcb5c3409c7bdabf2bb9e9b8cdfcb  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/summary.csv
-fc066689c54bcc2e5f1fd856001c103233ed4441e324f336dde0392ef2a72bea  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/PVGU_MEMORIA02.zip
-fccb7bba18daf11830216917608a5c0cbc25f54a094796498f0fd86966a048fc  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/equatorial_to_sg.csv
-feb08b09e40fad647622a22cb802f7d869bafce59005f325d3bd6dacc6d0716f  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/status_cpc.csv
-ffa66c35fcbf5c37d61c680f03dd6f490f053c6f14d5557c480b0c2ab377b43c  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/summary.csv
-ffbac0012ff1bc9d42d5e8224689cd2736cc98b023243ef6421a6b15449c2fd1  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/manifest.csv
-fff6e38b806f32c29706c303eff423d721d7a515b58bb858214280186474e68e  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/cf4_02_transitions.csv
-01375c4c2af7f646ce15a82edb4a78dff9a2ed2af9d6984f205755aacd08f8b0  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_3_catalog.csv
-022bdd374663d8479a026bab5d728aac8f09855f877cf729677cb77689ce390a  EXCLUIDOS-MANIFESTO.csv
-032785567ffd8192abd94bdf148ba2a92c7dd1788626fca0b9d8688a1d155719  drive-master/08 — Laboratórios e outros setores/Pvgu Casimir Test Notebook - Colab (2).pdf
-072141abcdd46b06791dce612ee990261578d824e3ea672d0c8c00bd5aa80d39  drive-master/07 — EXTREME e DISCOVERY/PVGU_EXTREME_v2/PVGU_EGD_candidates.csv
-0c7dd9ad884ddae4269657e1f1ea1328cca8ac5e79efa5319da927e4c062f2cc  drive-master/05 — DMIG e topologia/PVGU_DMIG_v4_results.csv
-106b665113a641df93ea636286f1e18873cbd327d7cb31dc831c8a43d9936b3a  drive-master/07 — EXTREME e DISCOVERY/PVGU_DISCOVERY_06A.zip
-12a2ac4a6aff426a52f8dc9a728d482ffe18cbfe71b7aeab414316a61962526b  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_summary.csv
-1ed3d21e7ad42ef52ebe37c0ccafff64752ef48aea0d520e59946ab6398a2292  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/kruskal.csv
-214952d928374b0a4dfe3b987a664dc043a6db9cdfc7d80b491d4ef5f6560ff3  drive-master/07 — EXTREME e DISCOVERY/PVGU_DISCOVERY_06C.zip
-318fb056ba9e93d9c9c6bc886d8d7c6855ac62f619f8698db0e01d212459af2a  drive-master/07 — EXTREME e DISCOVERY/PVGU_DISCOVERY_06B.zip
-31cd0cd522970b1382e8405534c3fd08a34f7cce5a7b840d18e0a100e3c2eeb1  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_augmented_voids.csv
-3bcbccf8e8782a01f0352914a12fcc2cbd64b6d3f0bfa80bfbf88a1f7a73d5af  MANIFESTO-PACOTE.csv
-43c1f64c702ffa6d3c163d111ac69b12aca0e6f6bd17780b825c6fbdf2e4aa42  drive-master/08 — Laboratórios e outros setores/PVGU - Análises Avançadas - Colab (2).pdf
-4ac768205eb568947cd82613c96e1be823a27827d8e6dd8d4b58091e674e20ec  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_catalog.csv
-59e46ef841bb29843aa3a67e3e18bfe29c98d14c80faa1c7eb6153db12a49af8  drive-master/05 — DMIG e topologia/PVGU_DMIG_v3_results.csv
-5a20ddf0644e590a8688f1b3180a7d950fa551dcc4d6986cff34d3f5984e7f85  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/PVGU_network_scatter.png
-5db11847a8f71f7e4ca6a09426ea488d0b7ed76012ac2b8ff17f36fac618a6b5  VARREDURA-SEGREDOS.json
-60dd761704f6d063d3ac4b3ce7e21ddc9ff683cea3bf2ce48b50ca169e0a891b  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU-X1 — Adversarial Cosmology Benchmark - Colab.pdf
-6652a099dc41167dc8e97c55bc7b9fb149c8b70f224fb6241372b79bbaacc2a9  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v3_partial_correlations.csv
-671ed65f505d6989658fa7b96dc2e48ba7a8064bc18c7e9c681677d5102596f6  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/correlation.csv
-7dd44f90db4d99235997a4b530ad4bddfb4fd29d1afe1a50feaceec9f00cf4e6  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/bootstrap_results.csv
-7f5aa81b5897ba1a46f3f0aa3a0a9bc15afd78fdbcf725b8e25bb53ccf068aea  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_RESTRICOES_CONSOLIDADAS.zip
-7fbe463bd962d6f1db9a29ab1c0035999399d9bb654a7f9b8a1a0e9cb9dcdb3b  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v3_augmented.csv
-83f37451b95ee6637317f4c4652fa51d409ca854ff05838be369a691405f463c  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_bootstrap.csv
-8a18a145fe2fe79b4a9cae167ea24ef0ea6cae2ab1baa95667f7e0bb8c212c93  PR-BODY.md
-8cef6fed53e324b39ac69f2e3adedb3e057b0957ff29b6ab67a808d58d6affc4  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_3_robust.csv
-8fee27a4b9be48cb9309b487705d964aeb3c37d968040fa53a9cca2c75e561f0  drive-master/05 — DMIG e topologia/PVGU_DMIG_v2.csv
-9a02fe824f0ccb03e4302630a6a45a6c844a7db6ce5c0465de8082f3926f7066  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/network_class_summary.csv
-a0a369670419367e8fe391dda597f27e3b00e54ad928ad6de3aba363e9dc5328  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_void_candidates.csv
-a22255e7eaba350e10b2cdb18bfc7c3546f96dbd9cb47df242810c52c025abb7  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_2_TRME.csv
-cea82fad93b86b391d2f464ec418d016c3024bf1ca9cbd6250b5af2d466009c2  drive-master/08 — Laboratórios e outros setores/Laboratório - PVGU - Teoria das Cordas - Colab (1).pdf
-d57aef9d915ec2fe1cd8e6efa3e220b5630bbd2bb7b40169f3b9c2a735cf1a6e  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_top50_candidates.csv
-dbbbd09308d9c61096a119f6860e198a8db941349d61308484a10c3b667ff915  README-INDICE.md
-dd250f7fb9ea85ace95ffac867a34040305568b38a231f4f88130416d3c9a023  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/PVGU_network_boxplot.png
-de82c9c11fcf706d6503c913dd063f6e64a47860a12a632d60f2da1946d19154  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/ks_test.csv
-dfd6df4a9a99b2c757c67bf69cfd835a4bbeee619ab21c6b334549af6e659186  drive-master/07 — EXTREME e DISCOVERY/PVGU_EXTREME_v2/PVGU_EGD_top20.csv
-e1e338013e962d28a11a252f2df59a753126b976e041ab558a6a00aff4fc1b59  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/anova.csv
-f2f494926b3f801d795fddf59dd244edd1769d6fd73466ca55987a3fdd7438b1  drive-master/05 — DMIG e topologia/PVGU_DMIG_v1_results.csv
-f680a55c7b0684ddec2fbccef397f3b5a897aae421ec184247809958dc209bc1  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_anova.csv
-fa71add0b62df5a1eee422bc48bca7f360113e70f962cd6cde8595b73b3d84e1  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_2_catalog.csv
-fc637a635b30754955a05440d688de67b39a896d8e93e1bda140afab45f3ae3d  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_RADAR_2026-11-30_CONTROL.zip
-11be19e436205a8bb97317bfac1dbce62c9abc394ed95eae9214af530f2bb007  VARREDURA-SEGREDOS.json
-146c7d0723f8c15649784819a8b943e24f120cda573148ee0a3ca8dee07e3333  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/neutrino_proxy.png
-3175f94df8b398c2d5f2ea4395a5d55f3e260a33870063a52798f38e86c8c890  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/PVGU_BC_v5_3_significance_summary.csv
-34ae5419f9212e559902b37f9d20c30492a9ccdec1defe30dcb371b7b04eada5  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/PVGU_BC_v5_3_all_null_metrics.csv
-354df8d87197283e7d97948393b99f7a38721bf9aff39ed0147e730d15554508  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_quiver_kappa_overlay.png
-41d90ba0a1dedb4a4416e9cdcb06415f96c38afe0fd85534b019267cb8a56186  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/official_kappa.png
-5706787411aa4eebe186b4c82fe188330cffa82198fc7ee66edef7a040c85a78  drive-master/04 — Bullet Cluster e harmônicos/PVGU–α1.ipynb
-5cbe8e7e583de51d1c1c352b18b99fafc92abc404f1189959e14b409d21c46fc  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/PVGU_BC_v5_2_verdict.txt
-5cbe8e7e583de51d1c1c352b18b99fafc92abc404f1189959e14b409d21c46fc  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_verdict.txt
-64cb8e5c1baf0a98968449626b27db1693b68dd6f15a4e5f411f5e3c3e56c49f  README-INDICE.md
-77ff9f4d5934d5659aec7ce30fb3df080bc9b3de29667b01d86d9732ae06a384  MANIFESTO-PACOTE.csv
-7e2511dd4065b56858d520f174afa953149ae6718d204ff92d9b00f698d4f20d  EXCLUIDOS-MANIFESTO.csv
-969246ad49db0d9b35ffdde6c2e0adfc9b68368b660466e7bcf47a5b6e5d97d9  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/hist_mean_ridge_distance.png
-9920c7af7f2ac3c3f0733c4cc12fb9aacd724c9074c86ba68db2cee80824603e  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/hybrid_model.png
-a1653c055d419e12f6be31a583fa4fadbad8377d7d7546bd069904df789b453a  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/hybrid_pvgu_neutrino_model.npy
-b302a674a466c7b7a4a6c1c55c919a081cc8c9028ea106c21e41d8ba8140126c  PR-BODY.md
-bede12707aef7335a4e3a3f232e3354331ac5a74b8c2fca128aa6ef40d9e2074  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC2_4B_Technical_Report.pdf
-d4bf15a7b1f1d324ae0028e33adb07ec507c7607b7f0d0bd10af013e965a10de  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/PVGU_neutrino_overlay.png
-dfaf638b82ed9442e01800da58397ea11c52562fbff3c9388a44e227d889a115  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/PVGU_BC_v5_2_ridge_graph_edges.csv
-07b96701c471669fe311160ace5037ced1c444bcc47bbe8d752898526c4a7ce2  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_skeleton.png
-1bf94aa415dc89d95a5c2fb96c9e8d996eb20f0830b034440151d07f5bf07b67  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_magnitude.png
-2a3ae1c0848f058237d2ab619aa84f12773e81cfa812b924556db5a798cc5e5d  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_mask.png
-33668000b7cca17e3b53150e1f9f5f68cfb760cad1bbe9b2d166322be390b20f  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_potential.npy
-34e55bdd2450651913dc470fa330ab6d27d8fa7bb6b5874020423dfd791ca979  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_potential.png
-38720153c4a84a6c804ac48e930a68b4b226a99fcce8fc0191a97e9e8e001163  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_magnitude.npy
-4554a41e1f7c9bd5d7692371bf32200969b635a8f6f24a274beefc7efce2f168  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/PVGU_BC_v5_3_null_only_metrics.csv
-4eeef49599a23737f4908a6b10d7995a684e405e8519abe09b8aaf6225bfe883  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/Z_Balthazar.png
-512bd373999a660ab5fcb5b241162aa14db6dbab3300bc4d060feebbe1b0d84f  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/hist_orientation_difference.png
-6eecf24ab2c05e25192040571225956a62bfc103c4cb0cb6becc48f2179a7a29  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_mask.npy
-6fbc75cb2211915a58ad0ae7298cd7fe66b4134f80b95d7c391e8ca6626a1e6b  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_skeleton.npy
-7906b020110b682200c7326983cd745a43bf2bae2b87192b1ef73019b012cc7e  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/bulletcluster.clowe.bradac.2006.pdf
-7b9d323b25b5b4e3692bd6a33f26a3f99f3263c3cdb375645ca9162744472248  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/PVGU_alpha1_fast_verdict.txt
-7b9d323b25b5b4e3692bd6a33f26a3f99f3263c3cdb375645ca9162744472248  drive-master/04 — Bullet Cluster e harmônicos/PVGU_alpha1_fast_verdict.txt
-82249eab383354e2a68d756aa0f41cbbe5defdb63f0490d690a8003b18cf0bb8  README-INDICE.md
-983d929d55064cc33b13071867ce0b5e045c98e5eecc0f13875d449dbc474b31  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC2_maps_contact_sheet.png
-a03b777a2ddbae0e6060602a23d749ca7a22d1ea2f3072d53814a19a9dab26a8  PR-BODY.md
-a4b8fa016ae5730c6da3da27a74ded717ca0f95a6a29c844299e76acd496b767  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/PVGU_BC_v5_2_flow_metrics.csv
-c1573b07771a9385a6d9093e85cd44c3554ecd1392090bab983f671cc0ea5cf4  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/PVGU_alpha1_fast_constant_ranking.csv
-d731a6d7e5fe3cf70e651fc25a9dd84c4fffefc2e987caa1fd5e404c1520975c  EXCLUIDOS-MANIFESTO.csv
-da4d0fc754daea27f63fe766bce1fb1dea21d160f0dc872c29c74274b7abdbbf  VARREDURA-SEGREDOS.json
-dbdc98d0e38a75eaa9376c8804cc2bec7e244ec3485b4bbdf88ec30f5ccbdc04  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/neutrino_channel_proxy.npy
-dd815099a63f9df6de64a90240ced55ee7fb00414353a9087faeb67e8fde9832  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/alpha1_fast_null_hist.png
-e3a274e0246a5ffeb2a39976709136610addb8bb7bad557260164674088698e5  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/PVGU_alpha1_fast_refined_top20.csv
-fd49e7480ce06fcc8b575a121212bf458e27fdbc5ca84505a9d497151ce2f819  MANIFESTO-PACOTE.csv
-0dacbc23c335c1beb3811422f0830f832bcc15ed5d6879eb99a2cf26753ba1d3  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_network_kappa_overlay.png
-18d8a8cfc4b1a2d04b41b8495be7c020bf186fecbbfaad533a00e6f6942d9ffd  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/null_examples_overlay.png
-2ecadaae1bf44397077291378cbd74434f2a9d6424562bf4530f7b4ab3a38a90  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/PVGU_alpha1_fast_scan.csv
-369ba8fd59483e9229b3fc2950c348cf4ae4657e022bb77e86e79bdeeca3b553  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/best_alpha1_fast_overlay.png
-486b6e29149c37c29c7a89b4fdce03d41b76419f771a1530b71cd44262b25e32  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/PVGU_BC_v51_metrics.csv
-68a8bdc3a0787181875a5f48a40dd7b5c1545bf84999b8b5eb30c8ab4169a97e  drive-master/04 — Bullet Cluster e harmônicos/pvgu_bullet_cluster_trilingual_article.html
-7ad31dfc9bc2480485124d3b00cde8ed9dc998092bdf768385ff0fa74b9f0ece  EXCLUIDOS-MANIFESTO.csv
-7b33991a70e081755399975352509f215351e8c84f96606cd84003ab12d271cc  README-INDICE.md
-8c2aeb8a5bfefdda1ced9cf8e026289e135540b9a8e83da8a037720c620f7064  MANIFESTO-PACOTE.csv
-8f9f08234a8b1bba025cd67d7da3750a4595460fc95674c56a30b1d962b44f48  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/rotation_null_curve.png
-9da3b5c076ffd6e65a522103ec81825bd052179651f0e252b284413e4dcf7bf3  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/kappa_skeleton.npy
-b11f4f8e23a0b136f281d7b2b9d15ec9c6adc6753c296569afe6f403a19e5d22  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/PVGU_BC_v5_3_verdict.txt
-b11f4f8e23a0b136f281d7b2b9d15ec9c6adc6753c296569afe6f403a19e5d22  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_verdict.txt
-c5dcc43e77785f36525cdf79fc924433b0259371f34c7477c8005aa16d23aced  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/kappa_skeleton.png
-c6606427bbce829f6915ee2f4ee48e170e235983df46192b1f01582b6166a678  PR-BODY.md
-ce4d90a59a9b3c13feb5dd188161670c40c07114ee3e9a9c46720931a1ca2099  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/hist_median_ridge_distance.png
-d05ff7cbfc6a340023a38736bd93b3ac7922cd402cbe7dc6bd8256aa1b8b8018  VARREDURA-SEGREDOS.json
-f03ff2fa00736f53e5e3eba84122a1494be583c06e4a381aff4a025c739156ab  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/hist_skeleton_overlap.png
-f29f4486b0ba1567fec7d308a34f9bce9c99d85260af747588be057a9149eb98  drive-master/04 — Bullet Cluster e harmônicos/PVGU–BC1 — Bullet Cluster Impedance Interface Test - Colab.pdf
-fc03c03cd885132d3f70234df87bb3bd096e831651abc4786b99206a836178b6  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_angle.npy
-082fce85e6925fe34317ca0a94199a51a1a5dcf32a32a0b0a6383c835f38dc9e  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v1.csv
-0e7bba6635cb079c0a3b8040f71858c1e0a6e682f8c82872b119a2dace847a84  drive-master/01 — Fundamentos, artigos e relatórios/RELATÓRIO - PVGU.docx
-0e7bba6635cb079c0a3b8040f71858c1e0a6e682f8c82872b119a2dace847a84  drive-master/01 — Fundamentos, artigos e relatórios/RELATÓRIO - PVGU__dup2.docx
-17d457d855eab8cf47ddc754483cb35eeaa4077dedc3f4709be06b2cbfba0e2d  README-INDICE.md
-2195b5f735882e76e6a2ccaa7da87aac454997c104cef7b7af3a559b4eb6302a  drive-master/01 — Fundamentos, artigos e relatórios/FUNDAMENTO TEÓRICOS - PVGU.pdf
-2195b5f735882e76e6a2ccaa7da87aac454997c104cef7b7af3a559b4eb6302a  drive-master/01 — Fundamentos, artigos e relatórios/FUNDAMENTO TEÓRICOS - PVGU__dup2.pdf
-3fae9b8b9f0430993dd60f0f2ece6e97d3b64743b995cbf07cda9c3596d42454  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/Vazio de Boots - Colab.pdf
-3fae9b8b9f0430993dd60f0f2ece6e97d3b64743b995cbf07cda9c3596d42454  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/Vazio de Boots - Colab__dup2.pdf
-4a7fb39ed6adc550e9ded0aa7ad18b8b36f39f8760a9db338f55c7ffd64c95a6  MANIFESTO-PACOTE.csv
-59190e56d308e82dc6616c21eb9527c3a6e1cfe91f6b66d65e6832fafb4ff126  drive-master/02 — Cosmologia, CMB e TRME/PVGU × CMB - Colab (2).pdf
-67e643b11dfa2bedb27a658e91e945b2683ae777882f4fcc73accc41b9414cd3  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/2612.01846v1.pdf
-7fa51b66da47d86302baae2af05f550c14ecfb366eefd06e33d2e94b6ad0940a  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R01_2026-12-03.zip
-81af491b7b1e9567b6476dc1ec563012ad3a23df6a3bf883a0a5003a5f2ed3fe  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v3.csv
-81af491b7b1e9567b6476dc1ec563012ad3a23df6a3bf883a0a5003a5f2ed3fe  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v5.csv
-914d208449c3437f2f0b36893dfdbb3d5e0264736cf40eef3d98a9b8e5294dad  PR-BODY.md
-91672d7b4fa24484e8d8ab698dc873a88782d284d47257772d1bb0b4843598e8  VARREDURA-SEGREDOS.json
-928e25573d7f91d89cd90fd397471c76cea20b92ad7a58d506b75c68258926ce  drive-master/01 — Fundamentos, artigos e relatórios/PVGU_Zenodo_Article_40_pages.pdf
-cbcbdbe05a7a51685e619ff6c28b65f590bb2886523c48672d3fcd6813949079  EXCLUIDOS-MANIFESTO.csv
+0671de0e3cb54f309db90deb7a275ca4c436c03cab988991fb1ce589ccb85f65  docs/preregistration/CPC-05A-protocolo-congelado-2026-12-13.md
+892b381d0c7039755565d375fa238c8307829ca8547c92b4a99ad71a9c03c63b  docs/preregistration/CPC-05A.1-adendo-congelado-2026-12-13.md
+c1eac7e4b5fb1fb4d7137dd8a83e052d7b8f4abcc6038a7f1f15f600acadafce  drive-master/01 — Fundamentos, artigos e relatórios/Descobertas_Empíricas_do_PVGU_-_Análises_Adicionais.pdf
 ceda0f707eec41cf461afb9a3c9d747b07df466ea17a74ab2f516c9ff0d26c89  drive-master/01 — Fundamentos, artigos e relatórios/Empirical_Discoveries_of_PVGU_-_Additional_Analyses (5).pdf
 ceda0f707eec41cf461afb9a3c9d747b07df466ea17a74ab2f516c9ff0d26c89  drive-master/01 — Fundamentos, artigos e relatórios/Empirical_Discoveries_of_PVGU_-_Additional_Analyses.pdf
 ceda0f707eec41cf461afb9a3c9d747b07df466ea17a74ab2f516c9ff0d26c89  drive-master/01 — Fundamentos, artigos e relatórios/Empirical_Discoveries_of_PVGU_-_Additional_Analyses__dup2.pdf
-d574450e6c9d35f313486031346a8f851061f22c5356008289512b0160fc09eb  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R02_2026-12-06.zip
-024f417bc91f14d525a0e32b0156677aab78658f363e47dee7cfa9e2bc79ebe3  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/Sagittarius A_ vs Boötes Void Teste de Complementaridade Vibracional Geométrica - Colab (1).pdf
-024f417bc91f14d525a0e32b0156677aab78658f363e47dee7cfa9e2bc79ebe3  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/Sagittarius A_ vs Boötes Void Teste de Complementaridade Vibracional Geométrica - Colab (1)__dup2.pdf
-1ad4e0629edc7ed8dd8d85a804330146147cb85c9c2c70ad1ad89416d7f27d35  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R06A_2026-12-06.zip
-37719e6cc24ba87e381212e49b6abb59d8475e3ede45d13d179b5980bf2d6a24  drive-master/01 — Fundamentos, artigos e relatórios/Technical_Scientific_Report_Universal_Geometric_Vibration_Principle_(PVGU).pdf
-37719e6cc24ba87e381212e49b6abb59d8475e3ede45d13d179b5980bf2d6a24  drive-master/01 — Fundamentos, artigos e relatórios/Technical_Scientific_Report_Universal_Geometric_Vibration_Principle_(PVGU)__dup2.pdf
-3ae950b68d09413a73b58af9aefe620c639d8770a8f4b492ccf2457cd4a710d0  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R06C_2026-12-06.zip
-3ea5eb4bfc6e574f78520d50af76246170acf1f854e433c3701ed25c818a8ae8  drive-master/02 — Cosmologia, CMB e TRME/ΛCDM vs PVGU - Colab (3).pdf
-61613d2cd7b852ede0af1d57c345f08409b7ec38875a6945f81f1db2c97ab2e3  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v6.csv
-7720030be33f12253bc833edb4906589355c766fe42958f63284cd4204648167  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/2612.01409v1.pdf
-7cd3a51b7d2f723d747aeb8307c629e313647c674b86345f4fc5565446cd3847  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v2.csv
-81af491b7b1e9567b6476dc1ec563012ad3a23df6a3bf883a0a5003a5f2ed3fe  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v4.csv
-847af1b6fd30dfcf09e081f5cdb61274f2c576c9ef9b9cc48f17216d08ae0df8  EXCLUIDOS-MANIFESTO.csv
-928e25573d7f91d89cd90fd397471c76cea20b92ad7a58d506b75c68258926ce  drive-master/01 — Fundamentos, artigos e relatórios/PVGU_Zenodo_Article_40_pages (2).pdf
-a821b9fa31f89804c9ae2fc5005ba15e39de291117821fa8d87a8b9068eace79  drive-master/01 — Fundamentos, artigos e relatórios/Relatório_Técnico_Científico_Expandido_Princípio_da_Vibração_Geométrica_Universal_(PVGU).pdf
+2195b5f735882e76e6a2ccaa7da87aac454997c104cef7b7af3a559b4eb6302a  drive-master/01 — Fundamentos, artigos e relatórios/FUNDAMENTO TEÓRICOS - PVGU.pdf
+2195b5f735882e76e6a2ccaa7da87aac454997c104cef7b7af3a559b4eb6302a  drive-master/01 — Fundamentos, artigos e relatórios/FUNDAMENTO TEÓRICOS - PVGU__dup2.pdf
 ac1a25fd8c16f512356e62570e5765a4334e02baf78dbfb84e270e7cbb257ed7  drive-master/01 — Fundamentos, artigos e relatórios/PVGU_ACERVO_BLOG_2026-12-07.zip
 bf1e9f8f380a4df07843a0e2254ce99f644923799e405efa48dd442b31a98e02  drive-master/01 — Fundamentos, artigos e relatórios/PVGU_Zenodo_Article.md (7).pdf
 bf1e9f8f380a4df07843a0e2254ce99f644923799e405efa48dd442b31a98e02  drive-master/01 — Fundamentos, artigos e relatórios/PVGU_Zenodo_Article.md.pdf
 bf1e9f8f380a4df07843a0e2254ce99f644923799e405efa48dd442b31a98e02  drive-master/01 — Fundamentos, artigos e relatórios/PVGU_Zenodo_Article.md__dup2.pdf
-c1eac7e4b5fb1fb4d7137dd8a83e052d7b8f4abcc6038a7f1f15f600acadafce  drive-master/01 — Fundamentos, artigos e relatórios/Descobertas_Empíricas_do_PVGU_-_Análises_Adicionais.pdf
-c2530fbc08e4cac196a4ce8e0ccdc71a15b6fc952acd5a34cf857f8a28b3bd13  README-INDICE.md
-d90b024e8db3a047fe4f36774c257d602e7ffeb4516c1d5bbbeb406297031518  MANIFESTO-PACOTE.csv
-ec834e5e4f64deda8e584504f63b005bc27c8d34becb97269cdbe3ccfdb68a5a  VARREDURA-SEGREDOS.json
+928e25573d7f91d89cd90fd397471c76cea20b92ad7a58d506b75c68258926ce  drive-master/01 — Fundamentos, artigos e relatórios/PVGU_Zenodo_Article_40_pages (2).pdf
+928e25573d7f91d89cd90fd397471c76cea20b92ad7a58d506b75c68258926ce  drive-master/01 — Fundamentos, artigos e relatórios/PVGU_Zenodo_Article_40_pages.pdf
+0e7bba6635cb079c0a3b8040f71858c1e0a6e682f8c82872b119a2dace847a84  drive-master/01 — Fundamentos, artigos e relatórios/RELATÓRIO - PVGU.docx
+0e7bba6635cb079c0a3b8040f71858c1e0a6e682f8c82872b119a2dace847a84  drive-master/01 — Fundamentos, artigos e relatórios/RELATÓRIO - PVGU__dup2.docx
+a821b9fa31f89804c9ae2fc5005ba15e39de291117821fa8d87a8b9068eace79  drive-master/01 — Fundamentos, artigos e relatórios/Relatório_Técnico_Científico_Expandido_Princípio_da_Vibração_Geométrica_Universal_(PVGU).pdf
+37719e6cc24ba87e381212e49b6abb59d8475e3ede45d13d179b5980bf2d6a24  drive-master/01 — Fundamentos, artigos e relatórios/Technical_Scientific_Report_Universal_Geometric_Vibration_Principle_(PVGU).pdf
+37719e6cc24ba87e381212e49b6abb59d8475e3ede45d13d179b5980bf2d6a24  drive-master/01 — Fundamentos, artigos e relatórios/Technical_Scientific_Report_Universal_Geometric_Vibration_Principle_(PVGU)__dup2.pdf
+59190e56d308e82dc6616c21eb9527c3a6e1cfe91f6b66d65e6832fafb4ff126  drive-master/02 — Cosmologia, CMB e TRME/PVGU × CMB - Colab (2).pdf
+082fce85e6925fe34317ca0a94199a51a1a5dcf32a32a0b0a6383c835f38dc9e  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v1.csv
+7cd3a51b7d2f723d747aeb8307c629e313647c674b86345f4fc5565446cd3847  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v2.csv
+81af491b7b1e9567b6476dc1ec563012ad3a23df6a3bf883a0a5003a5f2ed3fe  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v3.csv
+81af491b7b1e9567b6476dc1ec563012ad3a23df6a3bf883a0a5003a5f2ed3fe  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v4.csv
+81af491b7b1e9567b6476dc1ec563012ad3a23df6a3bf883a0a5003a5f2ed3fe  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v5.csv
+61613d2cd7b852ede0af1d57c345f08409b7ec38875a6945f81f1db2c97ab2e3  drive-master/02 — Cosmologia, CMB e TRME/PVGU_TRME_v6.csv
+3ea5eb4bfc6e574f78520d50af76246170acf1f854e433c3701ed25c818a8ae8  drive-master/02 — Cosmologia, CMB e TRME/ΛCDM vs PVGU - Colab (3).pdf
+7720030be33f12253bc833edb4906589355c766fe42958f63284cd4204648167  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/2612.01409v1.pdf
+67e643b11dfa2bedb27a658e91e945b2683ae777882f4fcc73accc41b9414cd3  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/2612.01846v1.pdf
+7fa51b66da47d86302baae2af05f550c14ecfb366eefd06e33d2e94b6ad0940a  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R01_2026-12-03.zip
+d574450e6c9d35f313486031346a8f851061f22c5356008289512b0160fc09eb  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R02_2026-12-06.zip
+1ad4e0629edc7ed8dd8d85a804330146147cb85c9c2c70ad1ad89416d7f27d35  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R06A_2026-12-06.zip
+3ae950b68d09413a73b58af9aefe620c639d8770a8f4b492ccf2457cd4a710d0  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R06C_2026-12-06.zip
 fca6d584ddf4d76f8779a5ae33ea275295a93f74575c91b78196dad41662f52c  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_GW190521_Final_Study (5).pdf
 fca6d584ddf4d76f8779a5ae33ea275295a93f74575c91b78196dad41662f52c  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/PVGU_GW190521_Final_Study.pdf
-fe191bb9d31b8d63e020ae39b0bff501d818904f7b0484322fc8b12cd9e565ef  PR-BODY.md
+024f417bc91f14d525a0e32b0156677aab78658f363e47dee7cfa9e2bc79ebe3  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/Sagittarius A_ vs Boötes Void Teste de Complementaridade Vibracional Geométrica - Colab (1).pdf
+024f417bc91f14d525a0e32b0156677aab78658f363e47dee7cfa9e2bc79ebe3  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/Sagittarius A_ vs Boötes Void Teste de Complementaridade Vibracional Geométrica - Colab (1)__dup2.pdf
+3fae9b8b9f0430993dd60f0f2ece6e97d3b64743b995cbf07cda9c3596d42454  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/Vazio de Boots - Colab.pdf
+3fae9b8b9f0430993dd60f0f2ece6e97d3b64743b995cbf07cda9c3596d42454  drive-master/03 — Buracos negros, vazios e ondas gravitacionais/Vazio de Boots - Colab__dup2.pdf
+c1573b07771a9385a6d9093e85cd44c3554ecd1392090bab983f671cc0ea5cf4  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/PVGU_alpha1_fast_constant_ranking.csv
+e3a274e0246a5ffeb2a39976709136610addb8bb7bad557260164674088698e5  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/PVGU_alpha1_fast_refined_top20.csv
+2ecadaae1bf44397077291378cbd74434f2a9d6424562bf4530f7b4ab3a38a90  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/PVGU_alpha1_fast_scan.csv
+7b9d323b25b5b4e3692bd6a33f26a3f99f3263c3cdb375645ca9162744472248  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/PVGU_alpha1_fast_verdict.txt
+dd815099a63f9df6de64a90240ced55ee7fb00414353a9087faeb67e8fde9832  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/alpha1_fast_null_hist.png
+369ba8fd59483e9229b3fc2950c348cf4ae4657e022bb77e86e79bdeeca3b553  drive-master/04 — Bullet Cluster e harmônicos/PVGU_ALPHA1_FAST_SCAN/best_alpha1_fast_overlay.png
+bede12707aef7335a4e3a3f232e3354331ac5a74b8c2fca128aa6ef40d9e2074  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC2_4B_Technical_Report.pdf
+983d929d55064cc33b13071867ce0b5e045c98e5eecc0f13875d449dbc474b31  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC2_maps_contact_sheet.png
+a4b8fa016ae5730c6da3da27a74ded717ca0f95a6a29c844299e76acd496b767  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/PVGU_BC_v5_2_flow_metrics.csv
+dfaf638b82ed9442e01800da58397ea11c52562fbff3c9388a44e227d889a115  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/PVGU_BC_v5_2_ridge_graph_edges.csv
+5cbe8e7e583de51d1c1c352b18b99fafc92abc404f1189959e14b409d21c46fc  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/PVGU_BC_v5_2_verdict.txt
+fc03c03cd885132d3f70234df87bb3bd096e831651abc4786b99206a836178b6  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_angle.npy
+38720153c4a84a6c804ac48e930a68b4b226a99fcce8fc0191a97e9e8e001163  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_magnitude.npy
+1bf94aa415dc89d95a5c2fb96c9e8d996eb20f0830b034440151d07f5bf07b67  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_magnitude.png
+33668000b7cca17e3b53150e1f9f5f68cfb760cad1bbe9b2d166322be390b20f  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_potential.npy
+34e55bdd2450651913dc470fa330ab6d27d8fa7bb6b5874020423dfd791ca979  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_potential.png
+354df8d87197283e7d97948393b99f7a38721bf9aff39ed0147e730d15554508  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/flow_quiver_kappa_overlay.png
+9da3b5c076ffd6e65a522103ec81825bd052179651f0e252b284413e4dcf7bf3  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/kappa_skeleton.npy
+c5dcc43e77785f36525cdf79fc924433b0259371f34c7477c8005aa16d23aced  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/kappa_skeleton.png
+6eecf24ab2c05e25192040571225956a62bfc103c4cb0cb6becc48f2179a7a29  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_mask.npy
+2a3ae1c0848f058237d2ab619aa84f12773e81cfa812b924556db5a798cc5e5d  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_mask.png
+0dacbc23c335c1beb3811422f0830f832bcc15ed5d6879eb99a2cf26753ba1d3  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_network_kappa_overlay.png
+6fbc75cb2211915a58ad0ae7298cd7fe66b4134f80b95d7c391e8ca6626a1e6b  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_skeleton.npy
+07b96701c471669fe311160ace5037ced1c444bcc47bbe8d752898526c4a7ce2  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_geometric_flow_network/ridge_skeleton.png
+5cbe8e7e583de51d1c1c352b18b99fafc92abc404f1189959e14b409d21c46fc  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_2_verdict.txt
+34ae5419f9212e559902b37f9d20c30492a9ccdec1defe30dcb371b7b04eada5  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/PVGU_BC_v5_3_all_null_metrics.csv
+4554a41e1f7c9bd5d7692371bf32200969b635a8f6f24a274beefc7efce2f168  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/PVGU_BC_v5_3_null_only_metrics.csv
+3175f94df8b398c2d5f2ea4395a5d55f3e260a33870063a52798f38e86c8c890  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/PVGU_BC_v5_3_significance_summary.csv
+b11f4f8e23a0b136f281d7b2b9d15ec9c6adc6753c296569afe6f403a19e5d22  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/PVGU_BC_v5_3_verdict.txt
+969246ad49db0d9b35ffdde6c2e0adfc9b68368b660466e7bcf47a5b6e5d97d9  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/hist_mean_ridge_distance.png
+ce4d90a59a9b3c13feb5dd188161670c40c07114ee3e9a9c46720931a1ca2099  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/hist_median_ridge_distance.png
+512bd373999a660ab5fcb5b241162aa14db6dbab3300bc4d060feebbe1b0d84f  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/hist_orientation_difference.png
+f03ff2fa00736f53e5e3eba84122a1494be583c06e4a381aff4a025c739156ab  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/hist_skeleton_overlap.png
+18d8a8cfc4b1a2d04b41b8495be7c020bf186fecbbfaad533a00e6f6942d9ffd  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/null_examples_overlay.png
+8f9f08234a8b1bba025cd67d7da3750a4595460fc95674c56a30b1d962b44f48  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_null_rotation_randomized_topology/rotation_null_curve.png
+b11f4f8e23a0b136f281d7b2b9d15ec9c6adc6753c296569afe6f403a19e5d22  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_3_verdict.txt
+486b6e29149c37c29c7a89b4fdce03d41b76419f771a1530b71cd44262b25e32  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/PVGU_BC_v51_metrics.csv
+d4bf15a7b1f1d324ae0028e33adb07ec507c7607b7f0d0bd10af013e965a10de  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/PVGU_neutrino_overlay.png
+4eeef49599a23737f4908a6b10d7995a684e405e8519abe09b8aaf6225bfe883  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/Z_Balthazar.png
+7906b020110b682200c7326983cd745a43bf2bae2b87192b1ef73019b012cc7e  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/bulletcluster.clowe.bradac.2006.pdf
+9920c7af7f2ac3c3f0733c4cc12fb9aacd724c9074c86ba68db2cee80824603e  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/hybrid_model.png
+a1653c055d419e12f6be31a583fa4fadbad8377d7d7546bd069904df789b453a  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/hybrid_pvgu_neutrino_model.npy
+dbdc98d0e38a75eaa9376c8804cc2bec7e244ec3485b4bbdf88ec30f5ccbdc04  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/neutrino_channel_proxy.npy
+146c7d0723f8c15649784819a8b943e24f120cda573148ee0a3ca8dee07e3333  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/neutrino_proxy.png
+41d90ba0a1dedb4a4416e9cdcb06415f96c38afe0fd85534b019267cb8a56186  drive-master/04 — Bullet Cluster e harmônicos/PVGU_BC_v5_neutrino_channel/official_kappa.png
+7b9d323b25b5b4e3692bd6a33f26a3f99f3263c3cdb375645ca9162744472248  drive-master/04 — Bullet Cluster e harmônicos/PVGU_alpha1_fast_verdict.txt
+f29f4486b0ba1567fec7d308a34f9bce9c99d85260af747588be057a9149eb98  drive-master/04 — Bullet Cluster e harmônicos/PVGU–BC1 — Bullet Cluster Impedance Interface Test - Colab.pdf
+5706787411aa4eebe186b4c82fe188330cffa82198fc7ee66edef7a040c85a78  drive-master/04 — Bullet Cluster e harmônicos/PVGU–α1.ipynb
+68a8bdc3a0787181875a5f48a40dd7b5c1545bf84999b8b5eb30c8ab4169a97e  drive-master/04 — Bullet Cluster e harmônicos/pvgu_bullet_cluster_trilingual_article.html
+f2f494926b3f801d795fddf59dd244edd1769d6fd73466ca55987a3fdd7438b1  drive-master/05 — DMIG e topologia/PVGU_DMIG_v1_results.csv
+8fee27a4b9be48cb9309b487705d964aeb3c37d968040fa53a9cca2c75e561f0  drive-master/05 — DMIG e topologia/PVGU_DMIG_v2.csv
+59e46ef841bb29843aa3a67e3e18bfe29c98d14c80faa1c7eb6153db12a49af8  drive-master/05 — DMIG e topologia/PVGU_DMIG_v3_results.csv
+0c7dd9ad884ddae4269657e1f1ea1328cca8ac5e79efa5319da927e4c062f2cc  drive-master/05 — DMIG e topologia/PVGU_DMIG_v4_results.csv
+f680a55c7b0684ddec2fbccef397f3b5a897aae421ec184247809958dc209bc1  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_anova.csv
+31cd0cd522970b1382e8405534c3fd08a34f7cce5a7b840d18e0a100e3c2eeb1  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_augmented_voids.csv
+83f37451b95ee6637317f4c4652fa51d409ca854ff05838be369a691405f463c  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_bootstrap.csv
+12a2ac4a6aff426a52f8dc9a728d482ffe18cbfe71b7aeab414316a61962526b  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_summary.csv
+d57aef9d915ec2fe1cd8e6efa3e220b5630bbd2bb7b40169f3b9c2a735cf1a6e  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_top50_candidates.csv
+dd250f7fb9ea85ace95ffac867a34040305568b38a231f4f88130416d3c9a023  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/PVGU_network_boxplot.png
+5a20ddf0644e590a8688f1b3180a7d950fa551dcc4d6986cff34d3f5984e7f85  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/PVGU_network_scatter.png
+e1e338013e962d28a11a252f2df59a753126b976e041ab558a6a00aff4fc1b59  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/anova.csv
+7dd44f90db4d99235997a4b530ad4bddfb4fd29d1afe1a50feaceec9f00cf4e6  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/bootstrap_results.csv
+671ed65f505d6989658fa7b96dc2e48ba7a8064bc18c7e9c681677d5102596f6  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/correlation.csv
+1ed3d21e7ad42ef52ebe37c0ccafff64752ef48aea0d520e59946ab6398a2292  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/kruskal.csv
+de82c9c11fcf706d6503c913dd063f6e64a47860a12a632d60f2da1946d19154  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/ks_test.csv
+9a02fe824f0ccb03e4302630a6a45a6c844a7db6ce5c0465de8082f3926f7066  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v2/network_class_summary.csv
+7fbe463bd962d6f1db9a29ab1c0035999399d9bb654a7f9b8a1a0e9cb9dcdb3b  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v3_augmented.csv
+6652a099dc41167dc8e97c55bc7b9fb149c8b70f224fb6241372b79bbaacc2a9  drive-master/05 — DMIG e topologia/PVGU_TOPOCLASS_v3_partial_correlations.csv
+60dd761704f6d063d3ac4b3ce7e21ddc9ff683cea3bf2ce48b50ca169e0a891b  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU-X1 — Adversarial Cosmology Benchmark - Colab.pdf
+a22255e7eaba350e10b2cdb18bfc7c3546f96dbd9cb47df242810c52c025abb7  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_2_TRME.csv
+fa71add0b62df5a1eee422bc48bca7f360113e70f962cd6cde8595b73b3d84e1  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_2_catalog.csv
+01375c4c2af7f646ce15a82edb4a78dff9a2ed2af9d6984f205755aacd08f8b0  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_3_catalog.csv
+8cef6fed53e324b39ac69f2e3adedb3e057b0957ff29b6ab67a808d58d6affc4  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_3_robust.csv
+4ac768205eb568947cd82613c96e1be823a27827d8e6dd8d4b58091e674e20ec  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_catalog.csv
+a0a369670419367e8fe391dda597f27e3b00e54ad928ad6de3aba363e9dc5328  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_OBS_void_candidates.csv
+fc637a635b30754955a05440d688de67b39a896d8e93e1bda140afab45f3ae3d  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_RADAR_2026-11-30_CONTROL.zip
+7f5aa81b5897ba1a46f3f0aa3a0a9bc15afd78fdbcf725b8e25bb53ccf068aea  drive-master/06 — Benchmarks, auditorias e consolidação/PVGU_RESTRICOES_CONSOLIDADAS.zip
+106b665113a641df93ea636286f1e18873cbd327d7cb31dc831c8a43d9936b3a  drive-master/07 — EXTREME e DISCOVERY/PVGU_DISCOVERY_06A.zip
+318fb056ba9e93d9c9c6bc886d8d7c6855ac62f619f8698db0e01d212459af2a  drive-master/07 — EXTREME e DISCOVERY/PVGU_DISCOVERY_06B.zip
+214952d928374b0a4dfe3b987a664dc043a6db9cdfc7d80b491d4ef5f6560ff3  drive-master/07 — EXTREME e DISCOVERY/PVGU_DISCOVERY_06C.zip
+072141abcdd46b06791dce612ee990261578d824e3ea672d0c8c00bd5aa80d39  drive-master/07 — EXTREME e DISCOVERY/PVGU_EXTREME_v2/PVGU_EGD_candidates.csv
+dfd6df4a9a99b2c757c67bf69cfd835a4bbeee619ab21c6b334549af6e659186  drive-master/07 — EXTREME e DISCOVERY/PVGU_EXTREME_v2/PVGU_EGD_top20.csv
+cea82fad93b86b391d2f464ec418d016c3024bf1ca9cbd6250b5af2d466009c2  drive-master/08 — Laboratórios e outros setores/Laboratório - PVGU - Teoria das Cordas - Colab (1).pdf
+43c1f64c702ffa6d3c163d111ac69b12aca0e6f6bd17780b825c6fbdf2e4aa42  drive-master/08 — Laboratórios e outros setores/PVGU - Análises Avançadas - Colab (2).pdf
+032785567ffd8192abd94bdf148ba2a92c7dd1788626fca0b9d8688a1d155719  drive-master/08 — Laboratórios e outros setores/Pvgu Casimir Test Notebook - Colab (2).pdf
+ce6fed039766d2125413e8411ca462443f8f1cf2711e4f201f12a1c58907f755  drive-master/09 — FOUNDATION/PVGU_AXIOMA_02C_2026-12-03.zip
+e6685565f24da4b719dbe28f113bdbff2bb745d1964e14c5fe8d8496bc488b4f  drive-master/09 — FOUNDATION/PVGU_AXIOMA_02D_2026-12-03.zip
+425fc9e503b64fccdde21685fa8571ac4df23dfa013b8977360c3ee874e8bf62  drive-master/09 — FOUNDATION/PVGU_AXIOMA_02E_2026-12-03.zip
+bcf27841f5889f0764d9b7d60d1cf71123bfc69ef3910792ed9e16873064828d  drive-master/09 — FOUNDATION/PVGU_AXIOMA_03_2026-12-03.zip
+46f50f66027a4623f462ebd474ed6f525de8e2c20c6e8b6d2f9ce21acd03d698  drive-master/09 — FOUNDATION/PVGU_AXIOMA_04A_2026-12-05.zip
+037c3a0b544f9cf60754eead0bcc3b52e3d20054f6969ea7a6c3718ffa98905e  drive-master/09 — FOUNDATION/PVGU_AXIOMA_04B_2026-12-06.zip
+ddef348052c9f86ad7a8ec83d2ba882e66d4c8c4e0bf5bac9f2881759ee2822d  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F01_F02.zip
+6f7a1d653f1261b4d3449382f1ed616485ca987c2ce43e0b4141ba220a486909  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F03.zip
+48a068c96f0ce99e2c7da20da474fe20b379912476041e7ac847d7bb4f2bd2b0  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F04.zip
+da961369dce9a9624ba35c7c4b342d08ea5478ba734bef1816417aa65f58b897  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F05.zip
+2a437f896ea7165f666af4bfd40d958e285074bfd77af14261de2add1f8abb71  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F06.zip
+eda56f86f2c0fdf6256c6d1be4f0f88a8f2248942bfb51bd7684861bdf08f34c  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F07.zip
+cc08d23f538cf7a24344fdafd424334eed29af134cccf9c3e42bfa90b6df8100  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F08.zip
+fa619cbdae3d87e8537becd032292905f93d7c53d5c9950783f80a140e68a7dc  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F09.zip
+5ab65c7f796c6828168dfeb9b781038934512df1942c2ea802ffa66c369b84f9  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F10.zip
+bc7af74da11d2b0729d145eb16f4c84a3b0bc6833a66f0216fc96c5f534beb6f  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_TRME_HISTORICAL_AUDIT.zip
+e11c688ab742e77e711be5a1120ac0d2e24310f00c2e615c5f5fb65b702d4463  drive-master/09 — FOUNDATION/PVGU_GRB02_2026-12-04.zip
+afc71cc0b300cfd8718a5d98373df1d237cd4e2f3da2db886815ffb774f53af6  drive-master/09 — FOUNDATION/PVGU_GRB03_2026-12-04.zip
+1d1a17dccd6965c3bf77840100292efe64ef19a99d0551549b6bda2febe1f1a2  drive-master/09 — FOUNDATION/PVGU_GRB04_2026-12-05.zip
+49b4f598e8c4c5e099686c21ed2c8a94a74e3fef3271ef32dcc3d6b02b33c8ef  drive-master/09 — FOUNDATION/PVGU_GRB05_2026-12-05.zip
+49d9b79f713c2ecf24ec8fd7ae17f752b754ae6363b9fb5876396a2c73760004  drive-master/10 — CORE II/PVGU_C092b_V2_2026-12-03.zip
+8910c9f4a1cc1e270032040eb524fc8889c693c368aad1ce0d80e44628f7d4bc  drive-master/10 — CORE II/PVGU_C092b_V3_2026-12-05.zip
+ca2b5aeda8440f604708bc88cb543b11d1331894c2d5db29cfe4d6e8f2b064dd  drive-master/10 — CORE II/PVGU_C092b_kinematics_2026-12-03.zip
+e1b6efbd90b601ecd8803e8eeee8197d8f1c097f2fe66b8cb1909dcc0c2e2564  drive-master/10 — CORE II/PVGU_C092b_vector_2026-12-03.zip
+a4f77a3f1ad4ea4cf5424f725eec3a8ec0d47ba273cd50a935971ebf0658c6e2  drive-master/10 — CORE II/PVGU_CORE_II_C01.zip
+bb85f49cd196d70120097acafdc2450dff0b8a3a7b3f180462b937fcc2fabf22  drive-master/10 — CORE II/PVGU_CORE_II_C02.zip
+8a6f5cbee74d980f106c675ec2570486bdaf9556d54489bc353796ecb90efe98  drive-master/10 — CORE II/PVGU_CORE_II_C03.zip
+55587e89c2b8a54b9dca97172e411332ccb651c7fda888dc57791bd68efa17f1  drive-master/10 — CORE II/PVGU_CORE_II_C04.zip
+699dff0b25c642a7ff33c2853e32f19497f829b27f7df1dd2fa4feb07580da44  drive-master/10 — CORE II/PVGU_CORE_II_C044_C08B.zip
+15a6ff034c5f04e0d0cf530ae49f6710d636cce82f283a35892e6f5a447a4165  drive-master/10 — CORE II/PVGU_CORE_II_C044_FLRW.zip
+d6364ac9a3a06973bbe277735597d5fd26839bc07b6c3b114ac10b2d86d32cbe  drive-master/10 — CORE II/PVGU_CORE_II_C04_1.zip
+31bec3fddbdc3ee5aebbb530a2a2f12c547a64d0f99f52bb4c024b973addff59  drive-master/10 — CORE II/PVGU_CORE_II_C04_1_REV.zip
+3390fe7f38a55e45fee2a27eedde208dd93a7fe3a5a7b4fd2bbce81d79212053  drive-master/10 — CORE II/PVGU_CORE_II_C04_2.zip
+1f1e5e4052b9aaee881220a7027df5fb365213eca962257b61d3b8c30c8f6345  drive-master/10 — CORE II/PVGU_CORE_II_C04_3.zip
+f5c319d0e92956267cf6a4c8b9e13702adde7786999c4bc342c0b187b6067b7c  drive-master/10 — CORE II/PVGU_CORE_II_C05.zip
+8ad0527b248f8d5f0629fa6104de69d983488f3b1011b88588749cdc2b659260  drive-master/10 — CORE II/PVGU_CORE_II_C06.zip
+91fc333da9907b062f461489f7dcd83a94dec5c16094cdee35baed45b5b03274  drive-master/10 — CORE II/PVGU_CORE_II_C07.zip
+7be25fb15ef86709d1c7fc107381928053c704f41484facfa37bee7d0942720f  drive-master/10 — CORE II/PVGU_CORE_II_C08A.zip
+f113c2a2b80d434f629c94932001277877ca8a88226a91ccb634f4ea873f3be5  drive-master/10 — CORE II/PVGU_CORE_II_C09.zip
+6e9f454928df390cf196eb5bf8e2ef326f57365f2b614020e783826211b9ad02  drive-master/10 — CORE II/PVGU_CORE_II_C091.zip
+b08040799db86aebbe5cd811543283ce530eff7e6fb724051964ad89268a649a  drive-master/10 — CORE II/PVGU_CORE_II_C092.zip
+147219c19761c5cef86314b04519352c830c2b6a919f314a7e2abb38f758e3b1  drive-master/10 — CORE II/PVGU_CORE_II_LAB_V05_AUDIT.zip
+1475624e97f5adcd291e7caaab8505da8edbba13d9db0dcf77679f049d067c39  drive-master/10 — CORE II/PVGU_RADIO_R01.zip
+4bd24a886a5b9bee82061e7b1395343c521ebf99aefd632d55d623472b11c9cc  drive-master/10 — CORE II/PVGU_RESGATE_COHERENCIA.zip
 493ca3b3b85119083825a51acb15d822ca2936e87fe69005c03f6e4a48da203a  drive-master/11 — GENESIS/PVGU_GENESIS_01.zip
-4c1e5d64a7a0329dd2f1aaf3bc5c9d8e21b4e72a36088f9883005ea783b37826  MANIFESTO-PACOTE.csv
-5503aeba950bbfaf56587f007bb8331dc3473f048e14a590346113cef873d8f2  VARREDURA-SEGREDOS.json
-558b2f28312698406b8cc4bc89c07918cf454b4205e924eb827825305a540c8f  EXCLUIDOS-MANIFESTO.csv
-65df90f7b3bd71955c94a6b418a60176f1e9b5358555d878fafea624892c96f4  drive-master/13 — REALITY/PVGU_REALITY_01.zip
-73d5e05f16864669925d14286f7db382f1889421215d3c6113b49b1c73d64c3a  drive-master/13 — REALITY/PVGU_REALITY_02.zip
+c32eed883bfcd68807f13687c846491276d6f970969a9011c351151c065a2adb  drive-master/11 — GENESIS/PVGU_GENESIS_02.zip
+a799e0bc22f468417e959743d0176ea600e02c5d6a69f547e725235ebb76ee2a  drive-master/11 — GENESIS/PVGU_GENESIS_03.zip
 79ea745c5175b40c447ce789f98bf98577a79568efbfed50eb14b21975942625  drive-master/11 — GENESIS/PVGU_GENESIS_04.zip
 82b51e123aed07f9d5cc3ffae3bdb1ca2cea2a5c093768a47d137a7f338db9a3  drive-master/12 — THERMO/PVGU_THERMO_01.zip
-8612619df4f8a7c723d3f024462da50948f4e72eb897ed63030d03fcf990857d  drive-master/13 — REALITY/PVGU_REALITY_04_2026-12-05.zip
-988a5ec87d74d15d61ac69452687d85627f4999e5703907ba02416e972b40853  PR-BODY.md
 9b488da4477a4e892d7f244c8e42357f3ff3673a10170ba6929d47cd38a119dd  drive-master/12 — THERMO/PVGU_THERMO_02.zip
-a1d8ec3be440c145a877fb14d7b8364df25236154ef6d52d8223f2e775583e5d  README-INDICE.md
-a799e0bc22f468417e959743d0176ea600e02c5d6a69f547e725235ebb76ee2a  drive-master/11 — GENESIS/PVGU_GENESIS_03.zip
+65df90f7b3bd71955c94a6b418a60176f1e9b5358555d878fafea624892c96f4  drive-master/13 — REALITY/PVGU_REALITY_01.zip
+73d5e05f16864669925d14286f7db382f1889421215d3c6113b49b1c73d64c3a  drive-master/13 — REALITY/PVGU_REALITY_02.zip
 b30c07aacc596df8811b98a9e69ddac6ea8cc01d856d01c1b51ee8e010ab1ca6  drive-master/13 — REALITY/PVGU_REALITY_03.zip
-c32eed883bfcd68807f13687c846491276d6f970969a9011c351151c065a2adb  drive-master/11 — GENESIS/PVGU_GENESIS_02.zip
-1475624e97f5adcd291e7caaab8505da8edbba13d9db0dcf77679f049d067c39  drive-master/10 — CORE II/PVGU_RADIO_R01.zip
-19c8b758a7580c5ca88a326305b2c1475f00f55381112c204163d3039c438e61  PR-BODY.md
-1b877ecea24dff169b799c5e4c71ad554dd5e07f0d68ce29c3c9b5b60da7e152  MANIFESTO-PACOTE.csv
-23fa22c8ec52a366fd6de223a8fc42acad8b31c7f6e4787f36c1c82d13faf67e  EXCLUIDOS-MANIFESTO.csv
-3390fe7f38a55e45fee2a27eedde208dd93a7fe3a5a7b4fd2bbce81d79212053  drive-master/10 — CORE II/PVGU_CORE_II_C04_2.zip
-49b4f598e8c4c5e099686c21ed2c8a94a74e3fef3271ef32dcc3d6b02b33c8ef  drive-master/09 — FOUNDATION/PVGU_GRB05_2026-12-05.zip
-4bd24a886a5b9bee82061e7b1395343c521ebf99aefd632d55d623472b11c9cc  drive-master/10 — CORE II/PVGU_RESGATE_COHERENCIA.zip
-5ab65c7f796c6828168dfeb9b781038934512df1942c2ea802ffa66c369b84f9  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F10.zip
-5b8a298de6729e9e374dbbd0ae94d86229f7e267bb356ed1172f6e7ba0572c56  VARREDURA-SEGREDOS.json
-6f7a1d653f1261b4d3449382f1ed616485ca987c2ce43e0b4141ba220a486909  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F03.zip
-7be25fb15ef86709d1c7fc107381928053c704f41484facfa37bee7d0942720f  drive-master/10 — CORE II/PVGU_CORE_II_C08A.zip
-8910c9f4a1cc1e270032040eb524fc8889c693c368aad1ce0d80e44628f7d4bc  drive-master/10 — CORE II/PVGU_C092b_V3_2026-12-05.zip
-8a6f5cbee74d980f106c675ec2570486bdaf9556d54489bc353796ecb90efe98  drive-master/10 — CORE II/PVGU_CORE_II_C03.zip
-91fc333da9907b062f461489f7dcd83a94dec5c16094cdee35baed45b5b03274  drive-master/10 — CORE II/PVGU_CORE_II_C07.zip
-a4f77a3f1ad4ea4cf5424f725eec3a8ec0d47ba273cd50a935971ebf0658c6e2  drive-master/10 — CORE II/PVGU_CORE_II_C01.zip
-b08040799db86aebbe5cd811543283ce530eff7e6fb724051964ad89268a649a  drive-master/10 — CORE II/PVGU_CORE_II_C092.zip
-bc7af74da11d2b0729d145eb16f4c84a3b0bc6833a66f0216fc96c5f534beb6f  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_TRME_HISTORICAL_AUDIT.zip
-cf298ca0a19e5800850babe6e8685862b292717340bb11140c66b72f0c724a3f  README-INDICE.md
-da961369dce9a9624ba35c7c4b342d08ea5478ba734bef1816417aa65f58b897  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F05.zip
-e11c688ab742e77e711be5a1120ac0d2e24310f00c2e615c5f5fb65b702d4463  drive-master/09 — FOUNDATION/PVGU_GRB02_2026-12-04.zip
-e1b6efbd90b601ecd8803e8eeee8197d8f1c097f2fe66b8cb1909dcc0c2e2564  drive-master/10 — CORE II/PVGU_C092b_vector_2026-12-03.zip
-e6685565f24da4b719dbe28f113bdbff2bb745d1964e14c5fe8d8496bc488b4f  drive-master/09 — FOUNDATION/PVGU_AXIOMA_02D_2026-12-03.zip
-eda56f86f2c0fdf6256c6d1be4f0f88a8f2248942bfb51bd7684861bdf08f34c  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F07.zip
-f113c2a2b80d434f629c94932001277877ca8a88226a91ccb634f4ea873f3be5  drive-master/10 — CORE II/PVGU_CORE_II_C09.zip
-f5c319d0e92956267cf6a4c8b9e13702adde7786999c4bc342c0b187b6067b7c  drive-master/10 — CORE II/PVGU_CORE_II_C05.zip
-fa619cbdae3d87e8537becd032292905f93d7c53d5c9950783f80a140e68a7dc  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F09.zip
-037c3a0b544f9cf60754eead0bcc3b52e3d20054f6969ea7a6c3718ffa98905e  drive-master/09 — FOUNDATION/PVGU_AXIOMA_04B_2026-12-06.zip
-10108a3cf54588da410fe401f2a65af0d9b8d6f3fa7da4593a7fa0edbd66ccd6  PR-BODY.md
-147219c19761c5cef86314b04519352c830c2b6a919f314a7e2abb38f758e3b1  drive-master/10 — CORE II/PVGU_CORE_II_LAB_V05_AUDIT.zip
-15a6ff034c5f04e0d0cf530ae49f6710d636cce82f283a35892e6f5a447a4165  drive-master/10 — CORE II/PVGU_CORE_II_C044_FLRW.zip
-1d1a17dccd6965c3bf77840100292efe64ef19a99d0551549b6bda2febe1f1a2  drive-master/09 — FOUNDATION/PVGU_GRB04_2026-12-05.zip
-1f1e5e4052b9aaee881220a7027df5fb365213eca962257b61d3b8c30c8f6345  drive-master/10 — CORE II/PVGU_CORE_II_C04_3.zip
-25ef7dde6a628cc45237804a632256a5cea769295a999b71423360624d8a8cfa  MANIFESTO-PACOTE.csv
-2a437f896ea7165f666af4bfd40d958e285074bfd77af14261de2add1f8abb71  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F06.zip
-31bec3fddbdc3ee5aebbb530a2a2f12c547a64d0f99f52bb4c024b973addff59  drive-master/10 — CORE II/PVGU_CORE_II_C04_1_REV.zip
-425fc9e503b64fccdde21685fa8571ac4df23dfa013b8977360c3ee874e8bf62  drive-master/09 — FOUNDATION/PVGU_AXIOMA_02E_2026-12-03.zip
-46f50f66027a4623f462ebd474ed6f525de8e2c20c6e8b6d2f9ce21acd03d698  drive-master/09 — FOUNDATION/PVGU_AXIOMA_04A_2026-12-05.zip
-48a068c96f0ce99e2c7da20da474fe20b379912476041e7ac847d7bb4f2bd2b0  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F04.zip
-49d9b79f713c2ecf24ec8fd7ae17f752b754ae6363b9fb5876396a2c73760004  drive-master/10 — CORE II/PVGU_C092b_V2_2026-12-03.zip
-55587e89c2b8a54b9dca97172e411332ccb651c7fda888dc57791bd68efa17f1  drive-master/10 — CORE II/PVGU_CORE_II_C04.zip
-558b2f28312698406b8cc4bc89c07918cf454b4205e924eb827825305a540c8f  EXCLUIDOS-MANIFESTO.csv
-699dff0b25c642a7ff33c2853e32f19497f829b27f7df1dd2fa4feb07580da44  drive-master/10 — CORE II/PVGU_CORE_II_C044_C08B.zip
-6e9f454928df390cf196eb5bf8e2ef326f57365f2b614020e783826211b9ad02  drive-master/10 — CORE II/PVGU_CORE_II_C091.zip
-89281e5004fbe79fe591d6d3a7ba2fe4fb32632fb9dbf8adc5506b9e7412ac3a  VARREDURA-SEGREDOS.json
-8ad0527b248f8d5f0629fa6104de69d983488f3b1011b88588749cdc2b659260  drive-master/10 — CORE II/PVGU_CORE_II_C06.zip
-afc71cc0b300cfd8718a5d98373df1d237cd4e2f3da2db886815ffb774f53af6  drive-master/09 — FOUNDATION/PVGU_GRB03_2026-12-04.zip
-bb85f49cd196d70120097acafdc2450dff0b8a3a7b3f180462b937fcc2fabf22  drive-master/10 — CORE II/PVGU_CORE_II_C02.zip
-bcf27841f5889f0764d9b7d60d1cf71123bfc69ef3910792ed9e16873064828d  drive-master/09 — FOUNDATION/PVGU_AXIOMA_03_2026-12-03.zip
-ca2b5aeda8440f604708bc88cb543b11d1331894c2d5db29cfe4d6e8f2b064dd  drive-master/10 — CORE II/PVGU_C092b_kinematics_2026-12-03.zip
-cc08d23f538cf7a24344fdafd424334eed29af134cccf9c3e42bfa90b6df8100  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F08.zip
-ce6fed039766d2125413e8411ca462443f8f1cf2711e4f201f12a1c58907f755  drive-master/09 — FOUNDATION/PVGU_AXIOMA_02C_2026-12-03.zip
-d6364ac9a3a06973bbe277735597d5fd26839bc07b6c3b114ac10b2d86d32cbe  drive-master/10 — CORE II/PVGU_CORE_II_C04_1.zip
-d9b480895f79d09d54b055edded9cbf604c0ba5edd673dbe3a65ef23b43eefbf  README-INDICE.md
-ddef348052c9f86ad7a8ec83d2ba882e66d4c8c4e0bf5bac9f2881759ee2822d  drive-master/09 — FOUNDATION/PVGU_FOUNDATION_F01_F02.zip
+8612619df4f8a7c723d3f024462da50948f4e72eb897ed63030d03fcf990857d  drive-master/13 — REALITY/PVGU_REALITY_04_2026-12-05.zip
+ee83c8bd64cd58ecfc70056b6d0f5438cc84eb79450ae002e607321e109410d1  drive-master/14 — REFOUNDATION/00 — Manifesto e protocolo científico/manifesto.md
+4f8d5de5d72c824118afa17fc04f35364b9db8ad690217ae952ae7977d1cb2ec  drive-master/14 — REFOUNDATION/01 — Auditoria histórica/auditoria_historica.md
+259a63241181b5207cc41656f661add61e284e47bc160a9b2695e20d6b7a5be2  drive-master/14 — REFOUNDATION/01 — Auditoria histórica/inventario_sha256.csv
+537a8e702d62da264ee94de89f6a62d97150922ba7b840d87ca4e8921502ca7d  drive-master/14 — REFOUNDATION/02 — GENESIS-01/genesis01.md
+48c41307f10cc04afa67144029863db55cec61752034d2c94672a52d9cad2b20  drive-master/14 — REFOUNDATION/03 — GENESIS-02/genesis02.md
+046e5b4237552ddc57646189d891d4aeaabb50be6c1457de59c68d0079fd0c10  drive-master/14 — REFOUNDATION/03 — GENESIS-02/genesis02_benchmark.py
+53f145913ac62b8f89407c322b1000ae9de3f869895ede1eea9bdbb125e2d006  drive-master/14 — REFOUNDATION/04 — REFOUNDATION-E01/e01.md
+8a1dffdcaf9af97d3772da17a00772e6d4ac9003cc69ae59294cbe045b51d20d  drive-master/14 — REFOUNDATION/05 — REFOUNDATION-E02/e02.md
+ab7a800acbdb065fdf212fd13cc00ce2654884cf9d23959912b286c6ff3d966d  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/e03.md
+aa471267b21e6f1e202ebb9cc8248652af45c86198db19a292813e2dbf013781  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/pvgu_e03_checks.csv
+1ec3b4de3c1df7c69f9ea366924342b76b2a38360a383c0d7a8214eda4d65baf  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/pvgu_e03_ringdown.csv
+9ee0885abe1b4efde03758150e8ceec6e6a796f6b735deef63dc3ae077c63b09  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/pvgu_e03_scattering.csv
+ddb3d439fdc6eaa6d0770aa59b115c39787191e54770a9f20dbe0b2dbee55a5e  drive-master/14 — REFOUNDATION/06 — REFOUNDATION-E03/pvgu_refoundation_e03.py
+192361c9008d2342e13c455ee5d6a51a32ba0007a484192973579d72204476b0  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/e04.md
+566e24c81a03af81a60be17b16858553d13dd060bbfb90b0501bf126622011c4  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao.py
+87c0e4633471ff8abf87b583086cb4ded7d1f01d6df33f8e0c1be54bfe2c2045  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao_covariance.csv
+7b85bf59247c80b10fc8d4ef720a59c368435fe7638543880a67c4a225f0751a  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao_data.csv
+d2d5fad7e227a71d44d7277d06e278616531ba6374c40968d191277cfa884ef6  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao_results.csv
+05b6ac29e8518074bdcfedbfe4e5b762a60895beee7fcce89f97455ce839d2a9  drive-master/14 — REFOUNDATION/07 — REFOUNDATION-E04/pvgu_e04_bao_run.txt
+b8741d1e389d34dae8feed8a53081675b766f4ed24f1285b6a0af8533fc9131b  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/bao_stiff_profile.csv
+7b85bf59247c80b10fc8d4ef720a59c368435fe7638543880a67c4a225f0751a  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/desi_dr2_table4.csv
+d72e8a1269b7b724c1397233e36f7a8210cf0df8ca9e245b4ef101630636e1bb  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/e05.md
+64cd3c9f4702c65e4ac6d2ce418bf1fe7e9aba662377a45a99e63762152bcd88  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/e05.py
+f69a0455bf00982a84c1cc5fd20827444da79d94ca30fc472d32c0e527b291d8  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/run.txt
+32a97cec11824caecdef8400bc4721618aeb044aa9eaeb518a8f0eb513bb5eb6  drive-master/14 — REFOUNDATION/09 — REFOUNDATION-E05/weyl_anchors.csv
+dd964ac377dc734c1d458d62dfa8f855df6ec2799c3a857f97134fef9531a34d  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/checks.csv
+ca5ed2cd3467cd6ab5a0c5dccd1e7a6e38be0b21bf366b1fc10035b42491e741  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/directional_moments.csv
+52647f92c0b9dd994baeba723abed2da00e50ded40377096e92511ee745516fd  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/e06.md
+47128ecbbc6b0049fd86391ca473165eae54f636b0d6ec044ceda335c855d349  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/e06.py
+8a91d74bd022a97f1fd821f2b64ab08198bb786fa191ca4de4663fe0982c3d7b  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/lensing_published_summary.csv
+3f3fe8337f96534a972713da036237a5dd529c366fb063a85ff227c2e5af58cc  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/run.txt
+64a79b7f80a161c5c81db61a99cef8033059183add490d7f11de34b1c44e1d47  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/scattering.csv
+afb265321d9ad0020a1838fb39337ab4df3adf847d90f035f5be5961d88ed80f  drive-master/14 — REFOUNDATION/10 — REFOUNDATION-E06/tidal_invariants.csv
+5bce2d1665eefb75bc21c020a9ec0a2083cd12ed3dcccdcb7ec41c4b4558d9fc  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/a2744_axes.png
+4ac6f90481df0fc97015f5217ba1967591f19ebeaead672f71f2579810bd1504  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/a2744_table3.csv
+5dc7fbe8af2108a27b4ea688230e109d93640123e4f16043cb740bbd801c743f  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/axes_all.csv
+ef106c37fcb4d64a789b5eb461a9f461c5c7f6e9f61831f59d70967052468a01  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/axes_qf_ge_2.csv
+499cfb2c5fde7fa9ffe1bf0b937d0dcc239c39da6ce45068cba6037da25355fd  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/axes_qf_ge_2_qp_le_2.csv
+7a63ab7980cf3adaa538feff8f8afed625e8d70e46088a38207305a5f6c2d288  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/axes_qp_le_2.csv
+43b87a701a730ad0b63b3a45c7d452dfbbe9c0f7d6aa6dcfbf6d08b26793fde5  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/catalog_tangent_plane.csv
+584767982ec7b8559d8a18c337325ac507e269964e9672a82313d88f6ffc9af6  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/e07.md
+36a549703e0a97df1812c9188ef04b2ccc6914da5b750071105652363a2a84b4  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/e07.py
+ee06b382166c8123f1dbebbe0b0654a6687d4af6adc162bdeb611f56b23101c3  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/orientation_controls.csv
+79591b28bfaf5768608c351d214846b72ef885c2c54779ad0d3bca2842157b3e  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/run.txt
+a4390e0e1e50025e077bd14a0c34349ce94754c5d803528db4af75d33d7aae90  drive-master/14 — REFOUNDATION/11 — REFOUNDATION-E07/synthetic_checks.csv
+4ac6f90481df0fc97015f5217ba1967591f19ebeaead672f71f2579810bd1504  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/a2744_table3.csv
+bed834997fcb8b8cdcc29abc26f0072c35982d8b78fade959bf14abda0e0db91  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/centroids_axes.csv
+72acefd6ff658f37f47df6429f179e9d7d87bbf9627391eb3a5740f5488983c0  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/correlation.png
+1354ee3d9fb3bc51a13524a76750a7c34d308d52629542499e4d681032cc314a  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/distance_bins.csv
+b958e73829be52536c59ee3f38f52f5f35dba54978c3f7cfa08ec2a57ec00fbf  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/e08.md
+2ac7f927cb89c6b1e1e2d2abfe2fd5a681b1ac8ed4356e2bb0d155135e5bdd05  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/e08.py
+6844b0e1100461b4e4032908981de2c1d0bac81199ad9d1a05dcf4c2bc8a8e23  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/leave_one_out.csv
+36621b026117dd5b91e279575079aae2ba09be5ec6d752ee149cef1c971e6dc7  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/pairs.csv
+41897bb0bf1c652750a61cf810d981a8475f35f8795c09ceb24aa341ba31a34a  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/run.txt
+784baeeb8e1e151682952f43b576a6a326bc90a0b2d55c4577bfa97e1f213855  drive-master/14 — REFOUNDATION/12 — REFOUNDATION-E08/summary.csv
+bed834997fcb8b8cdcc29abc26f0072c35982d8b78fade959bf14abda0e0db91  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/A2744_axes.csv
+6c8f53d30aa6e99e73a0c0f5167e2f4306f4f67ba2dee19550c946db1ab5bcd0  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/M0416_axes.csv
+4ac6f90481df0fc97015f5217ba1967591f19ebeaead672f71f2579810bd1504  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/a2744_table3.csv
+4f4d777e24c815dcfdb5bff98e928224b82586898101c83f4d3357c42f8d48bf  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/comparison.png
+8f99870bb89e6d51612ad415daacec9d5964898cc450997a4df858d37fd003f1  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/distance_bins.csv
+69c1b9adebcdbca3e752fde4def5b70aef2d39694960131f2ffeeb14e49a2b34  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/e09.md
+652f7369d92014f7116f8da5a3fbe0e4cef025b81b287a0643b71d18856a6400  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/e09.py
+8bfc8bdf611d17de7e82678cd57f464b1b9d708179c8c7823f63303885c58734  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/m0416_table_a1.csv
+1517fc0c5bc31ae4f29e9a1c627f31d58fe408724fb4becbba14c7f977cccc4c  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/m0416_transcription.txt
+afbfa2fa5590c5fc0236a80284d213bf3ba15c7b31acd10d689ceb2ebdb4367f  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/plummer_control.csv
+936ff2f081a3c7ab3d3009a04019b4e7b64b9c711281a5d1d6309d0df3d6e8c8  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/run.txt
+2119b72c7f24100baf083bf9fce58de94cf631b71e29c905d8d6b96c0fd33334  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/summary.csv
+f13e8daab4b5b226d1627810a224e3d46302929d481e625e8d19550b2df2af4a  drive-master/14 — REFOUNDATION/13 — REFOUNDATION-E09/transition_exploratory.csv
+5af26eb4ada149e2523fed16405262941feaea7db27d2a114c8416d8214f5792  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/checks.csv
+6b5889f98167e4c961dfb6ddb767f2dc901516bd645054db57263cfe5c8cc7f8  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/des_y1_fig8_parameters.csv
+1dcfb3e40b526592f79b69aacf14022020c7b520439512c6d06c365a572fd7ec  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/e10.md
+365182a1f8aedef889384e12d3d5ab9d73a8beb79204939c435d994cb4aa04fb  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/e10.py
+35348325e5767d061f5f5b6c3759ea3c75aa28e85edcceff959096f8ecd24cb9  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/external_tides.csv
+4cf590abab14628d6d8fa61a748c9df73528d2ac1cda260d8c78eff8f2fa4898  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/profiles.csv
+256de16942f9734b866a2b7ef48ab1e8bc4f90b7886fd288800a0ac0fb0ecc0b  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/profiles.png
+e254d201a098c27c5ef97484319ed0b186c896a63588872e1e85e92ac8b158e2  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/run.txt
+95e39c59a68a252997a8980e3cc67cd1c43c51583f7a116089934ebb716117aa  drive-master/14 — REFOUNDATION/14 — REFOUNDATION-E10/summary.csv
+cb99179a7681727a072fc1baa71b4daa6c253eaca798ab4f316ad57997d00321  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/checks.csv
+b8736e0a3eba09bfe8d17ea7e17335d45407ddd6cdbbb035c9112cfbf6a2f024  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/e11.md
+e04124e4d5c05e9c08a0cd9264b8050568e17d82f965ce4faecf2e3c4797d3bc  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/e11.py
+8fea4219640f962656cdf4013f61f36e7446cb0dc4e8a577afde73675d967b6b  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/environments.csv
+49bbdcf944d2a3004f09603346f64e70c7e917d9978646619c1c40a6f4de4076  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/interfaces.csv
+3a36ca8ad2a692defadbefa90c3822b20cbf3a09a03d23fbfc777b7b97239ac9  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/observational_table2.csv
+991cad7d33234fc08f8559d723d5d16e14dd75295aa498d6fb738a77dd03321a  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/pairwise.csv
+9af6e806c31cf422e732e124f8ea835a68e82db3a3b79779355a6599d142abbf  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/run.txt
+700378c8f965333a3e0cc7ade5c5d963ac0e334dbf694b84f7fde7109bf5f31c  drive-master/14 — REFOUNDATION/15 — REFOUNDATION-E11/slice.png
+ed5298963effae24798f06f0ba9906113761a32a927b30eeb9cfacaaf23b1cdd  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/checks.csv
+0e33982b9f5657fc78129d750fe7c19b692666b0a439143085db1d99cf4eb53b  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/conditional.csv
+5403bfb686d717b4b37314d3a4b88e693ce8002e250c06926c36da9e6d2b648a  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/conditional.png
+a949182fd2267d0b917bf34babd03e7d5f3234d107ca0878de02cd79b9757d31  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/e12.md
+53e54c38c22bd4c3978c360029e32372c202f67a904caf368cbfaeaf1bd3f1e2  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/e12.py
+755cc9440dc13e04c2f56bcc21fedef57a7be36bbf698b87628d5be0ba4afc71  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/run.txt
+31d8da3662c128a0d4c019a1fdc81327401f69b59732e9f41b78622cfcb4ad97  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/scattering.csv
+cd949721ed5399ea9eae905acaa094f3353d1ef51a5ab000aa4a120b1e3eacfa  drive-master/14 — REFOUNDATION/16 — REFOUNDATION-E12/sdss_summary.csv
+7be5ddee251acd1957d7f2068667e518ebdf76023520082007c28066970eaa47  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/e13.md
+e7f1ea6ba792add558818ed7f99686b81f979aa2eea53eb38c8035c2499bed2c  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/e13.py
+b751cc4bb7692f9cd2ee8f54f5404d94134bf98b8897296dde6a3779c7f8731c  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/hawking_scales.csv
+823d40cfcef39ca1e2a40a191da29a1f34323f666148433f162c25931d02321d  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/null_likelihood.csv
+362cdbdee2e36319264b7c65f4fb765343bfa761acfe8dd5184bd55ace6d3209  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/run.txt
+3515410525d746d8ba0971e690094c9c188744d5408ce41f6f511d6d683d2ead  drive-master/14 — REFOUNDATION/17 — REFOUNDATION-E13/scattering_scales.csv
+23e081011afb06dd3918b6009dbb7beb697031a07edee723bf1dfb984d117c82  drive-master/14 — REFOUNDATION/18 — Auditoria R0.12 e síntese integrada/auditoria_e_sintese_R0.13.md
+244fd9167013b2b7fb034d23c7d21323e6e5fb41bb92a2f9655e3fcfbe05b87b  drive-master/14 — REFOUNDATION/18 — Auditoria R0.12 e síntese integrada/comparison.csv
+8a0a30e7d9b69014f7aab34e8d3cf7a80ee9a56b4de65e1b0fc588a3337d8e38  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/R014_relatorio.md
+2ad5b8739a970c912b5085452edc13a1fd6f3d9e09041fa408becb1f5256f7bb  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/borg03_blocks.csv
+c394151a354333b5d9bc761176233dce7701216e737cc2bb3af1a41b2739abc7  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/borg03_transitions.csv
+d17072123d119df7f20b6f471362c0fc0f7bbf049dd822674591fbff20dd3810  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/cf4_02_blocks.csv
+59d925a967889644576b50c7657c5bd2a0f411b00a27ba328739dd93d754693a  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/cf4_02_signs.csv
+fff6e38b806f32c29706c303eff423d721d7a515b58bb858214280186474e68e  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/cf4_02_transitions.csv
+e6f89f4b5bdd7643ead73e28128bfbc1ac90db68603c8a458311fed7e8191d9b  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/derived_manifest.csv
+a408001cc4b4481d3f4b072a0060aa8d5cf0d4cb36bf52f62ed3215918b7a9bb  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/e14.py
+83bfbb48b1f728add6f209f590f9bb031956cbbe7cb675d1875013e731e24b2c  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/e14_curvature_scale.csv
+4d18991b11fa41a9ae37701f6a5218346409ae21baf019921ce09a6959f6c580  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/hff02_blocks.csv
+50fae3575cdeac97a90463f1eeab1ff9b21888076f57d194df7c02b2a544872f  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/hff02_transitions.csv
+5ad24fb5b7416a996cba8d3c1a9f4e2035ccaf1761e185f488b44d19c82c229c  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/input_audit.csv
+62b4247106fcd4bd652116b854105da2407c40b3d40f9f2b67c2ba1610c5e2ad  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/prepare.py
+1524bd17cb5acf8be0448b9ffbd3b0ede6edba668ab44f7213abc0d24adb639e  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/protocol.md
+e8142e1f98383c62bf4c424f417bc262004e5e63f8e0ca74033eb70c7ffa3238  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/run.txt
+0f1b26553e7daeec5991ffd907eea843bc7d04251a748cfd344b4877118cbc97  drive-master/14 — REFOUNDATION/19 — R0.14 — Transições e observabilidade/transitions.py
+69244e4fa83c5d4b9acc32af54ce34804f7e40b82ec3830bb660380692bca0e0  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/PVGU_R015.zip
+f2019d344c00ce1f45a211d973ae8faa21a331c47691902ed1cda4b1cf96d781  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/R015_relatorio.md
+b2a955d92bd8ef33cfbf1d508303271882025ee61e5ad4f167805c88074eb91f  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/borg04_blocks.csv
+9af8aed56712bbf7a0ec954be735e104add7d28ca738ac1c625cde91d50359a0  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/borg04_dynamics.csv
+00bf3c2b6e04686e9c651baa3148a0d606a6e36f27f6e694f3d28a9670747bdd  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/borg04_interfaces.csv
+49b0d15a66bf0b9e955757c420f5ead150921d2028a2fcc0e1183ab8c7ba70f6  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/cf4_03_blocks.csv
+be0b0c01cb47c005a977dba9e91b26e3044a62ee4665d0e267f160c9b3b9e157  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/cf4_03_interfaces.csv
+40a010f57c75836ebd91e4d824b8b927bec1260af2934c82cc4380b66c11c2e5  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/cf4_03_pairs.csv
+df94ad4574a8f58f095e68d2df3db3fc0ee5becb2ded59c2b86735adb5a7bfa0  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/derived_manifest.csv
+7652eb43239628ce4b5f83ecb7bc4a48393dfd215c21baecbe6e5e84e9dc1a1c  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/e16_eg_benchmark.csv
+b88077a0a9b373b0775f6f92cd9c25247247912c41c3ff025c06fe6977c7c8e9  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/e16_rank.csv
+fccb7bba18daf11830216917608a5c0cbc25f54a094796498f0fd86966a048fc  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/equatorial_to_sg.csv
+237e7b5ba0234818ff15971b55ed39bfd40af3ac04fc7603025f60296c255933  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/fast_stats.py
+090f1c5ddc96dadcab1dbabce73b4d850ede63a521ea7dd561c265dea7c4397c  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/protocol.md
+330da29b77d7ed273d21c5c2827007f4049d67725a5c83aadf895574587f045f  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/restored_inputs.csv
+0fa6d69f127a908eacf68d9aaa0bb51d727992586890195409706408a1cd6102  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/run.log
+56c118448152beef831a658878c125f3f4e63683f4507713309ba0e21f72cf27  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/run_r015.py
+6a03e8fb4b50cbd6425bdcd7f3b224607a0b7d79b164ea2ecfa47662acc5e2a3  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/run_r015_v2.py
+d75bd6fc6449b166f1045c06f0ac22f456df0c811190853c3d91b56b774a1c18  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/run_v2.log
+0f1b26553e7daeec5991ffd907eea843bc7d04251a748cfd344b4877118cbc97  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/transitions_r014_dependency.py
+7d88b3688a82568fc1a1a37d97d422b1d342ed991fce825bb8c8903ec39e2779  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_borg04_blocks.csv
+8aff93cf3374b3888eff5c6d469a48f0968c5ee532699ed4318fceb3a1f92d23  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_borg04_dynamics.csv
+da75c958ca63a1e1b2be6a58fe2be0289470f55b3a5af522cc4929421ef95a49  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_borg04_interfaces.csv
+f3df997c5c1458944881bd1b1a4de42be38b3c8adf07619afc7082bf26069979  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_cf4_03_blocks.csv
+6cd40ce4db18580bb577ec12604f2f9b67e7c7d1525f01f03e5160d939fedc61  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_cf4_03_interfaces.csv
+fa6a9aaf8a6b9b6d0c1b22eaf89db9aa193ad8560a0bf52971db15beb4dff56d  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_cf4_03_pairs.csv
+1afd291ed52cfbba08802d1264e774a00c21d735bae322fafe3713193295f81e  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/v2_velocity_validation.csv
+1afd291ed52cfbba08802d1264e774a00c21d735bae322fafe3713193295f81e  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/velocity_validation.csv
+eff5f74b92f1af3ed09b02d16929b281139881ea03bcd62195781d565530a7a7  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/void_catalog_hashes.csv
+cce1b91dcf39019b5628911849bccaf5d1973f683d4e71dab9cb2815fe13c16b  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/void_coordinate_audit.csv
+52e1b7f3fdcea57a4b62116301bbee9ca3008433682b4584f65b30e04456b60a  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/void_e16.log
+455bd01e4c8e2fa38e4195c6c31a35012d30cd6b93e59d80c1d43e55d0060f62  drive-master/14 — REFOUNDATION/20 — R0.15 — Dinâmica, alinhamento e identificabilidade/void_e16.py
+dffa5f8950acf54ec5918b316af0274501f488e7143677999fe8d02ed84d7681  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/R016_parcial_relatorio.md
+955215b27b89fd7e607e018aeae2ee9e0d5a0eae658099447e6e6588e151037a  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/e17_void_angles.csv
+cc1b35f629e9154da74353df6c147f4f8934cac485dceba5277728f7a22e2263  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/e17_void_angles.py
+3cd811006def4073b022535b8505912ab2982873d4343141b507a054f45acb07  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/e18_pilot.py
+5470bd6118b0de1efbf08d200f3448df3bcf11742ace775b94ef3e577627b48f  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/e18_pilot_profiles.csv
+033c582c93766c01dd2ddeaa8d92130107f9c5102fc5ef8270cf84c5dcbac6c3  drive-master/14 — REFOUNDATION/21 — R0.16 — Coordenadas e geometria dos vazios/manifest.csv
+f656a38c029e1511342c58643682fc3d7d1f24dfce206f3353dfc7463279f283  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/PVGU_R017.zip
+07c13544dd554335701818b2fa8fd323a40304d4841b5be2cfac34fa712ff809  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/R017_relatorio.md
+4af1d69841b6b69cb389ebc5b13e6012ac17d21726d2f3a21358469b8f9d86e1  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/checks.csv
+b6c92fead593324afe835d4ca6d8d7d18844631329104afe7f508f804412f65a  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/contrasts.csv
+c479a87291f8cb027233d62d2b1d66a7f85c2e8386b6ac117fdb06cd4aa96536  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/e18_deep.py
+3cd811006def4073b022535b8505912ab2982873d4343141b507a054f45acb07  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/e18_pilot_dependency.py
+4b54a9fb4fe7e0fa2bb6dd5b1d55a89c34b0a3108a5a3155cb8f1a2efa86042e  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/input_audit.csv
+d7c41d0d28223d8091305a389daf27d7df0fb65b5c2f8e2fceee8faea4ad697d  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/manifest.csv
+94360a344c3f8948a422246e729dc1a5dd7dbd48997bb163fe190b06cfc928d0  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/matches.csv
+271899983924e2c184e3fad5409c435830b81083912d3120a9571c4faa2640f9  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/profiles.csv
+23acd387562509934b1e128b5f0b65640ca8ed853ebb073a9a3c9953b477b3ce  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/protocol.md
+eac208ac1ea7f6468e0bd7d5ffa21b6d3d803f80babd60fb68234d037857d757  drive-master/14 — REFOUNDATION/22 — R0.17 — Aprofundamento dos vazios/run.log
+83cc10d44fdc7a1a88d6a92e36129e7dd425506a8c3fe8c3afddd47596421ccf  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/PVGU_R018.zip
+f8e0e82df91618d3f21f152085480c29d12b655e535894ea65dd19adbbba91bc  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/R018_relatorio.md
+181a405863c1812c6ac1d29418e9f5614fc1390350f04724fe386fc579408e93  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/centers_R16.csv
+abbd011d31d25ce4612a2a49ff57521cd4d4ac3ad4710d27e79ec137e88556cd  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/centers_R8.csv
+5b79a3c8d38772303822e5744c25682f4f4bf348acf4ff73b9345294801ce203  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/checks_R16.csv
+89e0ab274c2ddecabfc42915018414afd252de5fd2f6d79c695fd9240202a01b  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/checks_R8.csv
+3cd811006def4073b022535b8505912ab2982873d4343141b507a054f45acb07  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/e18_pilot.py
+c9fa0064691593af1ddcb3bb18e210b5ff7916aac4220d3e61130096f763cb53  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/e18b.py
+c57375f9246842232b09f28788a8323dd7161113ee2883c0de98a25fcc6fe294  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/input_audit.csv
+3a2a355903d3cbe2d99f918aa00bc0408ad6a9f215214ed1720b570171a060be  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/manifest.csv
+1495dc46cef61abedfaff29a9c79835b535317f3167fae1831f1aaa542e5f3e9  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/summary_R16.csv
+e3be93115989b39583f87bd04a77af86f008d527eaeb09279aa42ed8fb02e75c  drive-master/14 — REFOUNDATION/23 — R0.18 — Marés internas e externas/summary_R8.csv
+3eee65bdeca0b8f16842b7c5857ba0d3a73423a97ec5ca10fce001b22b65917d  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/GENESE01_relatorio.md
+f063b7cb921090213b4a8448320526d3a5a368848eae223a8e6e736e49d80775  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/checks.csv
+6f5298aa7efdf1e9d605b7f521e77928b6e0cfcbb233fe5e879c9c14cf4a5b8d  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/comparison.csv
+a914f2924eed238004f0f79a8e3fb42cd3f94518cdfff48971b5e1de90750e14  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/evolution.png
+45eb6956d0f72d4c68a56c09bb63522e1906d336c34ca6b455d1e08aa4a2f12b  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/genese01.py
+91066ec3b7f9102423f7e0d5c72b3f6ee8289ddb5de4be6e18f5f641a744158c  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/manifest.csv
+124364ce8c55bfee48495df8e45b8ee0c1ce4ccd89564b937f8aea86a76f5cd5  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/metrics.csv
+9410a90d59e5f929d24c6c6422ddc48b4c9b9c0883a90e901df9fe058632053f  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/refinement.py
+61c93e533600f6e2f9a4f7b5d4ad9b7b9b4e17d784ea1c99160f8bcfaa4ef9ca  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/run.log
+2b1d34e009ce82ec300e3c447a7fbdf98dc5547fd0cc33dc73ee3d883ae7eb24  drive-master/14 — REFOUNDATION/24 — Gênese cosmológica 01/time_refinement.csv
+7b43d811499e00e710c440d72423c7f3159913ed6ac6b3e1a337b7cf9a7c06d3  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/PVGU_MEMORIA01.zip
+53f9e93bd9f5d5b636bf32d81d656d5b78882990de9163e0a581728f8b78aa3e  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/bins.csv
+042f547cefdd7b09fbd9b448ab4237b9fa03915a9083569773d9638e536eab95  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/controls.csv
+5b1f3f3a0296b29b7d5fe33c36ed8c862f909cda6269e51936368a80d466f711  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/controls.py
+79bc0b76c8ccd5e10e8607b57da2c6eeed5c11e57b59eba750df59e464603e45  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/input_audit.csv
+6db922006c5ad6b4a8232b5ad80b8610221da7fdd67a7b3cf83c1560ad3b851f  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/manifest.csv
+0517605db17d8a7e40dba919d0d94b0023caa935dc465c6c3959c3515d931a23  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/original.csv
+f5a31c3c26fe727aeec3739d5226922b43e19b17fe2286388d901505c2f0ed45  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/original.npz
+da7498face43177c022f8a801e67df6d063a770114f46bb1ce7922e68509da1f  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/profiles.csv
+f6f27f7dc56087e34b020d429a2e8c95157edb5a74fa8a93a7af8abf2f6b9e95  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/relatorio.md
+435a3bf8c17ad0a8f9ea91c763fa00392b06a27208bf27d55a4ac550f099651b  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/reproduce.py
+76131762b81e5477ce936994a584465ad533077bd0b8dc53b2fdc217cf653158  drive-master/14 — REFOUNDATION/25 — Memória cósmica 01/spatial.csv
+fc066689c54bcc2e5f1fd856001c103233ed4441e324f336dde0392ef2a72bea  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/PVGU_MEMORIA02.zip
+efa1032a06d69a82742b60dc95f903d8c3635b90ed62e986b28c55f1817d5feb  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/bins.csv
+327f7aa2a0c1fbc76ac4066f899ec71211bae30198ad896cd7bf6fb5a5fc083f  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/diario.md
+ffbac0012ff1bc9d42d5e8224689cd2736cc98b023243ef6421a6b15449c2fd1  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/manifest.csv
+5f30f91be192c4709154ec5f95943dfd7b05dbb0549f8fdd2bde14792c9d6cf5  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/nulls.csv
+6c1c945c7253aa2492b946964f8a9297625f391c9d207b2fd007158a713a48b7  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/projection_checks.csv
+2e99580e23c6b914d0f60914923a217865d54e8e7139e66d85c8ccd78288baad  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/projection_controls.py
+f2d6c411963a436d774bed0cb22e1b77954d5c97d468c49355be04f2450abd48  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/relatorio.md
+661e77a392019a614d672d691094a4ca02e8e7212d1256470aa879d63cd882a4  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/run.log
+ffa66c35fcbf5c37d61c680f03dd6f490f053c6f14d5557c480b0c2ab377b43c  drive-master/14 — REFOUNDATION/26 — Memória cósmica 02/summary.csv
+0851b04c8a90881a33c6fc9ad929ce91d89be61517aadd525a84ee0f8b11bd2c  drive-master/14 — REFOUNDATION/28 — Gênese 02/conditional.csv
+8d96017171c431912ea09e0bbd18f8672df4762f5f01a18f0a84e710640063ac  drive-master/14 — REFOUNDATION/28 — Gênese 02/environment.txt
+4d3d9a0bf91014f6e6dfd655f339c5d0f1718e80f0e834436ecbef268d7ba79a  drive-master/14 — REFOUNDATION/28 — Gênese 02/genese02.py
+abc32d5da7eec87569570df652c896c4e5ca2e83c5180b91e5477cd511b631b1  drive-master/14 — REFOUNDATION/28 — Gênese 02/manifest.csv
+91066ec3b7f9102423f7e0d5c72b3f6ee8289ddb5de4be6e18f5f641a744158c  drive-master/14 — REFOUNDATION/28 — Gênese 02/manifest_genese01.csv
+2bc6f47c554ecbde8ab17c1cd90ffbdaba5701b1d8a3a0debe30a535876fe443  drive-master/14 — REFOUNDATION/28 — Gênese 02/memory.csv
+d9a79f491d6529c221aad1bec6c32844fb6509008fdd961d6349ed889b8e7bd6  drive-master/14 — REFOUNDATION/28 — Gênese 02/relatorio.md
+515ee4da97d394e23d5eea65c63d10aab8217ad7a352864be1a7db0e20e68e2e  drive-master/14 — REFOUNDATION/28 — Gênese 02/reproduction.csv
+0f9b2e1d287a999c007097717d1328f0d4a29b9c0535d6939e7927d457c5a11e  drive-master/14 — REFOUNDATION/29 — Gênese 03/PVGU_GENESE03.zip
+a6c0a48d612d47f155232d9635d4a07082542952233ef4333a89717ee1ca6826  drive-master/14 — REFOUNDATION/29 — Gênese 03/conditional.csv
+8d5b08635a9944de2400f3a1093c6677a71b65a0fb0e468d59cb8655a303c3e4  drive-master/14 — REFOUNDATION/29 — Gênese 03/input_audit.csv
+08a0eab61e25a4c80524fa75ac1baca6c798e4460d6a76622ecdd6c0c57d50d7  drive-master/14 — REFOUNDATION/29 — Gênese 03/manifest.csv
+b7f45abfe3916288047c60003a2fd47cf395b8735baa37b4cc36e9db5335eb16  drive-master/14 — REFOUNDATION/29 — Gênese 03/memory.csv
+25d61b032c1bea2907c02e545e0bd03003e70e62f6a27b0428095bd25e5e6418  drive-master/14 — REFOUNDATION/29 — Gênese 03/mesh_test.py
+d13e66b55e947d2722a7f8b8b1b669f7f5e89c2db8138ce2c980a160d655c98c  drive-master/14 — REFOUNDATION/29 — Gênese 03/particle_run.log
+594763a5e7cc56238ce2bba7aa84ef2fb857b9e77f9554d6ba3317bce341b0b0  drive-master/14 — REFOUNDATION/29 — Gênese 03/particle_test.py
+9c6c7efe3a005864384a883845ed84447f5c421fd740c7befe64558aeb481b7c  drive-master/14 — REFOUNDATION/29 — Gênese 03/relatorio.md
+9332810ddb7b91fa9e4cc5c098509d1499e636773787b0583bb839de4b437473  drive-master/14 — REFOUNDATION/29 — Gênese 03/run.log
+e56b733272e40d70694a6479df2a40191ac80f87606510a3e7de21e58d9bbd1b  drive-master/14 — REFOUNDATION/29 — Gênese 03/summary.csv
+aa1f7c6b4d869967b349c940e34a94c5a8daa17de618b045bce4fed541b41eed  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/PVGU_Marco42A_CPC04F4.zip
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/audit.json
+39665f003232fdd15870645b5f5cd28b32c4de52f306a5f2066b03a84d3020d6  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/cpc42a.py
+d4dfec50558e176fd44c71ce36c0451de2574727783c87543c4015272854f0cc  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/folds.csv
+2f65c708ee64724f14738aff2dbda4971b1703f30070aeb5932fb19f6f209a6f  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/input_audit.csv
+10d845b4d8183435b5869f569b8ad768a242cf45f7db069016ff085593d3e12d  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/manifest.csv
+3243bbcec81aea6ebe5b0c8716862a463f144c7e5c8cc3328cd485bc703357ed  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/protocolo.md
+7b91a963ddb23cf10687eca5c8e2956e8b9a83be2b7d53c3edb06be939968026  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/relatorio.md
+03d7ee2f7e474ddcd48fa7b8adae81c721b26bc862e4283e63891c2617e92c60  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/residual_pairs.csv
+1aea0274e97ca63bd2e63425402bdc204f1c062472848d90100d9fc558311e22  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/run.log
+b8c55e58d866de01c078e963802afe9231906e4cc68553daf211c11f9eed3431  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/status_cpc.csv
+fab89a0d060cbc5802990fd35ebdb96011dbcb5c3409c7bdabf2bb9e9b8cdfcb  drive-master/14 — REFOUNDATION/42A — CPC-04F.4 — Seleção e resíduos espaciais/summary.csv
+2eec3b41ff70208f34adb461ea4a033ae76029a74d18025932b9ffc97806dda9  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/audit42b.py
+f58b48c8f1d2c5c69c08abf8f83b08969813fafb1f7d9ddd1fe301bea4dd94b5  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/duplicates.csv
+2ee688f02c9320971d212d0c1d2ee4473393265edc99365b95cd379125b9a1f6  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/folds.csv
+f330fab142e1744055eba58e0c56b96ae38538852a602506521b339ba1763543  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/input_audit.csv
+35b92d34141e814bed70cdc668135dab4c0a2769a3867ccb3d586068d8d5e25a  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/manifest.csv
+08006557e432d28d8a868bc7e9cb9f6ec2e3bb9c4102b9840df4c9315eb5ce32  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/protocolo.md
+b2e9bba7b51ef5df50a7d7574595e0581b6f7e818bb34082066ad9432bd84271  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/run.log
+3625574976bd3fbb363a5649fa15c8223d81c19f2fe48c6589f0ebefe06a352e  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/sample.csv
+feb08b09e40fad647622a22cb802f7d869bafce59005f325d3bd6dacc6d0716f  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/status_cpc.csv
+8f61d00ad8e23bce07b861e062ff3c572fd61930cf4ea11dfb75ca7315e6385e  drive-master/14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/summary.csv
+9f4a7a40dd9b1a9f55e61d5367baed983629c6283a099973da9dd176cd28d9d5  drive-master/15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/manifesto_borg02.csv
+6b3a6101f3076823445031a9a1d57c559c35ffe3f52d0b7e99546952d9b26378  drive-master/15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/manifesto_borg_sha256.csv
+8c02b69b921c1d5058d424f11e0b6937707832db98f578185eb3ffc44074b40d  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/Texto colado(5).txt
+1d5d910a611338d47f31beddb792729240ab490afaf8e022b2f5677c87f37ad5  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/Texto colado(6).txt
+f8e323d92e7b257ca97dbffb6ab0ba7ddb38f4ea5ad2b9b385c81c92b21ea126  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/borg_sdss_tweb.ipynb.txt
+6faefa2cf24a1b14350e89bd2346c46483b6fab5ee6307f4c54d0b6ed1db8fc2  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/01 — T-web Intake/run.txt
+5ef745c3324f8d83a24ad3d45a61a62dc1592ede839b857abf9b615b71d59328  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/01 — T-web Intake/tweb_summary.csv
+53a1755410a818264ca9488d26c81a691abcab8a9b95e323df5e722a2ec90f3b  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/checks.csv
+adf7b4689a5aabf7b843c01e4ab5d86390716feef439005d521aeeaf77847452  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/conditional.csv
+772ea8c4adc61a5aa9fe708e670582cb9237cad37f14e27e2abb4c419bb90540  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/environments.csv
+5c2e3e2fa9f1441719ba61d672759708bc92d551b240d4edfc83613c19842196  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/octants.csv
+1b44138d50ceb5e231ac5e0bb9ba2916d10e9dc311158cd2a4d6c15c2e6d0475  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/run.txt
+d3ba8fcd992d937d83cd0938c590e358029e6ad3ccd77bfac4c8f0454b1d2da9  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/BORG02_relatorio.md
+925a38c9bfeff310eeac6ea707255b8eb05ace0cdf59a403cba25406b3426e02  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/catalog_hashes.csv
+489074b55f9bba816a069944a591882cc4fdf11fd1f6478b206734c23b4610f0  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_checks.csv
+330bfc8285362be1e010eb3c2c1ffcfa4e8c5327191d34ea1571b3681581dd4f  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_conditional.csv
+43ec02c4a877a1f0c8f51a861941588788715e132fcb8fb0f2349d89ae795e4b  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_diagnostics.csv
+95eff1eabc9e9d4e3473d9d8633a8165b45a5bebebd760502a27f9d08c9d03bc  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_environments.csv
+58facabd1f28837c3fabaa4c11675ddb814a25dd2c00ff8d8acf6ed08a10c9aa  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_run.txt
+f33cb737ba7b5f55fb3fdb7a08a9e943626ebb60a865b4fddb7dedb26ece9445  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/void_catalogs.csv
+256fe78e1fcdc7a5d8672c97ae4c10a15203eb89376e79f5ac523498649fa814  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/void_run.txt
+a069b6db113fb2c6e7adf9499814a05f01adf77ebcd94cfb3e8ba66255c69fd9  drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/README_BORG.md
+894237751a372e365f263e363158a779543fe1ccfd79d2f739eeeffe30447453  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/CF4_01.md
+fb6746598911b5150e37a47d0f737f6012cc8613a392e8ae1e47fa12759e6299  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/conditional.csv
+1bc3ab22ee8062dcd1ed87ea6ebd24ba349d0e81b465743fcf0cacdb8fe58e9d  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/density_diagnostics.csv
+aeea348ad31c5776091564c209834136f9a242a184e6c6baef8dab44b120498b  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/manifest.csv
+4b037f3d1481178fea4583097679670cdbb0d68e1b91f8d7558e45657e32734a  drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/velocity_order_diagnostic.csv
+211313c79a6bab2b0c65267e3d9040b50b582caed36aa18512bdd100debab785  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/HFF01_relatorio.md
+326ec3bd677e6d47dd45e742d5638b89ea69bf885ca6bb228ded326e7a4a77f2  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/block_summary.csv
+a7f3d1ee3216f5fb776c146bd0e37f8ca0ff36cfc7807b45dab00dd322232e18  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/checks.csv
+be5bb9c41a272ecb1555b3b487f332ecbe4b8ad8e2ddb18ffbd9eaccf66cdc52  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/coherence.csv
+e6432e3a715de223276e0d60c9408085690cc945892391d3b7b0e65b6ff2a1e1  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/conditional.csv
+f1759546b41735d76e78359a90a0161119d821d7d67d320c8529bbd3ae561ecc  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/manifest.csv
+d0ef265a2168620990d2dc1ccfff6562039ae68fb241c959cdddc973628c1176  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/optical_native.csv
+8130fef7a9d5c6aa50b1a0efece832689cbeb28d3f5e39e9fd9a9b32de719565  drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/run.txt
+7a2352e99835184aca00325520ef35373c8ded318814e1640c04d78d458b78c0  drive-master/refoundation/27 — Mathematical Core 1.0/Mathematical_Core_1.0.md
+61a0492e56cc99606677771679bf16e96f8975afb060eb2df30f674d323125fa  drive-master/refoundation/27 — Mathematical Core 1.0/checks.csv
+27a9b814098a10d18c9642012f2e8c07ecec5375928de28df7c04c68f63cee09  drive-master/refoundation/27 — Mathematical Core 1.0/diario.md
+1f32d0992b8147512208526c35d0cae35bc602daf12b7ef80d27662ed771cee5  drive-master/refoundation/27 — Mathematical Core 1.0/manifest.csv
+ff24d2af5d567ad660184ca112b0a6804aeed44902fd408e0eb999e1dbcb3c79  drive-master/refoundation/27 — Mathematical Core 1.0/verify_core.py
+96727fa58519e73d0a6d7cd248a073680f44a927bea7875b75a44e5172dc7fa0  drive-master/refoundation/30 — Saneamento 01 CPC-03/cpc03.py
+b2717cc784cc0a68419a0a67e2773909c99141a3ae97452c964df2785cda1a5c  drive-master/refoundation/30 — Saneamento 01 CPC-03/input_audit.csv
+a2411a34bc270e7eb7125f128b75954a319e52f0095248d9117b5b0c0f5e95d7  drive-master/refoundation/30 — Saneamento 01 CPC-03/landmarks.csv
+1aa9e6e97506e368c393c42cde6e59af7107232704d4f2e2b2a29e59fe27a1f4  drive-master/refoundation/30 — Saneamento 01 CPC-03/landmarks_input.csv
+2a7ef1658623cade5486ad630bffe56730b22223ff8cab3eb1c7be00d3eed67b  drive-master/refoundation/30 — Saneamento 01 CPC-03/manifest.csv
+a62a489b7008dc023eab3f982c3772d0dc9638e7eb25a5001dda0bde6fdc97b8  drive-master/refoundation/30 — Saneamento 01 CPC-03/paired.csv
+db9812f135b69474362bdf51dbae432a5956064d7b3e318e7dacb6161734631a  drive-master/refoundation/30 — Saneamento 01 CPC-03/protocol.md
+cf62984704ab42814dbb555f36254ea9eaf24117c83d8322acd0eae72c612529  drive-master/refoundation/30 — Saneamento 01 CPC-03/relatorio.md
+fccb7bba18daf11830216917608a5c0cbc25f54a094796498f0fd86966a048fc  drive-master/refoundation/30 — Saneamento 01 CPC-03/rotation.csv
+4acadfc94dfa1e2d82161298ef9d6995a816521b40c00ca35a956bcdb73f37fc  drive-master/refoundation/31 — Saneamento 02 CPC-04/PVGU_CPC04A_EDD_v2.ipynb
+aa58866d2a04e05d4219870b928dad5a40cff97e924bba2fc90673fa7b8feb39  drive-master/refoundation/31 — Saneamento 02 CPC-04/audit.json
+ea816d2a4082cf6b52ec29560090c5b0ae7bfcf84c6b3bf35b36dd19ef472f87  drive-master/refoundation/31 — Saneamento 02 CPC-04/audit_cf4.py
+5b8118b900d6c199770f39f37acb066502b0f83421fe8672911fb18b3880b6b2  drive-master/refoundation/31 — Saneamento 02 CPC-04/manifest.csv
+32a548b9543ee2ca39950d6f6eb0fa205eadab799a3ec60a6cc56e20d194a024  drive-master/refoundation/31 — Saneamento 02 CPC-04/relatorio.md
+18a87020953ff0cc9e3f281b61d3bcf6e946f697630153544230e07f496e7913  drive-master/refoundation/31 — Saneamento 02 CPC-04/run.log
+0ca00fd9beab121f39c5700cf6e9f0d2af466e1fbe9beab1c22ae8283ecf5961  drive-master/refoundation/31 — Saneamento 02 CPC-04/shells.csv
+0771e40e5d36170b4104143075853c9c97e25cdf28e9e5925ff402b9ad93905c  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/audit_cinematic.py
+d5494cbde678ca2f0d9430c03b67c0f402727d943fa08d23f0698c1bad2c5c17  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/comparisons.csv
+f04e8a8243b78636dc5bcdd6e7af9994a0eecd69cdd9db5c0ddcdfde23c0eb98  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/ds_outliers.csv
+86ab369b67cdcf957abb1a8c67d621b24f5d33b8e9483604d561c927c565c5b2  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/manifest.csv
+48727fbc9bb556c1d25be7d1454f5238540f23d3fa7a0b3f80886e4c802f6d2b  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/relatorio.md
+c22d038f0694b2f2d1e2c2f473b77052cff1f57eff23a5a288d59271f439cb37  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/run.log
+170dc7d11cbb97859220bd63f340f202295525ac0ae050a409f3e96d4fb321e0  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/summary.json
+fab22efae0ee9883189f02ec69397dcda53b72be3c75d780f77d007f56ac4f2b  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/table4_compare.csv
+a6f426ab24aac5aa537b5a6bac74c37a81c86f2b8c08936d41ea67ea61390f17  drive-master/refoundation/32 — Saneamento 03 CPC-04C.1/wf_outliers.csv
+c3171b70bf8bdcbf1a8454e7ac95b8c9960ce8ebe12a9279ef741d8ae7b327d5  drive-master/refoundation/33 — Saneamento 04 CPC-04D/audit.json
+ddbec26538525f6264349cfe5348494a2668081ddb65e15f5b2e97efcd6d3b31  drive-master/refoundation/33 — Saneamento 04 CPC-04D/cpc04d.py
+99dc8ce5bca69bdbb8fdf24207f4e5ba64c75a4c094460e33a43c222904ec42e  drive-master/refoundation/33 — Saneamento 04 CPC-04D/fits.csv
+3631f1b0088f59b2229fbc39bf4d7acf3c921d7518a7bc58b3b929e9779d1f6d  drive-master/refoundation/33 — Saneamento 04 CPC-04D/folds.csv
+35a4b2ae210fc6c08407b97e7f74dda0e48e8e75a844de7db9e8a8b83c3a2d7a  drive-master/refoundation/33 — Saneamento 04 CPC-04D/manifest.csv
+bbc5e93c416186c6444240a55635113c68e300e79c259abde4467bd28ac1b973  drive-master/refoundation/33 — Saneamento 04 CPC-04D/observables.csv
+c76eef884034355e1b652e6423b01a5c7d5ed9643c848c68601cf3b97c28fc33  drive-master/refoundation/33 — Saneamento 04 CPC-04D/protocolo.md
+559a1b8506d1e92098f20421e877cd50506bf6b7e1f059730921dd2f233ff5f0  drive-master/refoundation/33 — Saneamento 04 CPC-04D/relatorio.md
+9079ff23617c9d6a8c8b31823fd6f9df25ac6f160f5bc4e884e157d66bae5099  drive-master/refoundation/33 — Saneamento 04 CPC-04D/run.log
+ba6898feb494ecd4e04dc345c3de0293972c28815d9838123d164d70e8ea1c83  drive-master/refoundation/33 — Saneamento 04 CPC-04D/summary.csv
+d329cddc19523bc468dcc9eac2c4a100b47998bb56496f881ab7c38e69e7f9ce  drive-master/refoundation/34 — Auditoria consolidada CPC/manifest.csv
+d55696c30323a519472b9f92f838736bc4bcfe41833b73c2ba674e4ea97b917c  drive-master/refoundation/34 — Auditoria consolidada CPC/matriz_cpc.csv
+e863c32a070f9b9b8b4a91cd056f3a9d26453c4d13cd4bdefa05ba49c963932b  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/cpc0102.py
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/exitcode
+6d7904777bed575c4fc4481d13598a036ebc3d873ea6eafc152a63be615ef684  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/final_epochs.csv
+45eb6956d0f72d4c68a56c09bb63522e1906d336c34ca6b455d1e08aa4a2f12b  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/genese01.py
+4d3d9a0bf91014f6e6dfd655f339c5d0f1718e80f0e834436ecbef268d7ba79a  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/genese02.py
+32e249505e2875804fddf45c8e0a1b96124e252f31f507f1dd2aefaa8ea35afa  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/linear_volume.csv
+d01054bf23fe834d06c261499571d92cbb2a7cf329a2f8bbb31e23262276507f  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/linear_volume.py
+96f82da87ac02e47922d21473e5b476a846c36ee25d2ac4ac6793f8f011915a5  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/manifest.csv
+594763a5e7cc56238ce2bba7aa84ef2fb857b9e77f9554d6ba3317bce341b0b0  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/particle_test.py
+24ca6c990e49091f8095e2a34fdb0ecf0df6f958afe3fbc046d083a70d211513  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/protocolo.md
+e53a456263fd142c9e2175495400db9375e1aedfffcb63c2b90dac9592bb1bb5  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/relatorio.md
+f89593ff1d2b094eb317d4750be29775b351d513869acfe66db90b3c18c20c27  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/results.csv
+84c3de7e3d8bf1852880e3ce2e7497dcd91a2cdd2c1d47c2671ab27edb89c28e  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/run.log
+d51075b71a256221d3ae0c011da4fd5f71b46c9fad8a0e2343046e37d445d24c  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/summarize.py
+4d610e97b15d60109831c9fa004860fd57736caa1cd5509d17c240fbba1c8813  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/triagem.csv
+9e296ce5a5b9d23012b585a68cb349a5fc94aa325169a3ac5afd8e07c2dd6c27  drive-master/refoundation/35 — CPC-01 e CPC-02 — Convergência/volume_summary.csv
+d95b9e9bd8b2bd3c8f6cbde601c0d1906c89de25effd9cc564278b391cc94e40  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/extensao600.md
+50101c24e60cffffe9c91552a23dee23c63b754fbe6500b4d85fd0f944579399  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/finalize36.py
+e76723f237286a2673d923dc49e98a4e198c1ade2eb8484b31b284d0cd95d691  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/linear36.py
+46a3557baa957fdbe36d557609f83ca799bf5f1cce778d840b537a577c5fb2d5  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/linear_volume.csv
+1925c43656d9852a7b1dd88440fe5cbabee24b27d6b9b1a223adf6c8dbdd1f76  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/manifest.csv
+1ceb7fb0bb610c8909120d108ffaa363605abffbd225f00d33ab6145ca7876f1  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/marco36.py
+bbb48e4c80f48267df2f66b0741760400321c1e13c783b41b2002caae3ff5199  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/pair36.py
+fab352ef2752e886d33226bb7acc0502d6659f02a71b7a1c41b14616db0873db  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/pair_linear.csv
+b9aa0cf33f2a78d3402fa7a8ec37c79314d222691ec49b63268f2f152c0e421a  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/protocolo.md
+1efcf5d3ba2681f022bd573cd5fa2c460d6103268bc215de21d71a27574e9b7c  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/relatorio.md
+a620aa9eb168e43a048a84ea00b1cb17b80c967ce3b21b7bc985ad0f587725fa  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/results.csv
+76e814bd40bfebe4127c232da15ed12f97856369321f5863a83b03b5481c87ce  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/run.log
+40529387eef829abbfa091765856ff82eff31ec3f0f5010c41e5accba96e1305  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/status_cpc.csv
+2c9908c13eabca410443a1e074243cd45d678458bce0bb77e8e11a34f022fb14  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/summarize36.py
+df4ccad8d3b56f6b427860b418878759ecceb68643a37ccaf0949ba1f580291e  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/triagem.csv
+2e284313206a5f13c1e4c175c9da1666d25eee5be5ed1fab53ec860c104cf486  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/volume600.log
+77c9ee7e1897380e0bb7a3222803cd9906c5ac3b4aa2227eb13e2b33b436661e  drive-master/refoundation/36 — CPC-01C-D e CPC-02B-C — Saneamento/volume600.py
+5dacde989d6e796912bd1f3a8612cee4494d00c001d7a3478a532293b7a0e7ed  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/REPRODUCAO.md
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/audit.json
+f3de396cb69d6fe41635e9774b44635d884c63f5de41cfa03830b6f66e0af177  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/comparacao_volumes.csv
+05ea07f75ce80b977da504e2edab97bfac38f1dd5a29d8eebe3037e3839b1d5e  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/dispersao_entre_sementes.csv
+1263df2ce5b65f02d365b4068d9d0aa85d7e6424839dd2190d9d28529cbd93f7  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/input_audit.csv
+7b42318e8ee1e68e4f81edde47fad311059dcd2a0fb3daf540107b6ea1cad5fc  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/manifest.csv
+15391da759364d9bfcef865da94e5c898a140c36ff8c93c981521bcf2da82507  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/protocolo.md
+ba709d0eb670eda911c790f2ddb9b2a9a02497055f3478bccf8a3ca9e6ab414d  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/relatorio.md
+8640369653088821b7e3341adf805aed57f69dfcbb76267fdc59a5dfa9c34afd  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/results.csv
+053a34ee738b9fd41d65ccd1ff3651d49762c9f847451540cc6201633e8e7c75  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/run31.log
+add38f763acb4394f2222e30783f07e4cdcd338f015a7162dcf4e83b838dc6c1  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/run32.log
+1fc2c02229f16ee2bcb554dd7a10952220140c5b211f1729fa42f8a32c2e14f0  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/run37.py
+4a9ba0feceff16c25438bc1956f9f5089e7577b163c9c4e78207418caaf77e6a  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/status_cpc.csv
+8cbb0874d1c29ee207dffb32002c9ce5408b8b598b291d6ac0592cf65c21fbb0  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/summarize37.py
+7168b888a878ce62f6f5f3d2980038000b85ba6af80ba78435d3012cb3f707e2  drive-master/refoundation/37 — CPC-02 — Convergência volumétrica/triagem.csv
+5b30280a0c80db41642f3d55cccc7c6396b4b7cf9db440ae1e2081246b6c242b  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/anchor_geometry.csv
+c770aeec97da8a0472d15b235aa3a3a7ab304931f14206b20aa3a57b85f9fb49  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/anchor_tests.csv
+d351425f9f8666658230a877117e47a878e6ef68f14704fbd235d0b9b187d11e  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/anchors.csv
+84ab39140a9ef8b71a78d3731a410ec71fb9b76e79848bbe03bdfbe8c5df477b  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/audit38.py
+8933f5aa8e651f79ff3b6ce0df4cf326217f9d29dfc0ec63c43c5ad0d177ba83  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/catalog38.py
+aed189dff0e5c5c0851308e74553fffde37d745792c5d0658407f9769920b7bb  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/catalog_control.csv
+46ba3269502890bdef0451fecef1d2b368a7333c2407274fe67bb3ca8bea5af6  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/divergence.csv
+9ab7be84c7fe6ae7bde568871b002ecddf30d735f5c3afabdf1b12477e97ca66  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/input_audit.csv
+312875aa31fc43a214225e44a7dccfd9632cda6ef780e97e831cefca5dd5a7c4  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/landmarks38.py
+f7484e1cc3d2a0b729e11ad82a78a65460f077c674aace24229718f5292688ad  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/landmarks_recheck.csv
+73db992964488444a832e83416442325b8a96709f68debaabddf2b009793cb39  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/manifest.csv
+25a767a8a65eda0dd59d724a07423ad5953cdd61479494a8c9ec1d6cace636a7  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/protocolo.md
+9508d59c0ac877152e6cdb80197d87d3c3275086353d15139647ab0483bae0bf  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/relatorio.md
+b49b9d1387fb55ac6e2ba80d36927951e0d1eccef6ae1e4b62f7a5e9e61c2472  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/run.log
+dd34a59141ab8fbe17c46310688a7ed4d52b2aa7da2686e2ef46a0afc6d9b1a6  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/status_cpc.csv
+da3ebbd1152df65c4d717e7b3c90b5d121836dc279fc885078c842becf558c9d  drive-master/refoundation/38 — CPC-03 — Revisão geométrica CF4/summary.csv
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/audit.json
+ed3f0a4041924dbd6661cc9f7b225024d8b1d3fef5bfaf2469bcfa4ef58555dc  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/blocks.csv
+74442870ce54a80af755df2305a9ea1bbd6e82de704a04c21f75cd9704d4c243  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/cpc39.py
+04cd4a5fa6a0ee992ce934341956f849c54a234885b13229be3102c1975afdaf  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/input_audit.csv
+957ebe48eb04797481d564cc33b0772899f998e355455e53fab24fe903c21547  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/landmarks.csv
+85121b9943999658633ce16e3b0a13f520faecb3353c36093a811955ea310c3f  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/manifest.csv
+c0bd07128d8a7db20c9b387b4729d2b7caae85735040f6cee19a1a9dc3632dad  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/paired.csv
+caade1693fc4c54274894d8b3bd776869cf500a6e2ed26e3831f5eb3fe9c9ae8  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/protocolo.md
+d215cb27f083cc5f2256dbc2eb785acf771e52cf92b4bc2d83a98aa0211aff19  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/relatorio.md
+7830cf6ad07815e1b03c5259a6ed3717f26c5581f17fe49411406113914174d7  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/reproduction.csv
+2aec5002243c613ffa5ef638a5b17d0930c034e52016b77d17864ab4abb49b53  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/run.log
+880bd339ce9fb501bff1bd293fd0a4c3d0d84fec4847057a324e405dd640dbc6  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/status_cpc.csv
+a29e9c1d7b8aa78ee63d75cdaf7f6da5d2e79df275442f4ea5aa08f4a96c6f36  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/tensor.csv
+68258c336509e10a8fba250306093a4723610c7709748982628614cd1df5b427  drive-master/refoundation/39 — CPC-03C — Correspondência tridimensional/tensor_checks.csv
+2ee38669a230c35fbadd642180fab73959b1bbd4e7fbd88dcfd96c14984161f2  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/block_dispersion.csv
+cb903b9084d68e37e916211b296d0f7c8b6de0b8fe394a171e84d2e87214527b  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/checks.csv
+cbb9d302f13d6271cf50916a1aaeac8988131c0e2ae1cfb427e7f331d2d9ae6c  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/cpc40.py
+9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/exitcode
+60dfca27b54913364e57f87c3bd9562b5ad2f54bbbcf75ff9b58cf59616246d1  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/folds.csv
+ce8a0cf0b96226c7c6e498d8ebf8c8af6f68be8bf83097f375594a613c9f3092  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/input_audit.csv
+f376a91334720f903d5822b27413d021eb1a7736a4403eb059a00474d7315a04  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/manifest.csv
+7da72bf5c99b55a89707ca92036aa10c2eb0533a57be2c1c2ef69d2765fdd66a  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/observables.csv
+5a0e88326e72b3a402cc1564754ececec75547b327fb0c74a46ffb8b216daee0  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/protocolo.md
+0001ffc3d0ef58ac0373cfba2f9ed977498cdfa4d248ac08367b57a7fd7a6c97  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/relatorio.md
+bcaa188e78a0dd3a28ef516efd302bc6f5a6dd8f24479595c97fbca54a28760e  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/run.log
+5fc9fb9d170d9a7dec0b2047aa15d50bc19a85e51602db9fe02c8b56ce74f09d  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/skips.csv
+20fc8d940e585fb37bd288864507b7a8dbab310b8b7d898466d7ccbabc3f1d93  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/status_cpc.csv
+9ee12687e1aa3bf89231eb4ffa5c299ccfab8cfdc94e2efd50977b681a7064b8  drive-master/refoundation/40 — CPC-04E — Previsão cruzada convencional/summary.csv
+fbbdb289362e263d0eeb0cb27b7102d6c6512f023204719e943eea364980c632  drive-master/refoundation/41 — CPC-04F — Covariância e independência/PVGU_CPC04F_EDD_methods.ipynb
+96f543bdc672c41ad9cba771d97ee5153b817b978d449025ae04b1b0e561bbfd  drive-master/refoundation/41 — CPC-04F — Covariância e independência/audit.json
+a6bb882394f9a6831e35a10b9535319f0e364ea9263e1b58fbb62bae00c8b9da  drive-master/refoundation/41 — CPC-04F — Covariância e independência/cpc41.py
+dbbc6f6b13bb75c5e924344bd75b89489e475f15d396d05fa26d08430f327837  drive-master/refoundation/41 — CPC-04F — Covariância e independência/error_strata.csv
+ef3a8687ce3749724e74a06269dd196f2d5f79c5e0695a5ae7d8c3bbf28785da  drive-master/refoundation/41 — CPC-04F — Covariância e independência/folds.csv
+7c0c4527fb7737f7b0cb748158ff02209d0ad7d58ae448e1a8e9295c2cf1eb3c  drive-master/refoundation/41 — CPC-04F — Covariância e independência/input_audit.csv
+eab6423ef701811659389583b3d19b17b4c4919a7d84fa53f1d35bcad7ccc0e7  drive-master/refoundation/41 — CPC-04F — Covariância e independência/manifest.csv
+eafc915310a7ae2d96e8368b14d7127a6162b544108e20a681ada62dfbc8a36d  drive-master/refoundation/41 — CPC-04F — Covariância e independência/oof_diagonal.csv
+660a19aabde389fbe30c9448a5ed62c8cf20913f81dc47cad63988c1340cc523  drive-master/refoundation/41 — CPC-04F — Covariância e independência/protocolo.md
+4c98bab6bc5c007e8d21b87c00261874c6b46f5fbe595e6e8c16271ebce095e9  drive-master/refoundation/41 — CPC-04F — Covariância e independência/relatorio.md
+3544a6c5c4053b44918a3b1c4b1ab8d5a9af0dff194aa0cfcec9e4d7c56dfa62  drive-master/refoundation/41 — CPC-04F — Covariância e independência/run.log
+69268b6146aab190d19ad9f01ae6159af50e3b16b0db83a06ce6a1e5dcae2137  drive-master/refoundation/41 — CPC-04F — Covariância e independência/status_cpc.csv
+84a9c59da43935a8bb2e3023ece193d7fb5e16aa09223582381361f032e7e3a4  drive-master/refoundation/41 — CPC-04F — Covariância e independência/summary.csv
+6c72de93649dc059b7fb578db53a5dc15ceca83db47197bac687fd2eb690bf16  drive-master/refoundation/43 — Revisão integral da trajetória/audit43.py
+03fee646faa8a5967f598b57596b4341c475170138077c4314eca659e6aaa778  drive-master/refoundation/43 — Revisão integral da trajetória/auditoria_pacotes.csv
+e93130441ca33b4a9eb1ca479ec201a476c71af38e77c434c8b3b486062c558c  drive-master/refoundation/43 — Revisão integral da trajetória/manifest.csv
+4e018586938cab300f27b9f464b35691df8673fe7a4712861294448f28168cb8  drive-master/refoundation/43 — Revisão integral da trajetória/matriz_cpc.csv
+15c13219509bc7548e4551d04328e2ab7eed847d7c3c77799a73a6e01a4fbde8  drive-master/refoundation/43 — Revisão integral da trajetória/relatorio.md
+cdced04384849966e1ca6593809e7723b35e92277b4179e14dd26961bbfbb69a  drive-master/refoundation/43 — Revisão integral da trajetória/run.log
+2deee0a24888f070b1fb3ae40688d35ce1521dd31459fda9a8d687d11c52f164  drive-master/refoundation/44 — Auditoria dos notebooks históricos/audit44.py
+b703cfe32672cd15b053a635bd88bcf1a9b0a24f80ab351159f763d082731307  drive-master/refoundation/44 — Auditoria dos notebooks históricos/indice_celulas.csv
+733a47c5b44aa04ee97be4350b21e0c16288dc2071134a374ae03975a8c2bf45  drive-master/refoundation/44 — Auditoria dos notebooks históricos/manifest.csv
+9a1882d3103db5b985bd184c05f76117d0961e4e9d6434882e199cb449eb19f3  drive-master/refoundation/44 — Auditoria dos notebooks históricos/parentesco_codigo.csv
+291c49207435be5a0b8cf459f515f5defeb2dc8213f92a12cf480367d3650bbf  drive-master/refoundation/44 — Auditoria dos notebooks históricos/protocolo.md
+857ae4a7fb2b2ace0402d3bb1e467168bcc96c319b3df95353b587190de4e951  drive-master/refoundation/44 — Auditoria dos notebooks históricos/run.log
+6d4b0ea62839963c6eb367c00d390872f5c409bef5271510afa1bd5fc5dc9db1  drive-master/refoundation/45 — Confronto histórico e diretriz científica/audit45.py
+8b7b0f1a2648ed85bac43f2e098c0552cd6b4237c37faa20aeaebf924d017fab  drive-master/refoundation/45 — Confronto histórico e diretriz científica/confronto.csv
+eee3021117346cf8a0d5bb8cd0b10f8e4bfa21404a4cc431a7670219a36231d0  drive-master/refoundation/45 — Confronto histórico e diretriz científica/input_audit.csv
+4a81d7da1be88d219eebf5933ec5de1deaec0f45e20ecd24605194c648050321  drive-master/refoundation/45 — Confronto histórico e diretriz científica/manifest.csv
+803d285aeb172c447d10b519f50ecced55c9c4d73a8505726f61cbf7f99dd245  drive-master/refoundation/45 — Confronto histórico e diretriz científica/protocolo.md
+97afe46deaa425a3d1ddf71dd748802220ff909bd860a42b107a8e0e43490776  drive-master/refoundation/45 — Confronto histórico e diretriz científica/relatorio.md
+9dbb1cef5ecc4fa1e1779bb2bf1d74bd98bae5991fa07fbb38adc9cca141aadc  drive-master/refoundation/45 — Confronto histórico e diretriz científica/run.log
+9c4a5ce345a53f5e99ed39609f04b92886c09f640ca74759978fa5e67bacea5f  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/core.js
+ed8abf9cbaee91d3c125ea235c11e0d7a99eb3febee57817d48e5ddc30257150  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/manifest.csv
+fa76b8d228c191112ae8a540180c51ae5578abadc9134167f311ed69c84b9884  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/test_browser.py
+a16a32a2c0cb86f846371082f9184faf07b5ce1348acd484d0ccaabe9d870c43  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/test_core.js
+15efa3b0183d879202ff31807622c9ec384857eeb8e8606629fa7c4b1f8f9c70  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/tests.log
+5a976a958dfd87f655b5d6c0f268e3b60fe6e27eaf00692b422196633cd2ca2a  drive-master/refoundation/46A — PVGU Studio — Blogger Edition/ui.js
+30bd1e20c91ba23482030de71a1f28c4caeb5025999a93db6488f177fb8e0eeb  EXCLUIDOS-MANIFESTO.csv
+d82b6d27c8f2ad42c36b7362db519ed734def2a9e9dd9308584d1dc5bd7ae8f1  MANIFESTO-PACOTE.csv
+41c005cae637b4869b7c900b9d54db3fa1f3063818b456d9f7466924602ce02c  PR-BODY.md
+1a7e6e023f6e9dfed05b8b89c67dbaf2d75984dfda7746992e3d3a5095e4635e  README-INDICE.md
+a029a5aba3eddd0b0e79e4cea8a644edbf25787ea92169ef5accd0011e0ebfd3  VARREDURA-SEGREDOS.json
