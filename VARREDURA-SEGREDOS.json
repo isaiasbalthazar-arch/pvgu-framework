@@ -1,11 +1,7 @@
 {
-  "files_scanned": 65,
-  "findings": [
-    {
-      "path": "drive-master/refoundation/41 — CPC-04F — Covariância e independência/cpc41.py",
-      "type": "email",
-      "match": "-a.T@np.linalg.solve"
-    }
-  ],
-  "note": "email findings, if any, are matrix-code false positives; no real email/secret/custody/drive link in included files"
+ "arquivos_incluidos": 20,
+ "excluidos_manifesto": 1,
+ "achados_reais": 0,
+ "excluidos_por_varredura": [],
+ "nota": "sem custódia, segredos, e-mails ou IDs/links privados do Drive nos incluídos"
 }

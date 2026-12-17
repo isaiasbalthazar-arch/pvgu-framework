@@ -1,25 +1,2 @@
-source_path,size,sha256,reason
-31 — Saneamento 02 CPC-04/PVGU_CPC04_Saneamento02.zip,3498000,7484d1d2c5a4e7d490e165b2f892aff324950e0854a6791e73948cc7661b7591,"ZIP contêiner do módulo; conteúdo representado arquivo a arquivo ou neste manifesto, sem duplicar o contêiner"
-31 — Saneamento 02 CPC-04/derived.csv,7449592,6193d2ff548c0a5e69bfb77267e9723be7be8ffd814832ffc1750e9645ca6a5a,Dado derivado pesado; somente manifesto/hash/proveniência neste pacote (hash confere com manifest.csv do módulo)
-32 — Saneamento 03 CPC-04C.1/PVGU_CPC04C1_Saneamento03.zip,3486516,fab10b17237295bb47c849c7998826765ed9fca4c46a30e27b520e7b9287fe32,"ZIP contêiner do módulo; conteúdo representado arquivo a arquivo ou neste manifesto, sem duplicar o contêiner"
-32 — Saneamento 03 CPC-04C.1/derived.csv,8376093,fafa32d2193cd0b7053c94aa1bec119abbb47c56aac8c0c85b147d8797fdbec0,Dado derivado pesado; somente manifesto/hash/proveniência neste pacote (hash confere com manifest.csv do módulo)
-33 — Saneamento 04 CPC-04D/PVGU_CPC04D_Saneamento04.zip,1084705,3e2751005d1fea95037e237c4574a0a81abebe3cda915c0fc31afc00e1d6f40e,"ZIP contêiner do módulo; conteúdo representado arquivo a arquivo ou neste manifesto, sem duplicar o contêiner"
-40 — CPC-04E — Previsão cruzada convencional/PVGU_Marco40_CPC04E.zip,757907,999b453da4aeaa4195caa3a8d4d6b43a864d35daa4d9ac02952b88ba5b94775e,"ZIP contêiner do módulo; conteúdo representado arquivo a arquivo ou neste manifesto, sem duplicar o contêiner"
-41 — CPC-04F — Covariância e independência/PVGU_Marco41_CPC04F.zip,700805,2b6e5df6e672313e1c601c565338f65b44a619b7dfbcc04753b08fcb96e53013,"ZIP contêiner do módulo; conteúdo representado arquivo a arquivo ou neste manifesto, sem duplicar o contêiner"
-44 — Auditoria dos notebooks históricos/PVGU_Marco44_Auditoria_Historica.zip,413780,e8f8d149f8ce179c6d5e9b555718cf12d94f444d56de1b67400c246deac87a6e,"ZIP contêiner do módulo; conteúdo representado arquivo a arquivo ou neste manifesto, sem duplicar o contêiner"
-44 — Auditoria dos notebooks históricos/catalogo_comentado.md,33995,1ee422ab8db98285c76e0e8a20c34b36bdfdf3fac77d274ffb1a402c867c7d2c,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-44 — Auditoria dos notebooks históricos/grupos_com_fontes.csv,14227,bcd59b8006b053ce0680330e02845698a75ba65f9093cf75aa3515ae3089cacb,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-44 — Auditoria dos notebooks históricos/inventario_com_fontes.csv,41405,b9cedebc6df390cb620a9a97a4406f0029285d85d2675dfa814b5b74718ef99b,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-44 — Auditoria dos notebooks históricos/matriz_analitica.csv,26623,2f623ea557e2969b6896017740b33de7b1032488027340229f749b39be5fe3b7,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-44 — Auditoria dos notebooks históricos/relatorio.md,11175,2e08bb188d819ee30168f2b4ba1f5203746d92a64f6c0effefecde775813ea95,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-44 — Auditoria dos notebooks históricos/source_map.py,8312,c582685bf841dddd9e10e324dd316630ed99e75a26f04017fdbb53a7bfe47eea,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-46A — PVGU Studio — Blogger Edition/PVGU_Studio_Blogger_v0.1.0.zip,1210697,6a81e6dd1acbf525321e0e9342190c2cd251879404b8e6cd037acde04169e443,"ZIP contêiner do módulo; conteúdo representado arquivo a arquivo ou neste manifesto, sem duplicar o contêiner"
-46A — PVGU Studio — Blogger Edition/PVGU_Studio_Blogger.txt,38253,36d47a75178c62ca22a23f90b89f4fe7ac3e36906bc3232f90383a2705432870,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-46A — PVGU Studio — Blogger Edition/PVGU_Studio_Previa.html,38498,2be50cd650c4e536e1d4de714f99d8b868fdedb760ac7a5ffa64ebf0eca5a905,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-46A — PVGU Studio — Blogger Edition/README.md,3812,0b407daedecfa0335e2ec562645e9ff7d32fbc3fd668cf0a97edf3174658e7d8,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-46A — PVGU Studio — Blogger Edition/PVGU_Studio_Blogger.html,38253,36d47a75178c62ca22a23f90b89f4fe7ac3e36906bc3232f90383a2705432870,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-46A — PVGU Studio — Blogger Edition/build.py,24750,fbb04f49e07b6e1a71b0e7a6d52dcc4d5e5bac47301edcc79b32575bc4ad4c66,Contém links/IDs do Drive; somente manifesto/hash neste pacote
-46A — PVGU Studio — Blogger Edition/preview_desktop.png,525733,ee41d814d2deb0b1e8e0b82105aa255dc488976a8fa8485b464268bf84e4ec66,Mídia de prévia; somente manifesto/hash neste pacote
-46A — PVGU Studio — Blogger Edition/preview_mobile.png,475186,93f3d7a26990719dac89e12b3ee4faf2ed6b59bd5c03103852d1776e95259375,Mídia de prévia; somente manifesto/hash neste pacote
-46A — PVGU Studio — Blogger Edition/preview_top.png,205514,2917547d53827462970be3c8fc483704655ddf47bf2a21a629424ca269f15929,Mídia de prévia; somente manifesto/hash neste pacote
-46A — PVGU Studio — Blogger Edition/results.example.json,5369,feab5306b81e5b601da849c9f1c113c9a476872a3231537d2c1cbcefa79ac580,Contém links/IDs do Drive; somente manifesto/hash neste pacote
+path_master,size,md5_drive,motivo
+04 — Bullet Cluster e harmônicos/PVGU_BULLET_CLUSTER_MASTER_FULL_EXPORT.zip,132974720,e2c22013f594bac8ba4f9c00e536c95f,pesado_ou_binario_manifesto_hash

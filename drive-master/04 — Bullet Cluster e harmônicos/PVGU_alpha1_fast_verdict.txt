@@ -1,0 +1,25 @@
+
+PVGU–α1.0b FAST SCAN
+
+Best candidate:
+constant = alpha
+field = energy_weighted
+mode = angular
+phase = 4.71238898038469
+strength = 0.5
+
+Fast metrics:
+score = 0.13277652668200224
+pearson = 0.02298804374082721
+ssim = 0.30609637645189847
+high_overlap = 0.04973945997157744
+hausdorff_skeleton = 61.26989472816156
+skeleton_overlap = 0.0072595281306715
+
+Alpha-family best score = 0.13277652668200224
+Random constant p-value = 0.006622516556291391
+
+Interpretation:
+p < 0.05 = moderate evidence for alpha-family preference.
+0.05 <= p < 0.10 = suggestive.
+p >= 0.10 = no robust alpha-family preference yet.
