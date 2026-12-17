@@ -1,14 +1,21 @@
 {
- "arquivos_incluidos": 54,
- "excluidos_manifesto": 1,
+ "arquivos_incluidos": 74,
+ "excluidos_manifesto": 5,
  "achados_reais": 0,
  "excluidos_por_varredura": [
   [
-   "09 — FOUNDATION/PVGU_AXIOMA_01.zip",
+   "03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R03_2026-12-06.zip",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
+  ],
+  [
+   "03 — Buracos negros, vazios e ondas gravitacionais/PVGU_BHVOID_R05_2026-12-06.zip",
    [
     "drive\\.google\\.com/(?:file/d|d"
    ]
   ]
+  
  ],
  "nota": "sem custódia, segredos, e-mails ou IDs/links privados do Drive nos incluídos"
 }
