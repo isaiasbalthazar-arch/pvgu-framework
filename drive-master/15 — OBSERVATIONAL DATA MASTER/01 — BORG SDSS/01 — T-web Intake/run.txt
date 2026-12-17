@@ -1,0 +1,6 @@
+SHA256 0a182385d580107a66224ab56748ee1a564b205f6001c81b6bec181e87f99239
+NPZ members ['ranges.npy', 'filaments.npy', 'voids.npy', 'sheets.npy', 'clusters.npy']
+ranges [-700.   50. -375.  375.  -50.  700.] shape (256, 256, 256) dtype float64
+voxels 16777216 sums means [0.14360989 0.59420727 0.24958928 0.01259355] min [0. 0. 0. 0.] max [1. 1. 1. 1.] sum max error 5.122274160385132e-08 bad 0 ties 1640 entropy 1.3193767046965408 wins [  314078 15885224   569242     8672] conf [[  283965 15689118   538642     8325]
+ [   65102   557576   103963     1557]
+ [   27332   222953    38691      656]] conf totals [0.98467171 0.04340398 0.01726341]
