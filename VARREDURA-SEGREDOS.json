@@ -1,7 +1,14 @@
 {
- "arquivos_incluidos": 10,
- "excluidos_manifesto": 0,
+ "arquivos_incluidos": 54,
+ "excluidos_manifesto": 1,
  "achados_reais": 0,
- "excluidos_por_varredura": [],
+ "excluidos_por_varredura": [
+  [
+   "09 — FOUNDATION/PVGU_AXIOMA_01.zip",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
+  ]
+ ],
  "nota": "sem custódia, segredos, e-mails ou IDs/links privados do Drive nos incluídos"
 }
