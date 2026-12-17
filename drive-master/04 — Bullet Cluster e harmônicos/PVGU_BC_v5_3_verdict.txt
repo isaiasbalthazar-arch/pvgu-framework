@@ -1,0 +1,40 @@
+
+PVGU–BC v5.3 — Null / Rotation / Randomized Topology Test
+
+Scientific purpose:
+This test evaluates whether the PVGU v5.2 geometric-flow alignment with the reconstructed κ topology
+is better than randomized or transformed null models.
+
+Observed PVGU:
+Mean ridge-to-κ distance: 127.602
+Median ridge-to-κ distance: 100.210
+Skeleton overlap: 0.001777
+Orientation difference: 35.515 deg
+SSIM: 0.133529
+
+All-null comparison:
+Null mean ridge-to-κ distance: 160.129 ± 23.185
+p(distance lower is better): 0.075893
+
+Null median ridge-to-κ distance: 133.871 ± 25.824
+p(median distance lower is better): 0.102679
+
+Null orientation difference: -5.572 ± 89.188
+p(orientation lower is better): 0.535714
+
+Null skeleton overlap: 0.001489 ± 0.000954
+p(overlap higher is better): 0.308036
+
+Null SSIM: 0.089947 ± 0.071037
+p(SSIM higher is better): 0.379464
+
+Interpretation:
+If the observed PVGU ridge-to-κ distance is significantly lower than null models,
+and orientation remains more stable than randomized controls, then the PVGU flow topology is not trivially random.
+
+If p-values are weak, the v5.2 geometry should remain exploratory.
+
+Scientific framing:
+PVGU is not being tested here as a direct κ intensity reconstruction.
+It is being tested as a geometric-flow/topological operator that may encode collision-axis organization
+and low-impedance propagation interfaces in the Bullet Cluster.

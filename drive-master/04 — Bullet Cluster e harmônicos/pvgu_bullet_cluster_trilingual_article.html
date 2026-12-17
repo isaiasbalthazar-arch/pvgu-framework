@@ -1,0 +1,1142 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PVGU–Bullet Cluster: Observational Geometry Operators</title><meta name="description" content="Trilingual scientific article on PVGU geometry operators in the Bullet Cluster using Chandra and Clowe κ morphology."><style>:root{--bg:#080c16;--card:#111827;--muted:#9fb0d0;--text:#e8eefc;--accent:#8cc8ff;--accent2:#a7f3d0;--line:#263449}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#17203a,#080c16 55%);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--text);line-height:1.65}.wrap{max-width:1180px;margin:auto;padding:28px}.hero{padding:34px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(17,24,39,.96),rgba(9,14,25,.92));border-radius:26px;box-shadow:0 20px 60px rgba(0,0,0,.38)}h1{font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;margin:0 0 12px}h2{margin-top:38px;color:var(--accent)}h3{color:var(--accent2)}.subtitle{font-size:1.15rem;color:var(--muted)}.badges{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.badge{border:1px solid var(--line);background:#0b1222;padding:7px 10px;border-radius:999px;color:#cfe0ff}.switch{position:sticky;top:0;z-index:10;background:rgba(8,12,22,.9);backdrop-filter:blur(10px);padding:10px 0;margin:16px 0;display:flex;gap:8px}.switch button{border:1px solid var(--line);background:#111827;color:var(--text);padding:10px 14px;border-radius:12px;cursor:pointer}.switch button.active{background:#1d4ed8}.lang{display:none}.lang.active{display:block}article{background:rgba(17,24,39,.72);border:1px solid var(--line);border-radius:24px;padding:30px;margin-top:18px}figure{margin:18px 0;background:#0b1020;border:1px solid var(--line);border-radius:18px;padding:12px}figure img{width:100%;height:auto;border-radius:12px;display:block}figcaption,.caption-wide{font-size:.95rem;color:var(--muted);text-align:center}.grid{display:grid;gap:16px}.grid.four{grid-template-columns:repeat(4,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}@media(max-width:900px){.grid.four,.grid.three{grid-template-columns:1fr 1fr}}@media(max-width:620px){.grid.four,.grid.three{grid-template-columns:1fr}.wrap{padding:14px}article{padding:18px}}.equation{overflow-x:auto;border-left:4px solid var(--accent);background:#07101d;padding:14px 18px;border-radius:12px;margin:18px 0}.data-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:.92rem;background:#0b1020;border-radius:12px;overflow:hidden}.data-table th,.data-table td{border:1px solid #263449;padding:8px;text-align:right}.data-table th{background:#16233c;color:#dbeafe}.data-table td:first-child,.data-table th:first-child{text-align:left}.refs{margin-top:24px;background:rgba(17,24,39,.78);border:1px solid var(--line);border-radius:24px;padding:26px}.note{border:1px solid #665a2a;background:#251f0b;color:#ffe9a8;border-radius:14px;padding:14px;margin:16px 0}.footer{color:var(--muted);text-align:center;margin:36px 0}</style><script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script><script>function showLang(id){document.querySelectorAll('.lang').forEach(el=>el.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.switch button').forEach(b=>b.classList.remove('active'));document.querySelector('.switch button[data-lang="'+id+'"]').classList.add('active');window.scrollTo({top:0,behavior:'smooth'});}</script></head><body><div class="wrap"><header class="hero"><h1>PVGU–Bullet Cluster<br>Observational Geometry Operators</h1><p class="subtitle">Artigo científico trilíngue com dados Chandra reais, reconstrução κ de Clowe et al. (2006), operadores PVGU e métricas morfológicas.</p><div class="badges"><span class="badge">PVGU</span><span class="badge">Bullet Cluster</span><span class="badge">Chandra EVT2</span><span class="badge">Weak Lensing κ</span><span class="badge">Z-Balthazar</span><span class="badge">Hausdorff</span><span class="badge">SSIM</span><span class="badge">Orientation Tensor</span></div><div class="note"><strong>Scientific caution:</strong> This article presents an exploratory morphology pipeline. It does not claim to refute ΛCDM or directly replace dark matter.</div></header><nav class="switch"><button data-lang="pt" class="active" onclick="showLang('pt')">Português</button><button data-lang="en" onclick="showLang('en')">English</button><button data-lang="es" onclick="showLang('es')">Español</button></nav>
+<article id="pt" class="lang active" lang="pt-BR">
+<h1>Operadores de Geometria Observacional do PVGU no Bullet Cluster</h1>
+<p class="subtitle">Dados Chandra reais, reconstrução κ de Clowe et al. (2006) e métricas morfológicas de impedância geométrica</p>
+<p><strong>Isaías Balthazar da Silva</strong> · O Universo em Paradoxo · 2026</p>
+<h2>Resumo</h2>
+<p>Este estudo investiga o Princípio da Vibração Geométrica Universal (PVGU) como um formalismo geométrico exploratório para analisar a morfologia do Bullet Cluster (1E 0657−56). Utilizando dados observacionais reais de raios X do Chandra e um campo de convergência de lenteamento fraco, κ, reconstruído a partir dos contornos publicados por Clowe et al. (2006), derivamos operadores inspirados no PVGU, incluindo gradiente energético, curvatura energética, interface de plasma e campo Z-Balthazar.</p>
+<p>As correlações pixel-a-pixel entre os campos derivados e o κ reconstruído são praticamente nulas, com Pearson próximo de zero. Esse resultado impede qualquer afirmação de equivalência direta entre plasma, Z-Balthazar e lenteamento. Contudo, métricas geométricas revelam uma organização estrutural persistente: diferenças angulares estáveis de aproximadamente 23°–27°, SSIM não nulo, comportamento Hausdorff estável em múltiplos limiares e melhor desempenho relativo dos operadores baseados em curvatura e gradiente.</p>
+<p>A conclusão central é cautelosa: o PVGU não substitui ΛCDM nem refuta a matéria escura. O resultado sugere que operadores de impedância geométrica podem codificar parte da geometria dinâmica de colisão e das interfaces do plasma em sistemas astrofísicos complexos.</p>
+<h2>1. Introdução</h2>
+<p>O Bullet Cluster é um dos sistemas astrofísicos mais importantes para o debate sobre massa gravitacional projetada, plasma bariônico e matéria escura. A colisão separa parcialmente o plasma quente observado em raios X dos picos de lenteamento gravitacional, tornando o objeto um laboratório natural para testar modelos de massa, interfaces e geometria dinâmica.</p>
+<p>O objetivo deste trabalho não é negar o modelo padrão, mas formular uma pergunta mais restrita: operadores derivados da geometria energética do plasma conseguem recuperar informações morfológicas relacionadas ao campo κ reconstruído por lenteamento fraco?</p>
+<h2>2. Dados observacionais</h2>
+<p>Foram usados nove arquivos EVT2 reais do Chandra para os OBSIDs 3184, 4984, 4985, 4986, 5355, 5356, 5357, 5358 e 5361. A partir deles foram criados mapas broad band, soft band, hard band e mapa ponderado por energia. O campo κ foi reconstruído a partir dos contornos verdes publicados na figura clássica de Clowe et al. (2006), usando filtragem HSV e suavização gaussiana.</p>
+
+<section class="figures">
+  <figure><img src="assets/official_kappa_clowe2006.png" alt="kappa"><figcaption>Mapa κ reconstruído a partir dos contornos publicados por Clowe et al. (2006).</figcaption></figure>
+  <div class="grid four">
+    <figure><img src="assets/xray_broad.png" alt="Chandra broad"><figcaption>Chandra broad</figcaption></figure>
+    <figure><img src="assets/xray_soft.png" alt="Chandra soft"><figcaption>Chandra soft</figcaption></figure>
+    <figure><img src="assets/xray_hard.png" alt="Chandra hard"><figcaption>Chandra hard</figcaption></figure>
+    <figure><img src="assets/xray_energy_weighted.png" alt="Chandra energy"><figcaption>Energy-weighted plasma</figcaption></figure>
+  </div><p class="caption-wide">Mapas Chandra reais: broad, soft, hard e mapa ponderado por energia.</p>
+  <div class="grid four">
+    <figure><img src="assets/xray_energy_gradient.png" alt="gradient"><figcaption>Energy gradient</figcaption></figure>
+    <figure><img src="assets/xray_energy_curvature.png" alt="curvature"><figcaption>Energy curvature</figcaption></figure>
+    <figure><img src="assets/xray_plasma_interface.png" alt="interface"><figcaption>Plasma interface</figcaption></figure>
+    <figure><img src="assets/Z_chandra_plasma.png" alt="Z"><figcaption>Z-Balthazar</figcaption></figure>
+  </div><p class="caption-wide">Operadores derivados: gradiente energético, curvatura energética, interface de plasma e Z-Balthazar.</p>
+  <figure><img src="assets/PVGU_BC_final_overlay.png" alt="overlay"><figcaption>Overlay final: contornos κ sobre o operador Z-Balthazar derivado do Chandra.</figcaption></figure>
+  <div class="grid three">
+    <figure><img src="assets/chart_orientation.png" alt="orientation"><figcaption>Orientation difference</figcaption></figure>
+    <figure><img src="assets/chart_hausdorff.png" alt="hausdorff"><figcaption>Hausdorff distance</figcaption></figure>
+    <figure><img src="assets/chart_pearson.png" alt="pearson"><figcaption>Pearson correlation</figcaption></figure>
+  </div><p class="caption-wide">Estabilidade angular e Hausdorff ao longo dos limiares de quantil.</p>
+</section>
+<h2>3. Formalismo PVGU</h2>
+<p>O PVGU é tratado aqui como operador geométrico observacional, não como substituto global da relatividade geral ou do ΛCDM. A hipótese operacional é que interfaces, gradientes e curvaturas do meio podem conter informação estrutural associada à resposta geométrica efetiva do sistema.</p>
+<div class="equation">\[ Z_{\mathrm{PVGU}}(x,y) \sim \frac{\sqrt{|\nabla E(x,y)|+\epsilon}}{1+|\nabla E(x,y)|+|\nabla^2 E(x,y)|+\epsilon} \]</div>
+<p>Também foram avaliados operadores componentes:</p>
+<div class="equation">\[ I_{\mathrm{plasma}}=0.50|\nabla E|+0.30|\nabla^2E|+0.20H \]</div>
+<p>onde \(E\) representa o mapa energético do plasma e \(H\) representa o termo de dureza espectral.</p>
+<h2>4. Métricas</h2>
+<p>As métricas usadas foram Pearson, SSIM, distância de Hausdorff, overlap de esqueletos e tensor de orientação. O Pearson foi mantido como controle negativo: se fosse alto, sugeriria correlação linear direta; como é próximo de zero, a análise se desloca legitimamente para geometria e morfologia.</p>
+<h3>Resultados principais</h3><table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>metric</th>
+      <th>value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>n_evt2_files</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>Z_mean</td>
+      <td>0.3905077380010618</td>
+    </tr>
+    <tr>
+      <td>Z_std</td>
+      <td>0.27520887412525796</td>
+    </tr>
+    <tr>
+      <td>best_field</td>
+      <td>energy_curvature</td>
+    </tr>
+    <tr>
+      <td>best_quantile</td>
+      <td>0.9</td>
+    </tr>
+    <tr>
+      <td>best_orientation_diff_deg</td>
+      <td>22.87799291973343</td>
+    </tr>
+    <tr>
+      <td>best_hausdorff</td>
+      <td>362.7795473838072</td>
+    </tr>
+    <tr>
+      <td>best_skeleton_overlap</td>
+      <td>0.0029498525073746312</td>
+    </tr>
+  </tbody>
+</table><h3>Top matches</h3><table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>field</th>
+      <th>quantile</th>
+      <th>hausdorff</th>
+      <th>skeleton_overlap</th>
+      <th>orientation_diff_deg</th>
+      <th>pearson</th>
+      <th>ssim</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.90</td>
+      <td>362.780</td>
+      <td>0.002950</td>
+      <td>22.878</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.90</td>
+      <td>385.212</td>
+      <td>0.001786</td>
+      <td>23.699</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.80</td>
+      <td>363.940</td>
+      <td>0.001316</td>
+      <td>24.180</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.75</td>
+      <td>354.244</td>
+      <td>0.001416</td>
+      <td>24.382</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.90</td>
+      <td>382.460</td>
+      <td>0.001950</td>
+      <td>24.732</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.85</td>
+      <td>373.359</td>
+      <td>0.000678</td>
+      <td>24.768</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.80</td>
+      <td>348.036</td>
+      <td>0.001906</td>
+      <td>24.802</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.85</td>
+      <td>376.443</td>
+      <td>0.000928</td>
+      <td>24.928</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.75</td>
+      <td>353.871</td>
+      <td>0.001092</td>
+      <td>24.989</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.80</td>
+      <td>363.585</td>
+      <td>0.001177</td>
+      <td>25.006</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+    </tr>
+  </tbody>
+</table><h3>Tabela completa de métricas</h3><table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>field</th>
+      <th>quantile</th>
+      <th>pearson</th>
+      <th>ssim</th>
+      <th>hausdorff</th>
+      <th>skeleton_overlap</th>
+      <th>orientation_diff_deg</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.70</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>354.622</td>
+      <td>0.001415</td>
+      <td>25.029</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.75</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>354.244</td>
+      <td>0.001416</td>
+      <td>24.382</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.80</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>363.940</td>
+      <td>0.001316</td>
+      <td>24.180</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.85</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>376.443</td>
+      <td>0.000928</td>
+      <td>24.928</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.90</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>385.212</td>
+      <td>0.001786</td>
+      <td>23.699</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.70</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>351.241</td>
+      <td>0.001067</td>
+      <td>26.989</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.75</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>351.241</td>
+      <td>0.000947</td>
+      <td>26.386</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.80</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>360.494</td>
+      <td>0.001028</td>
+      <td>26.095</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.85</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>373.359</td>
+      <td>0.000678</td>
+      <td>24.768</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.90</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>382.460</td>
+      <td>0.001950</td>
+      <td>24.732</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.70</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>354.244</td>
+      <td>0.001189</td>
+      <td>25.282</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.75</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>353.871</td>
+      <td>0.001092</td>
+      <td>24.989</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.80</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>363.585</td>
+      <td>0.001177</td>
+      <td>25.006</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.85</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>375.588</td>
+      <td>0.001209</td>
+      <td>26.403</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.90</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>384.361</td>
+      <td>0.001210</td>
+      <td>25.699</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.70</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>350.648</td>
+      <td>0.001498</td>
+      <td>25.462</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.75</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>339.037</td>
+      <td>0.001874</td>
+      <td>25.613</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.80</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>348.036</td>
+      <td>0.001906</td>
+      <td>24.802</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.85</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>360.007</td>
+      <td>0.001367</td>
+      <td>25.061</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.90</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>362.780</td>
+      <td>0.002950</td>
+      <td>22.878</td>
+    </tr>
+  </tbody>
+</table>
+<h2>5. Discussão</h2>
+<p>O resultado mais importante não é uma correlação linear, pois ela não foi encontrada. O sinal relevante aparece na estabilidade geométrica. O campo Z-Balthazar mantém diferenças angulares estáveis em torno de 24° em todos os limiares, enquanto a curvatura energética apresentou o melhor desempenho relativo por orientação e skeleton overlap no quantil 0.90.</p>
+<p>Isso sugere que o campo κ não está sendo reproduzido diretamente pelos mapas derivados, mas que a geometria dinâmica da colisão, especialmente curvatura, gradiente e interface, preserva traços morfológicos parcialmente alinhados com o lenteamento.</p>
+<h2>6. Limitações</h2><p>O κ utilizado foi reconstruído a partir de contornos publicados, não de um produto FITS bruto shear→κ. O pipeline ainda não inclui PSF completo, covariância de lenteamento, bootstrap observacional, máscaras instrumentais avançadas ou amostras independentes de clusters. Portanto, o estudo deve ser lido como prova de conceito reprodutível.</p>
+<h2>7. Conclusão</h2><p>O estudo estabelece um pipeline exploratório que combina dados reais do Chandra, κ publicado e operadores geométricos PVGU. A ausência de correlação linear direta é um resultado importante e limita qualquer conclusão forte. Ao mesmo tempo, a persistência de métricas morfológicas sugere que operadores de impedância geométrica podem ser úteis como diagnóstico complementar de interfaces em sistemas dinâmicos.</p>
+</article>
+<article id="en" class="lang" lang="en">
+<h1>PVGU Observational Geometry Operators in the Bullet Cluster</h1>
+<p class="subtitle">Real Chandra data, Clowe et al. (2006) κ reconstruction, and geometric impedance morphology metrics</p>
+<p><strong>Isaías Balthazar da Silva</strong> · O Universo em Paradoxo · 2026</p>
+<h2>Abstract</h2>
+<p>This study investigates the Universal Geometric Vibration Principle (PVGU) as an exploratory geometric framework for analyzing the morphology of the Bullet Cluster (1E 0657−56). Using real Chandra X-ray observational data together with a weak-lensing convergence field, κ, reconstructed from the published contours of Clowe et al. (2006), we derive PVGU-inspired operators including energy gradient, energy curvature, plasma-interface and Z-Balthazar fields.</p>
+<p>Direct pixel-wise correlations between the derived fields and the reconstructed κ map remain negligible, with Pearson coefficients close to zero. This prevents any direct equivalence claim between plasma, Z-Balthazar and lensing. However, geometric metrics reveal persistent structural organization: stable orientation offsets of roughly 23°–27°, non-zero SSIM, multi-threshold Hausdorff stability, and comparatively stronger performance of curvature- and gradient-based operators.</p>
+<p>The central conclusion is cautious: PVGU does not replace ΛCDM and does not refute dark matter. The results suggest that geometric impedance operators may encode part of the collision geometry and plasma-interface structure in complex astrophysical systems.</p>
+<h2>1. Introduction</h2><p>The Bullet Cluster is one of the most important astrophysical systems in debates on projected gravitational mass, baryonic plasma and dark matter. The collision partially separates the hot X-ray plasma from the gravitational-lensing peaks, making it a natural laboratory for testing mass models, interface geometry and dynamical morphology.</p><p>This work does not attempt to deny the standard model. Instead, it asks a narrower question: can operators derived from the energetic geometry of the plasma recover morphological information related to the weak-lensing κ field?</p>
+<h2>2. Observational data</h2><p>Nine real Chandra EVT2 files were used for OBSIDs 3184, 4984, 4985, 4986, 5355, 5356, 5357, 5358 and 5361. Broad-band, soft-band, hard-band and energy-weighted maps were generated. The κ field was reconstructed from the green contours published in the classical Clowe et al. (2006) figure using HSV filtering and Gaussian smoothing.</p>
+<section class="figures">
+  <figure><img src="assets/official_kappa_clowe2006.png" alt="kappa"><figcaption>Reconstructed κ map from the published contours of Clowe et al. (2006).</figcaption></figure>
+  <div class="grid four">
+    <figure><img src="assets/xray_broad.png" alt="Chandra broad"><figcaption>Chandra broad</figcaption></figure>
+    <figure><img src="assets/xray_soft.png" alt="Chandra soft"><figcaption>Chandra soft</figcaption></figure>
+    <figure><img src="assets/xray_hard.png" alt="Chandra hard"><figcaption>Chandra hard</figcaption></figure>
+    <figure><img src="assets/xray_energy_weighted.png" alt="Chandra energy"><figcaption>Energy-weighted plasma</figcaption></figure>
+  </div><p class="caption-wide">Real Chandra maps: broad, soft, hard, and energy-weighted map.</p>
+  <div class="grid four">
+    <figure><img src="assets/xray_energy_gradient.png" alt="gradient"><figcaption>Energy gradient</figcaption></figure>
+    <figure><img src="assets/xray_energy_curvature.png" alt="curvature"><figcaption>Energy curvature</figcaption></figure>
+    <figure><img src="assets/xray_plasma_interface.png" alt="interface"><figcaption>Plasma interface</figcaption></figure>
+    <figure><img src="assets/Z_chandra_plasma.png" alt="Z"><figcaption>Z-Balthazar</figcaption></figure>
+  </div><p class="caption-wide">Derived operators: energy gradient, energy curvature, plasma interface, and Z-Balthazar.</p>
+  <figure><img src="assets/PVGU_BC_final_overlay.png" alt="overlay"><figcaption>Final overlay: κ contours over the Chandra-derived Z-Balthazar operator.</figcaption></figure>
+  <div class="grid three">
+    <figure><img src="assets/chart_orientation.png" alt="orientation"><figcaption>Orientation difference</figcaption></figure>
+    <figure><img src="assets/chart_hausdorff.png" alt="hausdorff"><figcaption>Hausdorff distance</figcaption></figure>
+    <figure><img src="assets/chart_pearson.png" alt="pearson"><figcaption>Pearson correlation</figcaption></figure>
+  </div><p class="caption-wide">Angular stability and Hausdorff behavior across quantile thresholds.</p>
+</section>
+<h2>3. PVGU formalism</h2><p>PVGU is treated here as an observational geometric operator, not as a global replacement for general relativity or ΛCDM. The operational hypothesis is that interfaces, gradients and curvatures of the medium may contain structural information associated with the effective geometric response of the system.</p><div class="equation">\[ Z_{\mathrm{PVGU}}(x,y) \sim \frac{\sqrt{|\nabla E(x,y)|+\epsilon}}{1+|\nabla E(x,y)|+|\nabla^2 E(x,y)|+\epsilon} \]</div><p>Component operators were also evaluated:</p><div class="equation">\[ I_{\mathrm{plasma}}=0.50|\nabla E|+0.30|\nabla^2E|+0.20H \]</div><p>where \(E\) is the energy-weighted plasma map and \(H\) is the hardness term.</p>
+<h2>4. Metrics</h2><p>The metrics include Pearson correlation, SSIM, Hausdorff distance, skeleton overlap and orientation tensor analysis. Pearson is retained as a negative control: if high, it would suggest direct linear correspondence; because it is near zero, the analysis legitimately shifts to geometry and morphology.</p><h3>Main summary</h3><table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>metric</th>
+      <th>value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>n_evt2_files</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>Z_mean</td>
+      <td>0.3905077380010618</td>
+    </tr>
+    <tr>
+      <td>Z_std</td>
+      <td>0.27520887412525796</td>
+    </tr>
+    <tr>
+      <td>best_field</td>
+      <td>energy_curvature</td>
+    </tr>
+    <tr>
+      <td>best_quantile</td>
+      <td>0.9</td>
+    </tr>
+    <tr>
+      <td>best_orientation_diff_deg</td>
+      <td>22.87799291973343</td>
+    </tr>
+    <tr>
+      <td>best_hausdorff</td>
+      <td>362.7795473838072</td>
+    </tr>
+    <tr>
+      <td>best_skeleton_overlap</td>
+      <td>0.0029498525073746312</td>
+    </tr>
+  </tbody>
+</table><h3>Top matches</h3><table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>field</th>
+      <th>quantile</th>
+      <th>hausdorff</th>
+      <th>skeleton_overlap</th>
+      <th>orientation_diff_deg</th>
+      <th>pearson</th>
+      <th>ssim</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.90</td>
+      <td>362.780</td>
+      <td>0.002950</td>
+      <td>22.878</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.90</td>
+      <td>385.212</td>
+      <td>0.001786</td>
+      <td>23.699</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.80</td>
+      <td>363.940</td>
+      <td>0.001316</td>
+      <td>24.180</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.75</td>
+      <td>354.244</td>
+      <td>0.001416</td>
+      <td>24.382</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.90</td>
+      <td>382.460</td>
+      <td>0.001950</td>
+      <td>24.732</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.85</td>
+      <td>373.359</td>
+      <td>0.000678</td>
+      <td>24.768</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.80</td>
+      <td>348.036</td>
+      <td>0.001906</td>
+      <td>24.802</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.85</td>
+      <td>376.443</td>
+      <td>0.000928</td>
+      <td>24.928</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.75</td>
+      <td>353.871</td>
+      <td>0.001092</td>
+      <td>24.989</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.80</td>
+      <td>363.585</td>
+      <td>0.001177</td>
+      <td>25.006</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+    </tr>
+  </tbody>
+</table><h3>Complete metrics table</h3><table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>field</th>
+      <th>quantile</th>
+      <th>pearson</th>
+      <th>ssim</th>
+      <th>hausdorff</th>
+      <th>skeleton_overlap</th>
+      <th>orientation_diff_deg</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.70</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>354.622</td>
+      <td>0.001415</td>
+      <td>25.029</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.75</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>354.244</td>
+      <td>0.001416</td>
+      <td>24.382</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.80</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>363.940</td>
+      <td>0.001316</td>
+      <td>24.180</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.85</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>376.443</td>
+      <td>0.000928</td>
+      <td>24.928</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.90</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>385.212</td>
+      <td>0.001786</td>
+      <td>23.699</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.70</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>351.241</td>
+      <td>0.001067</td>
+      <td>26.989</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.75</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>351.241</td>
+      <td>0.000947</td>
+      <td>26.386</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.80</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>360.494</td>
+      <td>0.001028</td>
+      <td>26.095</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.85</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>373.359</td>
+      <td>0.000678</td>
+      <td>24.768</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.90</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>382.460</td>
+      <td>0.001950</td>
+      <td>24.732</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.70</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>354.244</td>
+      <td>0.001189</td>
+      <td>25.282</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.75</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>353.871</td>
+      <td>0.001092</td>
+      <td>24.989</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.80</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>363.585</td>
+      <td>0.001177</td>
+      <td>25.006</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.85</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>375.588</td>
+      <td>0.001209</td>
+      <td>26.403</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.90</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>384.361</td>
+      <td>0.001210</td>
+      <td>25.699</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.70</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>350.648</td>
+      <td>0.001498</td>
+      <td>25.462</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.75</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>339.037</td>
+      <td>0.001874</td>
+      <td>25.613</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.80</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>348.036</td>
+      <td>0.001906</td>
+      <td>24.802</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.85</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>360.007</td>
+      <td>0.001367</td>
+      <td>25.061</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.90</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>362.780</td>
+      <td>0.002950</td>
+      <td>22.878</td>
+    </tr>
+  </tbody>
+</table>
+<h2>5. Discussion</h2><p>The most important result is not linear correlation, because none was found. The relevant signal appears in geometric stability. The Z-Balthazar field preserves stable orientation offsets around 24° across all thresholds, while energy curvature produced the strongest relative performance by orientation and skeleton overlap at the 0.90 quantile.</p><p>This suggests that κ is not being directly reproduced by derived plasma maps, but that the dynamic collision geometry, especially curvature, gradient and interface structure, preserves morphological traces partially aligned with lensing geometry.</p>
+<h2>6. Limitations</h2><p>The κ map was reconstructed from published contours, not from a raw shear-to-κ FITS product. The pipeline does not yet include full PSF treatment, lensing covariance, observational bootstrap, advanced instrumental masks or independent cluster samples. The study should therefore be read as a reproducible proof of concept.</p>
+<h2>7. Conclusion</h2><p>This work establishes an exploratory pipeline combining real Chandra data, published κ morphology and PVGU-derived geometric operators. The absence of direct linear correlation is an important limiting result. At the same time, the persistence of morphological metrics suggests that geometric impedance operators may be useful as complementary diagnostics of interfaces in dynamic astrophysical systems.</p>
+</article>
+<article id="es" class="lang" lang="es">
+<h1>Operadores de Geometría Observacional del PVGU en el Bullet Cluster</h1>
+<p class="subtitle">Datos reales de Chandra, reconstrucción κ de Clowe et al. (2006) y métricas morfológicas de impedancia geométrica</p>
+<p><strong>Isaías Balthazar da Silva</strong> · O Universo em Paradoxo · 2026</p>
+<h2>Resumen</h2>
+<p>Este estudio investiga el Principio de Vibración Geométrica Universal (PVGU) como un marco geométrico exploratorio para analizar la morfología del Bullet Cluster (1E 0657−56). Utilizando datos observacionales reales de rayos X de Chandra y un campo de convergencia de lenteamiento débil, κ, reconstruido a partir de los contornos publicados por Clowe et al. (2006), derivamos operadores inspirados en el PVGU, incluyendo gradiente energético, curvatura energética, interfaz de plasma y campo Z-Balthazar.</p>
+<p>Las correlaciones píxel a píxel entre los campos derivados y el mapa κ reconstruido son prácticamente nulas, con coeficientes de Pearson cercanos a cero. Esto impide cualquier afirmación de equivalencia directa entre plasma, Z-Balthazar y lenteamiento. Sin embargo, las métricas geométricas revelan una organización estructural persistente: diferencias angulares estables de aproximadamente 23°–27°, SSIM no nulo, estabilidad Hausdorff multi-umbral y mejor desempeño relativo de operadores basados en curvatura y gradiente.</p>
+<p>La conclusión central es cautelosa: el PVGU no reemplaza a ΛCDM ni refuta la materia oscura. Los resultados sugieren que los operadores de impedancia geométrica pueden codificar parte de la geometría de colisión y de la estructura de interfaz del plasma en sistemas astrofísicos complejos.</p>
+<h2>1. Introducción</h2><p>El Bullet Cluster es uno de los sistemas astrofísicos más importantes en el debate sobre masa gravitacional proyectada, plasma bariónico y materia oscura. La colisión separa parcialmente el plasma caliente observado en rayos X de los picos de lenteamiento gravitacional, convirtiéndolo en un laboratorio natural para probar modelos de masa, geometría de interfaces y morfología dinámica.</p><p>Este trabajo no intenta negar el modelo estándar. Formula una pregunta más específica: ¿pueden los operadores derivados de la geometría energética del plasma recuperar información morfológica relacionada con el campo κ de lenteamiento débil?</p>
+<h2>2. Datos observacionales</h2><p>Se utilizaron nueve archivos EVT2 reales de Chandra para los OBSIDs 3184, 4984, 4985, 4986, 5355, 5356, 5357, 5358 y 5361. Se generaron mapas broad-band, soft-band, hard-band y ponderados por energía. El campo κ fue reconstruido a partir de los contornos verdes publicados en la figura clásica de Clowe et al. (2006), mediante filtrado HSV y suavizado gaussiano.</p>
+<section class="figures">
+  <figure><img src="assets/official_kappa_clowe2006.png" alt="kappa"><figcaption>Mapa κ reconstruido a partir de los contornos publicados por Clowe et al. (2006).</figcaption></figure>
+  <div class="grid four">
+    <figure><img src="assets/xray_broad.png" alt="Chandra broad"><figcaption>Chandra broad</figcaption></figure>
+    <figure><img src="assets/xray_soft.png" alt="Chandra soft"><figcaption>Chandra soft</figcaption></figure>
+    <figure><img src="assets/xray_hard.png" alt="Chandra hard"><figcaption>Chandra hard</figcaption></figure>
+    <figure><img src="assets/xray_energy_weighted.png" alt="Chandra energy"><figcaption>Energy-weighted plasma</figcaption></figure>
+  </div><p class="caption-wide">Mapas reales de Chandra: broad, soft, hard y mapa ponderado por energía.</p>
+  <div class="grid four">
+    <figure><img src="assets/xray_energy_gradient.png" alt="gradient"><figcaption>Energy gradient</figcaption></figure>
+    <figure><img src="assets/xray_energy_curvature.png" alt="curvature"><figcaption>Energy curvature</figcaption></figure>
+    <figure><img src="assets/xray_plasma_interface.png" alt="interface"><figcaption>Plasma interface</figcaption></figure>
+    <figure><img src="assets/Z_chandra_plasma.png" alt="Z"><figcaption>Z-Balthazar</figcaption></figure>
+  </div><p class="caption-wide">Operadores derivados: gradiente energético, curvatura energética, interfaz de plasma y Z-Balthazar.</p>
+  <figure><img src="assets/PVGU_BC_final_overlay.png" alt="overlay"><figcaption>Superposición final: contornos κ sobre el operador Z-Balthazar derivado de Chandra.</figcaption></figure>
+  <div class="grid three">
+    <figure><img src="assets/chart_orientation.png" alt="orientation"><figcaption>Orientation difference</figcaption></figure>
+    <figure><img src="assets/chart_hausdorff.png" alt="hausdorff"><figcaption>Hausdorff distance</figcaption></figure>
+    <figure><img src="assets/chart_pearson.png" alt="pearson"><figcaption>Pearson correlation</figcaption></figure>
+  </div><p class="caption-wide">Estabilidad angular y comportamiento de Hausdorff a través de umbrales de cuantiles.</p>
+</section>
+<h2>3. Formalismo PVGU</h2><p>El PVGU se trata aquí como operador geométrico observacional, no como reemplazo global de la relatividad general ni de ΛCDM. La hipótesis operacional es que las interfaces, gradientes y curvaturas del medio pueden contener información estructural asociada con la respuesta geométrica efectiva del sistema.</p><div class="equation">\[ Z_{\mathrm{PVGU}}(x,y) \sim \frac{\sqrt{|\nabla E(x,y)|+\epsilon}}{1+|\nabla E(x,y)|+|\nabla^2 E(x,y)|+\epsilon} \]</div><p>También se evaluaron operadores componentes:</p><div class="equation">\[ I_{\mathrm{plasma}}=0.50|\nabla E|+0.30|\nabla^2E|+0.20H \]</div><p>donde \(E\) es el mapa energético del plasma y \(H\) representa el término de dureza espectral.</p>
+<h2>4. Métricas</h2><p>Las métricas utilizadas fueron Pearson, SSIM, distancia de Hausdorff, superposición de esqueletos y análisis tensorial de orientación. Pearson se mantiene como control negativo: si fuese alto, sugeriría correspondencia lineal directa; al estar cerca de cero, el análisis se desplaza legítimamente hacia geometría y morfología.</p><h3>Resumen principal</h3><table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>metric</th>
+      <th>value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>n_evt2_files</td>
+      <td>9</td>
+    </tr>
+    <tr>
+      <td>Z_mean</td>
+      <td>0.3905077380010618</td>
+    </tr>
+    <tr>
+      <td>Z_std</td>
+      <td>0.27520887412525796</td>
+    </tr>
+    <tr>
+      <td>best_field</td>
+      <td>energy_curvature</td>
+    </tr>
+    <tr>
+      <td>best_quantile</td>
+      <td>0.9</td>
+    </tr>
+    <tr>
+      <td>best_orientation_diff_deg</td>
+      <td>22.87799291973343</td>
+    </tr>
+    <tr>
+      <td>best_hausdorff</td>
+      <td>362.7795473838072</td>
+    </tr>
+    <tr>
+      <td>best_skeleton_overlap</td>
+      <td>0.0029498525073746312</td>
+    </tr>
+  </tbody>
+</table><h3>Mejores coincidencias</h3><table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>field</th>
+      <th>quantile</th>
+      <th>hausdorff</th>
+      <th>skeleton_overlap</th>
+      <th>orientation_diff_deg</th>
+      <th>pearson</th>
+      <th>ssim</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.90</td>
+      <td>362.780</td>
+      <td>0.002950</td>
+      <td>22.878</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.90</td>
+      <td>385.212</td>
+      <td>0.001786</td>
+      <td>23.699</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.80</td>
+      <td>363.940</td>
+      <td>0.001316</td>
+      <td>24.180</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.75</td>
+      <td>354.244</td>
+      <td>0.001416</td>
+      <td>24.382</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.90</td>
+      <td>382.460</td>
+      <td>0.001950</td>
+      <td>24.732</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.85</td>
+      <td>373.359</td>
+      <td>0.000678</td>
+      <td>24.768</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.80</td>
+      <td>348.036</td>
+      <td>0.001906</td>
+      <td>24.802</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.85</td>
+      <td>376.443</td>
+      <td>0.000928</td>
+      <td>24.928</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.75</td>
+      <td>353.871</td>
+      <td>0.001092</td>
+      <td>24.989</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.80</td>
+      <td>363.585</td>
+      <td>0.001177</td>
+      <td>25.006</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+    </tr>
+  </tbody>
+</table><h3>Tabla completa de métricas</h3><table border="1" class="dataframe data-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>field</th>
+      <th>quantile</th>
+      <th>pearson</th>
+      <th>ssim</th>
+      <th>hausdorff</th>
+      <th>skeleton_overlap</th>
+      <th>orientation_diff_deg</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.70</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>354.622</td>
+      <td>0.001415</td>
+      <td>25.029</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.75</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>354.244</td>
+      <td>0.001416</td>
+      <td>24.382</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.80</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>363.940</td>
+      <td>0.001316</td>
+      <td>24.180</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.85</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>376.443</td>
+      <td>0.000928</td>
+      <td>24.928</td>
+    </tr>
+    <tr>
+      <td>Z_Balthazar</td>
+      <td>0.90</td>
+      <td>0.003607</td>
+      <td>0.207085</td>
+      <td>385.212</td>
+      <td>0.001786</td>
+      <td>23.699</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.70</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>351.241</td>
+      <td>0.001067</td>
+      <td>26.989</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.75</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>351.241</td>
+      <td>0.000947</td>
+      <td>26.386</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.80</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>360.494</td>
+      <td>0.001028</td>
+      <td>26.095</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.85</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>373.359</td>
+      <td>0.000678</td>
+      <td>24.768</td>
+    </tr>
+    <tr>
+      <td>plasma_interface</td>
+      <td>0.90</td>
+      <td>-0.016571</td>
+      <td>0.027675</td>
+      <td>382.460</td>
+      <td>0.001950</td>
+      <td>24.732</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.70</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>354.244</td>
+      <td>0.001189</td>
+      <td>25.282</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.75</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>353.871</td>
+      <td>0.001092</td>
+      <td>24.989</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.80</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>363.585</td>
+      <td>0.001177</td>
+      <td>25.006</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.85</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>375.588</td>
+      <td>0.001209</td>
+      <td>26.403</td>
+    </tr>
+    <tr>
+      <td>energy_gradient</td>
+      <td>0.90</td>
+      <td>-0.007791</td>
+      <td>0.245251</td>
+      <td>384.361</td>
+      <td>0.001210</td>
+      <td>25.699</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.70</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>350.648</td>
+      <td>0.001498</td>
+      <td>25.462</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.75</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>339.037</td>
+      <td>0.001874</td>
+      <td>25.613</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.80</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>348.036</td>
+      <td>0.001906</td>
+      <td>24.802</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.85</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>360.007</td>
+      <td>0.001367</td>
+      <td>25.061</td>
+    </tr>
+    <tr>
+      <td>energy_curvature</td>
+      <td>0.90</td>
+      <td>-0.015486</td>
+      <td>0.228735</td>
+      <td>362.780</td>
+      <td>0.002950</td>
+      <td>22.878</td>
+    </tr>
+  </tbody>
+</table>
+<h2>5. Discusión</h2><p>El resultado más importante no es la correlación lineal, porque no fue encontrada. La señal relevante aparece en la estabilidad geométrica. El campo Z-Balthazar conserva diferencias angulares estables alrededor de 24° en todos los umbrales, mientras que la curvatura energética presentó el mejor desempeño relativo por orientación y superposición de esqueletos en el cuantil 0.90.</p><p>Esto sugiere que κ no está siendo reproducido directamente por los mapas derivados del plasma, sino que la geometría dinámica de la colisión, especialmente curvatura, gradiente e interfaz, preserva trazas morfológicas parcialmente alineadas con la geometría del lenteamiento.</p>
+<h2>6. Limitaciones</h2><p>El mapa κ fue reconstruido a partir de contornos publicados, no de un producto FITS bruto shear→κ. El pipeline aún no incluye tratamiento completo de PSF, covarianza de lenteamiento, bootstrap observacional, máscaras instrumentales avanzadas ni muestras independientes de cúmulos. Por tanto, el estudio debe leerse como una prueba de concepto reproducible.</p>
+<h2>7. Conclusión</h2><p>Este trabajo establece un pipeline exploratorio que combina datos reales de Chandra, morfología κ publicada y operadores geométricos derivados del PVGU. La ausencia de correlación lineal directa es un resultado limitante importante. Al mismo tiempo, la persistencia de métricas morfológicas sugiere que los operadores de impedancia geométrica pueden ser útiles como diagnósticos complementarios de interfaces en sistemas astrofísicos dinámicos.</p>
+</article><section class="refs"><h2>References / Referências / Referencias</h2><ol><li>Clowe, D., Bradač, M., Gonzalez, A. H., Markevitch, M., Randall, S. W., Jones, C., & Zaritsky, D. (2006). <em>A direct empirical proof of the existence of dark matter.</em> The Astrophysical Journal Letters, 648, L109–L113.</li><li>Markevitch, M. et al. (2004). <em>Direct constraints on the dark matter self-interaction cross-section from the merging galaxy cluster 1E 0657−56.</em> The Astrophysical Journal, 606, 819–824.</li><li>Bradač, M. et al. (2006). <em>Strong and weak lensing united III: measuring the mass distribution of the merging galaxy cluster 1E 0657−56.</em> The Astrophysical Journal.</li><li>Chandra X-ray Center. Chandra Data Archive and CIAO data products documentation.</li><li>PVGU–Bullet Cluster Master Notebook v3.0, Chandra EVT2 processing, κ contour reconstruction and geometry metrics, exported dataset generated by Isaías Balthazar da Silva, 2026.</li></ol></section><p class="footer">Generated from PVGU_BULLET_CLUSTER_MASTER_FULL_EXPORT · Chandra EVT2 + Clowe et al. κ reconstruction · 2026</p></div></body></html>
