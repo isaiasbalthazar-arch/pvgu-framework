@@ -1,0 +1,12 @@
+file,match
+genese01.py,True
+genese02.py,True
+snapshots.npz,True
+trajectories_PM48.npz,True
+manifest_genese01.csv,True
+memory.csv,True
+conditional.csv,True
+reproduction.csv,True
+relatorio.md,True
+diario.md,True
+environment.txt,True

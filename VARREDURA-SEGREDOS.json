@@ -1,40 +1,16 @@
 {
- "arquivos_incluidos": 177,
- "excluidos_manifesto": 18,
+ "arquivos_incluidos": 430,
+ "excluidos_manifesto": 66,
  "achados_reais": 0,
  "excluidos_por_varredura": [
   [
-   "06 — Benchmarks, auditorias e consolidação/PVGU_AUDITORIA_2026-12-02.zip",
+   "14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/PVGU_Marco42B_Spins.zip",
    [
     "drive\\.google\\.com/(?:file/d|d"
    ]
   ],
   [
-   "06 — Benchmarks, auditorias e consolidação/PVGU_AUDITORIA_GERAL_2026-11-29.zip",
-   [
-    "drive\\.google\\.com/(?:file/d|d"
-   ]
-  ],
-  [
-   "06 — Benchmarks, auditorias e consolidação/PVGU_Blogger_Edition_v0.2.zip",
-   [
-    "drive\\.google\\.com/(?:file/d|d"
-   ]
-  ],
-  [
-   "06 — Benchmarks, auditorias e consolidação/PVGU_Blogger_Edition_v0.3.zip",
-   [
-    "drive\\.google\\.com/(?:file/d|d"
-   ]
-  ],
-  [
-   "06 — Benchmarks, auditorias e consolidação/PVGU_Open_Research_Portal_v0.1.zip",
-   [
-    "drive\\.google\\.com/(?:file/d|d"
-   ]
-  ],
-  [
-   "06 — Benchmarks, auditorias e consolidação/PVGU_Relatorio_Mestre_2026-12-03_v1.0.pdf",
+   "14 — REFOUNDATION/42B — CPC-06 — Controle complementar de spins/relatorio.md",
    [
     "drive\\.google\\.com/(?:file/d|d"
    ]
