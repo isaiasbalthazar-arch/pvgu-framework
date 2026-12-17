@@ -1,0 +1,3 @@
+file,bytes,sha256,matches_previous_manifest
+borg_sdss_velocity.tar.gz,422241893,8c665df54ddc1d754c7773c742d1ad770987c545688d6ab055a56db98ed67380,True
+borg_sdss_voids.tar.gz,313065411,24eb457dd6efa0de33e02630deafeb7b28a2590b9d45d5ae6db3b5e3d51041a0,True

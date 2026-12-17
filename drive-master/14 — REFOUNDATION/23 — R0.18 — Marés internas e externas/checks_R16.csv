@@ -1,0 +1,2 @@
+R,n,mean_Q,var_delta,max_total_trace,max_internal_trace,max_Q_split_abs_error,max_direct_total_abs_error,max_direct_external_abs_error,max_uniform_sphere_tensor,median_center_snap_Mpc_h,max_center_snap_Mpc_h
+16,388,0.010288248769938946,0.010288247838616371,3.166496753692627e-08,2.1047628365883364e-08,3.122502256758253e-17,2.371713764270922e-08,2.3717137496992446e-08,1.747524791539945e-08,1.4000869549204618,2.3683103720911807

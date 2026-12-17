@@ -1,0 +1,49 @@
+gaussian 4.0
+           volume  mean_delta      q10  median_q      q90  low_decile  high_decile
+env                                                                               
+void      0.07902    -0.96598  0.05876   0.16946  0.37495     0.28176      0.01087
+sheet     0.42028    -0.32235  0.13106   0.32221  0.65104     0.06612      0.11558
+filament  0.42067     0.31934  0.13121   0.32339  0.65564     0.06549      0.11825
+knot      0.08003     0.96822  0.05924   0.16881  0.37172     0.27993      0.01029
+gaussian 8.0
+           volume  mean_delta      q10  median_q      q90  low_decile  high_decile
+env                                                                               
+void      0.07925    -0.50503  0.01609   0.04618  0.10340     0.28145      0.00966
+sheet     0.42107    -0.16794  0.03578   0.08810  0.17800     0.06540      0.11502
+filament  0.42006     0.16720  0.03573   0.08826  0.17999     0.06585      0.11912
+knot      0.07962     0.50914  0.01604   0.04613  0.10292     0.28226      0.00961
+lognormal 4.0
+           volume  mean_delta      q10  median_q      q90  low_decile  high_decile
+env                                                                               
+void      0.08590    -0.61608  0.03242   0.08449  0.17357     0.56459      0.00000
+sheet     0.44973    -0.33899  0.10477   0.25230  0.58100     0.07572      0.01994
+filament  0.41134     0.27895  0.16809   0.49609  1.38903     0.02886      0.20570
+knot      0.05303     1.71001  0.09083   0.32401  1.06253     0.10515      0.12106
+lognormal 8.0
+           volume  mean_delta      q10  median_q      q90  low_decile  high_decile
+env                                                                               
+void      0.08268    -0.39769  0.01240   0.03304  0.06941     0.45267      0.00001
+sheet     0.43593    -0.18658  0.03456   0.08257  0.17660     0.07549      0.04045
+filament  0.41561     0.15703  0.04528   0.12325  0.30067     0.04372      0.18755
+knot      0.06578     0.74528  0.02165   0.07003  0.19482     0.17438      0.06762
+lognormal threshold sensitivity (mean of per-seed medians)
+env            filament     knot    sheet     void
+R   threshold                                     
+4.0 0.0         0.49609  0.32401  0.25230  0.08449
+    0.2         0.72643  0.41322  0.41746  0.16803
+    0.4         0.97973  0.51475  0.61976  0.22863
+8.0 0.0         0.12325  0.07003  0.08257  0.03304
+    0.2         0.18583  0.08724  0.14533  0.06931
+    0.4         0.29559  0.13271  0.22357  0.08493
+pairwise
+comparison
+filament > sheet    0.738668
+knot > filament     0.366882
+sheet > void        0.892060
+Name: auc, dtype: float64
+interfaces
+    seed     field   R  threshold  boundary_fraction  median_grad_boundary  median_grad_interior
+20261207 lognormal 4.0        0.0           0.752011              0.051754              0.051621
+20261208 lognormal 4.0        0.0           0.765579              0.051458              0.051476
+20261209 lognormal 4.0        0.0           0.751228              0.050563              0.050770
+max errors {'trace_error': 1.4210854715202004e-14, 'identity_error': 2.220446049250313e-16}

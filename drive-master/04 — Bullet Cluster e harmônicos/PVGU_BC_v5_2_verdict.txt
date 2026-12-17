@@ -1,0 +1,34 @@
+
+PVGU–BC v5.2 — Geometric Flow Network
+
+Scientific purpose:
+This test does not compare PVGU to κ through raw pixel intensity.
+It compares the geometry of flow, ridges, connectivity and directional organization.
+
+Main outputs:
+- Flow potential map
+- Flow magnitude map
+- Ridge skeleton network
+- κ skeleton comparison
+- Ridge-to-κ distance
+- Flow/κ orientation tensor comparison
+- Graph connectivity ratio
+- Peak displacement analysis
+
+Key metrics:
+Pearson flow vs κ: -0.008737
+SSIM flow vs κ: 0.133528
+Mean ridge-to-κ distance: 127.602
+Median ridge-to-κ distance: 100.210
+Graph connectivity ratio: 0.072860
+Flow orientation difference: 25.394 deg
+Ridge orientation difference: -122.657 deg
+Peak distance flow-to-κ: 125.322
+
+Interpretation:
+If ridge-to-κ distances are lower than previous Hausdorff distances and the orientation difference remains stable,
+the PVGU operator is better interpreted as a geometric flow/topology detector rather than a direct mass-density map.
+
+This is the correct scientific framing:
+PVGU does not reproduce κ pixel-by-pixel.
+PVGU may encode collision-axis geometry, interface topology and low-impedance propagation pathways.

@@ -1,0 +1,3 @@
+sample,n_unique,n_used,n_outside
+first,767,765,2
+exclude_conflicts,765,763,2

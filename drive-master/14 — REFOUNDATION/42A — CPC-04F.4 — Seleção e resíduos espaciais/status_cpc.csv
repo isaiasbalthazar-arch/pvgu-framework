@@ -1,0 +1,15 @@
+codigo,status,escopo
+CPC-01,resolvida operacionalmente,dominio testado
+CPC-02,resolvida operacionalmente,dominio testado
+CPC-03,resolvida operacionalmente,geometria nominal
+CPC-04F.1,triagem aprovada,covariancia hipotetica por blocos
+CPC-04F.2,diagnostico concluido,estratos eDM e pesos de blocos
+CPC-04F.3,pendente,proveniencia e independencia
+CPC-04F.4,parcial,sensibilidade a selecao e diagnostico residual; covariancia fisica e selecao real pendentes
+CPC-04,parcial,validacao observacional
+CPC-05,nao resolvida,operador especifico
+CPC-06,parcial,evolucao temporal
+CPC-07,nao resolvida,periodicidades
+CPC-08,reserva,primordial
+CPC-09,reserva,TRME
+CPC-10,inconclusiva,mecanismo adicional
