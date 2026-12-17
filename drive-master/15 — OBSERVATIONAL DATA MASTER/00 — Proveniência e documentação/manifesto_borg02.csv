@@ -1,0 +1,7 @@
+name,bytes,sha256,source
+borg_sdss_density.tar(1).gz,120619032,b9ccf0a1703c9a33b970538111576279da4cbc8c1104272dae53015c500acdc4,https://github.com/florent-leclercq/borg_sdss_data_release/tree/master/borg_sdss_density
+borg_sdss_tweb.tar(1).gz,114228198,0a182385d580107a66224ab56748ee1a564b205f6001c81b6bec181e87f99239,https://github.com/florent-leclercq/borg_sdss_data_release/tree/master/borg_sdss_tweb
+borg_sdss_voids.tar.gz,313065411,24eb457dd6efa0de33e02630deafeb7b28a2590b9d45d5ae6db3b5e3d51041a0,https://github.com/florent-leclercq/borg_sdss_data_release/tree/master/borg_sdss_voids
+borg_sdss_velocity.tar.gz,422241893,8c665df54ddc1d754c7773c742d1ad770987c545688d6ab055a56db98ed67380,https://github.com/florent-leclercq/borg_sdss_data_release/tree/master/borg_sdss_velocity
+borg_sdss_voids.ipynb,5939,c151701ddf0d25ee8e89fbda4e7b18e8fecbc25ace1dddd5c275ba25288874a5,https://github.com/florent-leclercq/borg_sdss_data_release/tree/master/borg_sdss_voids
+borg_sdss_velocity.ipynb,637751,3638421fd34b1994efec9ffd79312c6b80137c3d740aedbd094fdff94f3633f4,https://github.com/florent-leclercq/borg_sdss_data_release/tree/master/borg_sdss_velocity

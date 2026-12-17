@@ -1,0 +1,41 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+constrained 1 166864
+constrained 2 168376
+constrained 3 166748
+constrained 4 167187
+constrained 5 167142
+constrained 6 166871
+constrained 7 166644
+constrained 8 166319
+constrained 9 166691
+constrained 10 166319
+constrained 11 166691
+unconstrained 1 165728
+unconstrained 2 166205
+unconstrained 3 165997
+unconstrained 4 165997
+unconstrained 5 165997
+unconstrained 6 165997
+unconstrained 7 166380
+unconstrained 8 166380
+unconstrained 9 166380
+unconstrained 10 166380
+unconstrained 11 166380
+                                     n                   radius50               central_density50             ellipticity50                    
+                                  mean     min     max       mean    min    max              mean   min   max          mean       min       max
+mode          selection                                                                                                                        
+constrained   all        166895.636364  166319  168376   4.127273   4.12   4.13              0.00  0.00  0.00      0.189812  0.189390  0.190270
+              root       127241.272727  122090  166319   3.804545   3.76   4.13              0.00  0.00  0.00      0.189613  0.189200  0.189969
+              root_R10     2334.000000    2114    3937  12.275909  12.00  12.43              0.19  0.18  0.20      0.155062  0.152736  0.158130
+unconstrained all        166165.545455  165728  166380   4.130909   4.13   4.14              0.00  0.00  0.00      0.189960  0.189675  0.190148
+              root       166165.545455  165728  166380   4.130909   4.13   4.14              0.00  0.00  0.00      0.189960  0.189675  0.190148
+              root_R10     3869.272727    3807    3953  12.066364  12.02  12.08              0.18  0.18  0.18      0.157099  0.155723  0.158145

@@ -1,4 +1,30 @@
 path_master,size,md5_drive,motivo
+15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/borg_sdss_density.tar.gz,120619032,4cc69969e588a3a73dc1f29134772e0d,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/borg_sdss_tweb.tar.gz,114228198,f05e7a01b8191fd2af0dc5af5b512af0,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/borg_sdss_velocity.ipynb,637751,0f29ea8ddf9c4857f6fbf426839f41d5,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/borg_sdss_velocity.tar.gz,422241893,c16eea66ae3242c77a26a4c6e8062d24,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/borg_sdss_voids.ipynb,5939,08d6e3068320e1b2d15221c536baf3ad,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/borg_sdss_voids.tar.gz,313065411,71e184312db21bd5ab8a86e687f6527a,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/borg_sdss_velocity.ipynb,637751,0f29ea8ddf9c4857f6fbf426839f41d5,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/borg_sdss_voids.ipynb,5939,08d6e3068320e1b2d15221c536baf3ad,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/01 — T-web Intake/check_tweb.py,2728,f8fb2c8b3f07e5bafb2eafca0ea9a7f0,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/01 — T-web Intake/tweb_slice.png,1168386,e2b407f47091c0d07eb18a6400c8bb6e,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/borg01.py,4644,f776ad0ffd34e28fc75f153b77d0a9b9,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/borg01_maps.png,997013,1c67f1ebab738187bce7331b7a183296,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/audit_catalog_hashes.py,578,1d00de4219f8fe016ee86dcabb120852,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/borg02_velocity.py,3514,c81bdfa142aa2d1226ef649f7eefb1f1,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/borg02_voids.py,1127,2460ca1b14f6e874648f270316707448,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_maps.png,925553,007c12e4b127bd1f6509fd7cded9d1f4,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/00 — Originais/CF4_CPC04A.zip,2331277,ac0afd36eb97cabb59f5bef0a9521bf3,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/00 — Originais/CF4_new_128-z008_delta(1).fits,8392320,090da12e30a27cc8c37012898f4c5b41,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/00 — Originais/CF4_new_128-z008_velocity.fits,25171200,15a0b84431c9e85635bd36101b3aa624,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/cf4_01.py,3106,b1e9b29728d1ef9c50344107428c64c3,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/00 — Originais/hlsp_frontier_model_abell2744_glafic_v4_gamma1.fits,130936320,ca5b9273687571eafa2c9a4104fdde01,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/00 — Originais/hlsp_frontier_model_abell2744_glafic_v4_gamma2.fits,130936320,481ef6444d73fe6eafd881056cafca98,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/00 — Originais/hlsp_frontier_model_abell2744_glafic_v4_kappa.fits,130936320,67e58c7f0e8290c7119db47c35c10603,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/00 — Originais/hlsp_frontier_model_abell2744_glafic_v4_readme.pdf,144176,2b72cf65d296d820632ad59fc950dc0c,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/hff01.py,5643,eddc86cc040cc3a27ee21aa80b10df63,pesado_ou_binario_manifesto_hash
+15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/hff01_maps.png,568993,34f234c72ab8b249de80366fff775ee1,pesado_ou_binario_manifesto_hash
 14 — REFOUNDATION/08 — Diário científico/PVGU_Refoundation_Biblioteca_2026-12-08.md,3483,facbbfb95f8858303e5600df9b92f012,diario_cientifico_excluido_por_convencao
 14 — REFOUNDATION/08 — Diário científico/diario.md,731,577c9e124135eb1e5a69f18bf85c043b,diario_cientifico_excluido_por_convencao
 14 — REFOUNDATION/08 — Diário científico/diario_2026-12-07_E05.md,643,1bd8161de2682e58e77dcccde6d569e0,diario_cientifico_excluido_por_convencao

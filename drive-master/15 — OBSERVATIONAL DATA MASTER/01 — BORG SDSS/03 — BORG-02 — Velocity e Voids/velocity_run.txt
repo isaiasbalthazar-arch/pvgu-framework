@@ -1,0 +1,23 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+/home/oai/.config/matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /tmp/matplotlib-3vvoy7l6 because there was an issue with the default path (/home/oai/.config/matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+done R 4
+done R 8
+ 0       1        2         3             4         5        6
+ 4     all 16777216 -0.463396 -3.194645e-11 -0.988072 0.978674
+ 4 KL>=0.1  3140386 -0.465079  1.745095e-03 -0.987769 0.966696
+ 4 KL>=0.5   915666 -0.462490  1.898600e-02 -0.990318 0.967785
+ 4   KL>=1   369181 -0.462032  3.535132e-02 -0.991736 0.971121
+ 8     all 16777216 -0.470996  9.620831e-12 -0.994234 0.988695
+ 8 KL>=0.1  3140386 -0.472604  1.308569e-03 -0.993955 0.978813
+ 8 KL>=0.5   915666 -0.473754  9.569755e-03 -0.994150 0.978690
+ 8   KL>=1   369181 -0.475486  1.695852e-02 -0.994372 0.980546

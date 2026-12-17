@@ -1,4 +1,39 @@
 path,size,sha256
+drive-master/15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/manifesto_borg02.csv,1152,9f4a7a40dd9b1a9f55e61d5367baed983629c6283a099973da9dd176cd28d9d5
+drive-master/15 — OBSERVATIONAL DATA MASTER/00 — Proveniência e documentação/manifesto_borg_sha256.csv,537,6b3a6101f3076823445031a9a1d57c559c35ffe3f52d0b7e99546952d9b26378
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/Texto colado(5).txt,273017,8c02b69b921c1d5058d424f11e0b6937707832db98f578185eb3ffc44074b40d
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/Texto colado(6).txt,1030894,1d5d910a611338d47f31beddb792729240ab490afaf8e022b2f5677c87f37ad5
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/00 — Originais/borg_sdss_tweb.ipynb.txt,1030313,f8e323d92e7b257ca97dbffb6ab0ba7ddb38f4ea5ad2b9b385c81c92b21ea126
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/01 — T-web Intake/run.txt,641,6faefa2cf24a1b14350e89bd2346c46483b6fab5ee6307f4c54d0b6ed1db8fc2
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/01 — T-web Intake/tweb_summary.csv,451,5ef745c3324f8d83a24ad3d45a61a62dc1592ede839b857abf9b615b71d59328
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/checks.csv,231,53a1755410a818264ca9488d26c81a691abcab8a9b95e323df5e722a2ec90f3b
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/conditional.csv,4188,adf7b4689a5aabf7b843c01e4ab5d86390716feef439005d521aeeaf77847452
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/environments.csv,5030,772ea8c4adc61a5aa9fe708e670582cb9237cad37f14e27e2abb4c419bb90540
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/octants.csv,1144,5c2e3e2fa9f1441719ba61d672759708bc92d551b240d4edfc83613c19842196
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/02 — BORG-01/run.txt,546,1b44138d50ceb5e231ac5e0bb9ba2916d10e9dc311158cd2a4d6c15c2e6d0475
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/BORG02_relatorio.md,4350,d3ba8fcd992d937d83cd0938c590e358029e6ad3ccd77bfac4c8f0454b1d2da9
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/catalog_hashes.csv,11017,925a38c9bfeff310eeac6ea707255b8eb05ace0cdf59a403cba25406b3426e02
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_checks.csv,160,489074b55f9bba816a069944a591882cc4fdf11fd1f6478b206734c23b4610f0
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_conditional.csv,4188,330bfc8285362be1e010eb3c2c1ffcfa4e8c5327191d34ea1571b3681581dd4f
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_diagnostics.csv,827,43ec02c4a877a1f0c8f51a861941588788715e132fcb8fb0f2349d89ae795e4b
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_environments.csv,2105,95eff1eabc9e9d4e3473d9d8633a8165b45a5bebebd760502a27f9d08c9d03bc
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/velocity_run.txt,2047,58facabd1f28837c3fabaa4c11675ddb814a25dd2c00ff8d8acf6ed08a10c9aa
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/void_catalogs.csv,3172,f33cb737ba7b5f55fb3fdb7a08a9e943626ebb60a865b4fddb7dedb26ece9445
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/03 — BORG-02 — Velocity e Voids/void_run.txt,2848,256fe78e1fcdc7a5d8672c97ae4c10a15203eb89376e79f5ac523498649fa814
+drive-master/15 — OBSERVATIONAL DATA MASTER/01 — BORG SDSS/README_BORG.md,3728,a069b6db113fb2c6e7adf9499814a05f01adf77ebcd94cfb3e8ba66255c69fd9
+drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/CF4_01.md,1998,894237751a372e365f263e363158a779543fe1ccfd79d2f739eeeffe30447453
+drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/conditional.csv,4906,fb6746598911b5150e37a47d0f737f6012cc8613a392e8ae1e47fa12759e6299
+drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/density_diagnostics.csv,1042,1bc3ab22ee8062dcd1ed87ea6ebd24ba349d0e81b465743fcf0cacdb8fe58e9d
+drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/manifest.csv,300,aeea348ad31c5776091564c209834136f9a242a184e6c6baef8dab44b120498b
+drive-master/15 — OBSERVATIONAL DATA MASTER/02 — Cosmicflows-4/01 — CF4-01/velocity_order_diagnostic.csv,692,4b037f3d1481178fea4583097679670cdbb0d68e1b91f8d7558e45657e32734a
+drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/HFF01_relatorio.md,3333,211313c79a6bab2b0c65267e3d9040b50b582caed36aa18512bdd100debab785
+drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/block_summary.csv,359,326ec3bd677e6d47dd45e742d5638b89ea69bf885ca6bb228ded326e7a4a77f2
+drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/checks.csv,277,a7f3d1ee3216f5fb776c146bd0e37f8ca0ff36cfc7807b45dab00dd322232e18
+drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/coherence.csv,787,be5bb9c41a272ecb1555b3b487f332ecbe4b8ad8e2ddb18ffbd9eaccf66cdc52
+drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/conditional.csv,1480,e6432e3a715de223276e0d60c9408085690cc945892391d3b7b0e65b6ff2a1e1
+drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/manifest.csv,526,f1759546b41735d76e78359a90a0161119d821d7d67d320c8529bbd3ae561ecc
+drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/optical_native.csv,366,d0ef265a2168620990d2dc1ccfff6562039ae68fb241c959cdddc973628c1176
+drive-master/15 — OBSERVATIONAL DATA MASTER/03 — Hubble Frontier Fields/01 — Abell 2744 — GLAFIC v4/01 — HFF-01/run.txt,4384,8130fef7a9d5c6aa50b1a0efece832689cbeb28d3f5e39e9fd9a9b32de719565
 drive-master/14 — REFOUNDATION/00 — Manifesto e protocolo científico/manifesto.md,1311,ee83c8bd64cd58ecfc70056b6d0f5438cc84eb79450ae002e607321e109410d1
 drive-master/14 — REFOUNDATION/01 — Auditoria histórica/auditoria_historica.md,1358,4f8d5de5d72c824118afa17fc04f35364b9db8ad690217ae952ae7977d1cb2ec
 drive-master/14 — REFOUNDATION/01 — Auditoria histórica/inventario_sha256.csv,6247,259a63241181b5207cc41656f661add61e284e47bc160a9b2695e20d6b7a5be2
