@@ -1,3 +1,9 @@
+# Setores fiéis Drive MASTER 09–10 parte B (FOUNDATION, CORE II)
+
+Pacote fiel do Drive MASTER para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
+
+- Arquivos incluídos: 21
+- Itens só por manifesto/hash: 1 (ver EXCLUIDOS-MANIFESTO.csv)
 # Setores fiéis Drive MASTER 09–10 parte A (FOUNDATION, CORE II)
 
 Pacote fiel do Drive MASTER para revisão pessoal de Isaías. **Não mesclar sem aval explícito.**
