@@ -1,6 +1,6 @@
 {
- "arquivos_incluidos": 127,
- "excluidos_manifesto":10,
+ "arquivos_incluidos": 141,
+ "excluidos_manifesto":12,
  "achados_reais": 0,
  "excluidos_por_varredura": [
   [
