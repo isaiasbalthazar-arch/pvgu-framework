@@ -1,0 +1,29 @@
+{
+  "title": "PVGU — Princípio da Vibração Geométrica Universal (UGF): auditable archive v2026.12.16",
+  "description": "<p>Arquivo auditável de um programa de pesquisa independente e exploratório sobre geometria efetiva do espaço-tempo: pré-registros, código, dados, CPC-05A, registros R6/SIG/R7 e resultados negativos/nulos.</p><p>Auditable archive of an independent, exploratory research program on effective spacetime geometry: preregistrations, code, data, CPC-05A, R6/SIG/R7 records, and negative/null results.</p><p><strong>Status:</strong> exploratório. Nenhuma teoria validada ou descoberta é alegada. / Exploratory. No validated theory or discovery is claimed.</p><p><strong>Licença / License:</strong> MIT para o código e para este registro; documentos/papers CC BY 4.0 salvo indicação contrária. / MIT for the code and for this record; documents/papers CC BY 4.0 unless otherwise stated.</p>",
+  "creators": [
+    {
+      "name": "Balthazar da Silva, Isaías",
+      "affiliation": "Pesquisador Independente",
+      "orcid": "0009-0007-5165-0192"
+    }
+  ],
+  "keywords": [
+    "PVGU",
+    "UGF",
+    "spacetime geometry",
+    "cosmology",
+    "preregistration",
+    "reproducibility",
+    "open science",
+    "null results",
+    "auditable archive"
+  ],
+  "license": "mit",
+  "upload_type": "other",
+  "access_right": "open",
+  "version": "v2026.12.16",
+  "publication_date": "2026-12-16",
+  "language": "por",
+  "notes": "Registro de arquivo exploratório. Licença do registro/código: MIT. Documentos/papers: CC BY 4.0 salvo indicação contrária. Nenhuma teoria validada ou descoberta é alegada."
+}
