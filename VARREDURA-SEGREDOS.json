@@ -1,11 +1,44 @@
 {
-  "files_scanned": 65,
-  "findings": [
-    {
-      "path": "drive-master/refoundation/41 — CPC-04F — Covariância e independência/cpc41.py",
-      "type": "email",
-      "match": "-a.T@np.linalg.solve"
-    }
+ "arquivos_incluidos": 36,
+ "excluidos_manifesto": 6,
+ "achados_reais": 0,
+ "excluidos_por_varredura": [
+  [
+   "06 — Benchmarks, auditorias e consolidação/PVGU_AUDITORIA_2026-12-02.zip",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
   ],
-  "note": "email findings, if any, are matrix-code false positives; no real email/secret/custody/drive link in included files"
+  [
+   "06 — Benchmarks, auditorias e consolidação/PVGU_AUDITORIA_GERAL_2026-11-29.zip",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
+  ],
+  [
+   "06 — Benchmarks, auditorias e consolidação/PVGU_Blogger_Edition_v0.2.zip",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
+  ],
+  [
+   "06 — Benchmarks, auditorias e consolidação/PVGU_Blogger_Edition_v0.3.zip",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
+  ],
+  [
+   "06 — Benchmarks, auditorias e consolidação/PVGU_Open_Research_Portal_v0.1.zip",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
+  ],
+  [
+   "06 — Benchmarks, auditorias e consolidação/PVGU_Relatorio_Mestre_2026-12-03_v1.0.pdf",
+   [
+    "drive\\.google\\.com/(?:file/d|d"
+   ]
+  ]
+ ],
+ "nota": "sem custódia, segredos, e-mails ou IDs/links privados do Drive nos incluídos"
 }
