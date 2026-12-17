@@ -1,6 +1,6 @@
 {
- "arquivos_incluidos": 253,
- "excluidos_manifesto": 48,
+ "arquivos_incluidos": 430,
+ "excluidos_manifesto": 66,
  "achados_reais": 0,
  "excluidos_por_varredura": [
   [
@@ -15,6 +15,7 @@
     "drive\\.google\\.com/(?:file/d|d"
    ]
   ]
+  
  ],
  "nota": "sem custódia, segredos, e-mails ou IDs/links privados do Drive nos incluídos"
 }
