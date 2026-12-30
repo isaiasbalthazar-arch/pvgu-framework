@@ -1,0 +1,5 @@
+283 original numerical and schema checks passed.
+67 additional observable and schema checks passed.
+Browser: PT/EN/ES, 17 records, filtering, zero norm, reset, JSON export, calculators, valid/invalid/draft mocked feed, restore, mobile/desktop; no JS errors.
+Release simulation: draft rejected; valid-format test fixture loaded from mocked GitHub URL.
+Public edition: 17 records, 8 module cards, 3 frontier links, governance, PT/EN/ES, calculators, automatic feed mock, HTTP failure fallback, mobile/desktop, no private Drive URLs, no JS errors.
