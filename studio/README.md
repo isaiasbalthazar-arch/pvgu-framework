@@ -1,3 +1,36 @@
+# PVGU Studio 0.2.1 — candidate build, 31 December 2026
+
+Status: draft for review. The public release remains 0.2.0. This branch does not authorize publication to Blogger or any scientific execution. The 17 records, physical models and numerical core are unchanged. Version metadata in the JSON export now matches the visible Studio version.
+
+## Editorial integration
+
+The official `build.py` builds the versioned Studio and, optionally, composes both local Blogger previews from the private 0.2.0 publication plan. The plan and the composed page HTML must stay outside this public repository. Nine exact editorial substitutions are defined in `editorial_rules.json`; `blogger_editorial.py` rejects unknown base commits, unexpected text, duplicate managed blocks and existing output files. The existing Apps Script manager still needs a reviewed migration to consume the editorial rules; this branch does not modify it or publish anything.
+
+Run from the studio directory:
+
+```sh
+python build.py
+node test_core.js
+node test_observables.js
+python test_browser.py
+python test_release.py
+python test_editorial.py
+python build.py --approved-feed results.json --feed-url https://raw.githubusercontent.com/isaiasbalthazar-arch/pvgu-framework/main/studio/results.json
+python test_public.py
+```
+
+Optional local composition (choose a new output directory outside the repository):
+
+```sh
+python build.py --approved-feed results.json --feed-url https://raw.githubusercontent.com/isaiasbalthazar-arch/pvgu-framework/main/studio/results.json --blogger-plan /private/path/plan.json --blogger-output /private/path/preview-021
+```
+
+The approved feed refers to previously approved scientific records, not authorization for the new release. `release_candidate.json` remains draft with auto_publish false. Only the canonical approved feed generates this candidate manifest; fixture tests do not. Verify generated artifact hashes, run the full build and test suite, review the publication plan, and obtain separate approval before deployment.
+
+The candidate HTML and editorial module/rules were independently compared with the local 0.2.1 candidate. Local browser regression checks passed for both composed pages at 390 and 1280 px with a mocked feed, including export version metadata. Full official build and its original test suite still require execution in a GitHub checkout. `tests.log` below records the prior 0.2.0 tests, not a new official run.
+
+## Previous 0.2.0 release documentation (historical)
+
 # PVGU Studio 0.2.0 — 30 December 2026
 
 Public editorial update authorized by the project coordinator. Preserve Marco 46A and all original scientific files. This edition contains 17 public summaries, eight capability sections, the tensor laboratory and three conditional observable calculators. The updated public source is `studio/results.json` on main. The public summaries link to SCIENTIFIC_NOTES.md; raw internal audit packages, reserved data, credentials and private Drive references are not included. This is an editorial publication, not a ratification of PSR, a scientific validation or an opening of S01–S04. VERBO remains independent; GENESIS 005 remains suspended.
