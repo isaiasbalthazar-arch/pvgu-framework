@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "version": "0.2.1",
+  "date": "2026-12-31",
+  "publication": "draft",
+  "auto_publish": false,
+  "base_commit": "f7e62f720ad46838a2de4d859b53e1ab2f5d70bd",
+  "artifacts_sha256": {
+    "PVGU_Studio_Previa.html": "17e41de168e893dbc19b1986744efb2e4fad2020bf4f2bcefb631efbe778dea3",
+    "editorial_rules.json": "7f35a1986cf2768b55c3a1946463ffc121b9865093c75996d43c7a3f9e09b2bd",
+    "results.json": "e907c165158382664a728f1a9d5911c6833baf17c6e4c7d0071ac6d2799f9efc"
+  }
+}
