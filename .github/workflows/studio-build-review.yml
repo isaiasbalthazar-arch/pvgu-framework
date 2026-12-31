@@ -22,7 +22,9 @@ jobs:
     timeout-minutes: 12
     container: node:22-bookworm
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, observed runner revision
+        with:
+          persist-credentials: false
       - name: Install Python and Chromium
         run: |
           apt-get update
@@ -35,6 +37,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          test "$(git -C "$GITHUB_WORKSPACE" rev-parse HEAD)" = "$GITHUB_SHA"
+          sha256sum SHA256SUMS > /tmp/studio-manifest.sha256
           sha256sum -c SHA256SUMS
           python build.py
           node test_core.js
@@ -45,5 +49,6 @@ jobs:
           python build.py --approved-feed results.json --feed-url https://raw.githubusercontent.com/isaiasbalthazar-arch/pvgu-framework/main/studio/results.json
           python test_public.py
           sha256sum -c SHA256SUMS
-          git diff --exit-code -- .
+          sha256sum -c /tmp/studio-manifest.sha256
+          git -C "$GITHUB_WORKSPACE" diff --exit-code HEAD -- studio/
           python -c "import json; m=json.load(open('release_candidate.json')); assert m['publication']=='draft' and m['auto_publish'] is False"
