@@ -109,7 +109,7 @@ snippet='<style>\n'+css+'\n</style>\n'+body+'\n<script>\n'+(P/'core.js').read_te
 print('HTML created',len(snippet.encode()),'bytes;',len(records),'records;',len(T),'translation keys')
 
 # A candidate build is never authorization to publish. Private page previews are optional.
-if release:
+if release and args.approved_feed.resolve()==(P/'results.json').resolve() and args.feed_url=='https://raw.githubusercontent.com/isaiasbalthazar-arch/pvgu-framework/main/studio/results.json':
     candidate = {'schema':1,'version':'0.2.1','date':'2026-12-31','publication':'draft','auto_publish':False,'base_commit':'f7e62f720ad46838a2de4d859b53e1ab2f5d70bd','artifacts_sha256':{name:hashlib.sha256((P/name).read_bytes()).hexdigest() for name in ('PVGU_Studio_Previa.html','editorial_rules.json','results.json')}}
     (P/'release_candidate.json').write_text(json.dumps(candidate,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 if args.blogger_plan:
