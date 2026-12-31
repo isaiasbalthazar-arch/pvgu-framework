@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "version": "0.2.1",
+  "base_commit": "f7e62f720ad46838a2de4d859b53e1ab2f5d70bd",
+  "pages": {
+    "Portal": [
+      [
+        "● Atualizado 19/12/2026 · Updated 2026-12-19 · Actualizado 19/12/2026",
+        "● Histórico 19/12/2026 · Historical 2026-12-19 · Histórico 19/12/2026"
+      ],
+      [
+        "<p><strong>Idioma:</strong>  ·  · </p>",
+        "<p><strong>Idiomas do laboratório / Laboratory languages / Idiomas del laboratorio:</strong> <a href=\"#pvgu46\">PT-BR · EN · ES</a>. O texto editorial histórico abaixo está em português.</p>"
+      ],
+      [
+        "<li>8 resultados do Studio.</li>",
+        "<li>8 resultados do Studio no registro histórico de 12/12/2026. A edição de 30/12 reúne 17 registros públicos.</li>"
+      ],
+      [
+        "As páginas atuais do Portal e do Studio permanecem acessíveis e inalteradas nesta etapa.",
+        "As páginas originais permanecem acessíveis. O Studio interativo foi atualizado em 30/12/2026 e integra esta página."
+      ],
+      [
+        "<h3>3. Resultados aprovados</h3>",
+        "<h3>3. Resultados aprovados — registro histórico de 12/12/2026</h3>"
+      ],
+      [
+        "</ul>\n<h3>4. Catálogo / Arquivo</h3>",
+        "</ul>\n<p><strong>Registro vigente:</strong> <a href=\"https://github.com/isaiasbalthazar-arch/pvgu-framework/blob/main/studio/results.json\">studio/results.json</a> — 17 registros na edição de 30/12/2026. Consulte o laboratório abaixo para a versão dinâmica. A aprovação editorial não equivale a validação científica.</p>\n<h3>4. Catálogo / Arquivo</h3>"
+      ],
+      [
+        "— feed de resultados aprovados (12/12/2026).",
+        "— feed histórico de resultados aprovados (12/12/2026).</li><li><a href=\"https://github.com/isaiasbalthazar-arch/pvgu-framework/blob/main/studio/results.json\">studio/results.json</a> — feed vigente do laboratório (30/12/2026)."
+      ],
+      [
+        "<li>Resultados aprovados: <a href=\"https://github.com/isaiasbalthazar-arch/pvgu-framework/blob/main/results/results.json\">results/results.json</a></li>",
+        "<li>Registro histórico: <a href=\"https://github.com/isaiasbalthazar-arch/pvgu-framework/blob/main/results/results.json\">results/results.json</a></li><li>Feed atual: <a href=\"https://github.com/isaiasbalthazar-arch/pvgu-framework/blob/main/studio/results.json\">studio/results.json</a></li>"
+      ]
+    ],
+    "Studio": [
+      [
+        "Esta página do Studio permanece acessível e inalterada abaixo.",
+        "O laboratório abaixo apresenta a edição de 30/12/2026, com revisão editorial 0.2.1 proposta em 31/12/2026. O feed científico permanece vinculado ao GitHub."
+      ]
+    ]
+  }
+}
